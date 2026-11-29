@@ -323,6 +323,7 @@
     "Текущий аватар артиста Hʉeliang"
   ]
 ];
+  rows.push(['FUNtasia Audioについて →','About FUNtasia Audio →','Über FUNtasia Audio →','À propos de FUNtasia Audio →','О FUNtasia Audio →']);
   const translationMap = new Map(rows.map(row => [row[0], row]));
   const selected = document.getElementById('about-language');
   const label = document.querySelector('.section-language-switch label');
@@ -380,6 +381,7 @@
   }
   function targetHref(original, lang) {
     if (original === '../') return '../?lang=' + lang;
+    if (original === '/audio/about/ja/') return '/audio/about/' + lang + '/';
     if (original === '../catalog/ja/') return '../catalog/' + lang + '/';
     if (original === '../studio/') return lang === 'ja' ? '../studio/official/ja/' : lang === 'ru' ? '../studio/official/ru/' : '../studio/official/';
     if (original === '../utilities/' || original === '../goods/') return original + '?lang=' + lang;

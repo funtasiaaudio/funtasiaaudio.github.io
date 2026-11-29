@@ -88,7 +88,9 @@ const landingImages=html=>[...html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"[^>]*\bal
   .map(match=>({src:match[1].replace(/^(\.\.\/)?assets\//,'assets/'),alt:match[2]}));
 const cnLandingImages=landingImages(cnStudio);
 const enLandingImages=landingImages(load('studio/official/index.html'));
-assert.equal(cnLandingImages.length,17,'Expected nine Studio themes plus eight feature images');
+assert.ok(enLandingImages.length >= 20,'Expected nine themes, eight feature images and three creative tools');
+assert.equal(cnLandingImages.length,enLandingImages.length,'Chinese image count must match the English source');
+for(const asset of ['studio-astral-170.webp','studio-arcana-170.webp','studio-dice-170.webp']) assert.ok(cnLandingImages.some(x=>x.src==='assets/'+asset),'Missing creative tool screenshot '+asset);
 assert.deepEqual(cnLandingImages.map(x=>x.src),enLandingImages.map(x=>x.src),
   'Chinese Studio image list differs from official English source');
 for(const image of cnLandingImages){
@@ -102,7 +104,7 @@ for(const name of ['Charcoal','Deep Brown','Lapis Lazuli','Lavender','Coral Red'
   assert.ok(cnLandingImages.some(x=>x.alt.includes(name)),
     'A Studio theme lost its published name in a Chinese alt: '+name);
 }
-console.log('Chinese Studio image alternatives: PASS (17 meaningful descriptions, original image sources and theme names)');
+console.log('Chinese Studio image alternatives: PASS (all current meaningful descriptions, original image sources and theme names)');
 
 assert.ok(cnStudio.includes('href="../expansions/zh-cn/"'));
 assert.ok(cnStudio.includes('href="study/"'));

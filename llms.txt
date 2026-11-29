@@ -14,10 +14,143 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## FUNtasia Audio
 
+- [About FUNtasia Audio (English)](https://funtasiaaudio.github.io/audio/about/en/): Brand philosophy, product ecosystem, DSP, development and quality assurance.
+- [About FUNtasia Audio (Japanese)](https://funtasiaaudio.github.io/audio/about/ja/): Japanese brand overview.
+
 - [Audio plugin catalog (English)](https://funtasiaaudio.github.io/catalog/en/): Published effects, instruments, utilities, product information, downloads, and release links.
 - [Audio plugin catalog (Japanese)](https://funtasiaaudio.github.io/catalog/ja/): Japanese-language product catalog.
 - [Quality assurance (English)](https://funtasiaaudio.github.io/quality/en/): Plugin validation, testing practices, and quality information.
 - [Quality assurance (Japanese)](https://funtasiaaudio.github.io/quality/ja/): Japanese-language quality assurance information.
+
+- [Fantasia Libraries (English)](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Free orchestral and acoustic instruments, compatibility and setup.
+- [Fantasia Libraries (Japanese)](https://funtasiaaudio.github.io/catalog/ja/fantasia-libraries.html): Dedicated instrument library guide.
+
+## Official Audio product pages (English)
+
+- [Leonia Brass](https://funtasiaaudio.github.io/catalog/en/leonia-brass.html): Fantasia instrument library; requires Fantasia.
+- [Lumina Woodwinds](https://funtasiaaudio.github.io/catalog/en/lumina-woodwinds.html): Fantasia instrument library; requires Fantasia.
+- [Selene Strings](https://funtasiaaudio.github.io/catalog/en/selene-strings.html): Fantasia instrument library; requires Fantasia.
+- [Noela Orchestral Percussion](https://funtasiaaudio.github.io/catalog/en/noela-orchestral-percussion.html): Fantasia instrument library; requires Fantasia.
+- [Mireille Acoustic Bass](https://funtasiaaudio.github.io/catalog/en/mireille-acoustic-bass.html): Fantasia instrument library; requires Fantasia.
+- [Selene Piano](https://funtasiaaudio.github.io/catalog/en/selene-piano.html): Fantasia instrument library; requires Fantasia.
+- [Myrie Harpsichord](https://funtasiaaudio.github.io/catalog/en/myrie-harpsichord.html): Fantasia instrument library; requires Fantasia.
+- [Luciela Harp](https://funtasiaaudio.github.io/catalog/en/luciela-harp.html): Fantasia instrument library; requires Fantasia.
+- [FUNtasia Free Collection](https://funtasiaaudio.github.io/catalog/en/funtasia-free-collection.html): Official product details and downloads.
+- [FUN Delay](https://funtasiaaudio.github.io/catalog/en/fun-delay.html): Official product details and downloads.
+- [FUN Plate](https://funtasiaaudio.github.io/catalog/en/fun-plate.html): Official product details and downloads.
+- [Fantasia](https://funtasiaaudio.github.io/catalog/en/fantasia.html): Official product details and downloads.
+- [Nyan 8bit](https://funtasiaaudio.github.io/catalog/en/nyan-8bit.html): Official product details and downloads.
+- [Nyan BuildUp](https://funtasiaaudio.github.io/catalog/en/nyan-buildup.html): Official product details and downloads.
+- [The Hollow Winds](https://funtasiaaudio.github.io/catalog/en/the-hollow-winds.html): Official product details and downloads.
+- [FUN Saturator & Distortion Pack](https://funtasiaaudio.github.io/catalog/en/fun-saturator-distortion-pack.html): Official product details and downloads.
+- [FUN Motion Pack](https://funtasiaaudio.github.io/catalog/en/fun-motion-pack.html): Official product details and downloads.
+- [FUN Modulation Pack](https://funtasiaaudio.github.io/catalog/en/fun-modulation-pack.html): Official product details and downloads.
+- [FUN Lo-Fi Pack](https://funtasiaaudio.github.io/catalog/en/fun-lo-fi-pack.html): Official product details and downloads.
+- [FUN Utility Pack](https://funtasiaaudio.github.io/catalog/en/fun-utility-pack.html): Official product details and downloads.
+- [FUN Developer Pack](https://funtasiaaudio.github.io/catalog/en/fun-developer-pack.html): Official product details and downloads.
+- [FUN Analysis Pack](https://funtasiaaudio.github.io/catalog/en/fun-analysis-pack.html): Official product details and downloads.
+- [FUN Stereo Pack](https://funtasiaaudio.github.io/catalog/en/fun-stereo-pack.html): Official product details and downloads.
+- [FUN Dimension Expander](https://funtasiaaudio.github.io/catalog/en/fun-dimension-expander.html): Official product details and downloads.
+- [FUN DC Filter](https://funtasiaaudio.github.io/catalog/en/fun-dc-filter.html): Official product details and downloads.
+- [FUN Dither](https://funtasiaaudio.github.io/catalog/en/fun-dither.html): Official product details and downloads.
+- [FUN Volume Shaper](https://funtasiaaudio.github.io/catalog/en/fun-volume-shaper.html): Official product details and downloads.
+- [FUN Fader](https://funtasiaaudio.github.io/catalog/en/fun-fader.html): Official product details and downloads.
+- [FUN MonoFilter](https://funtasiaaudio.github.io/catalog/en/fun-monofilter.html): Official product details and downloads.
+- [FUN Pair](https://funtasiaaudio.github.io/catalog/en/fun-pair.html): Official product details and downloads.
+- [FUN Rack FREE](https://funtasiaaudio.github.io/catalog/en/fun-rack.html): Official product details and downloads.
+- [FUN Drum Pad](https://funtasiaaudio.github.io/catalog/en/fun-drum-pad.html): Official product details and downloads.
+- [FUN Room](https://funtasiaaudio.github.io/catalog/en/fun-room.html): Official product details and downloads.
+- [FUN PreAmp](https://funtasiaaudio.github.io/catalog/en/fun-preamp.html): Official product details and downloads.
+- [FUN Clipper & Limiter Pack](https://funtasiaaudio.github.io/catalog/en/fun-clipper-limiter-pack.html): Official product details and downloads.
+- [FUN Dynamics Pack](https://funtasiaaudio.github.io/catalog/en/fun-dynamics-pack.html): Official product details and downloads.
+- [FUN OTT](https://funtasiaaudio.github.io/catalog/en/fun-ott.html): Official product details and downloads.
+- [The Deep Roots](https://funtasiaaudio.github.io/catalog/en/the-deep-roots.html): Official product details and downloads.
+- [FUN Clip Distortion](https://funtasiaaudio.github.io/catalog/en/fun-clip-distortion.html): Official product details and downloads.
+- [FUN WaveShaper](https://funtasiaaudio.github.io/catalog/en/fun-waveshaper.html): Official product details and downloads.
+- [FUN EQ](https://funtasiaaudio.github.io/catalog/en/fun-eq.html): Official product details and downloads.
+- [FUN MEQ](https://funtasiaaudio.github.io/catalog/en/fun-meq.html): Official product details and downloads.
+- [FUN Kick](https://funtasiaaudio.github.io/catalog/en/fun-kick.html): Official product details and downloads.
+- [FUN Sampler](https://funtasiaaudio.github.io/catalog/en/fun-sampler.html): Official product details and downloads.
+- [The Resonant Forge](https://funtasiaaudio.github.io/catalog/en/the-resonant-forge.html): Official product details and downloads.
+- [FUN Basic Filter Pack](https://funtasiaaudio.github.io/catalog/en/basic-filter-pack.html): Official product details and downloads.
+
+## Official product guides (English)
+
+- [Free VST3 plugins](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Find free VST3 effects, virtual instruments and utilities from FUNtasia Audio.
+- [Virtual instruments and synthesizers](https://funtasiaaudio.github.io/catalog/en/guides/virtual-instruments.html): Compare electronic synthesis, drum instruments, physical modeling and sample-based instruments.
+- [Free orchestral instrument libraries](https://funtasiaaudio.github.io/catalog/en/guides/orchestral-instruments.html): Explore free orchestral strings, woodwinds, brass, percussion and harp for Fantasia.
+- [Mixing and mastering plugins](https://funtasiaaudio.github.io/catalog/en/guides/mixing-mastering.html): Explore equalization, dynamics, peak control, low-frequency stereo management, metering and dithering.
+- [Reverb and delay plugins](https://funtasiaaudio.github.io/catalog/en/guides/reverb-delay.html): Choose between FDN reverb, plate reverb, digital delay and stereo spatial processing.
+- [Sound design tools](https://funtasiaaudio.github.io/catalog/en/guides/sound-design.html): Explore distortion, harmonics, waveshaping, volume modulation, stereo movement, Lo-Fi and retro sounds.
+- [Audio analysis and metering tools](https://funtasiaaudio.github.io/catalog/en/guides/audio-analysis.html): Explore spectrum, waveform, loudness, stereo, pitch and signal-testing tools.
+- [Samplers and sample-based instruments](https://funtasiaaudio.github.io/catalog/en/guides/sampling.html): Compare single-sample editing, drum kits, multisampling and dedicated instrument libraries.
+
+## DSP and published validation records
+
+- [DSP knowledge (English)](https://funtasiaaudio.github.io/guides/en/): Technical articles and official validation records.
+- [DSP knowledge (Japanese)](https://funtasiaaudio.github.io/guides/ja/): Japanese technical resources.
+- [Upward and downward compression](https://funtasiaaudio.github.io/guides/en/upward-downward-compression.html): Compression principles and FUN OTT controls.
+- [Velocity layers and round robin](https://funtasiaaudio.github.io/guides/en/velocity-layers-round-robin.html): Sampling principles with practical library examples.
+- [Published validation records](https://funtasiaaudio.github.io/guides/en/validation-records.html): Version-specific developer-reported results with official release links.
+
+- [What is FDN reverb? Decay and feedback explained](https://funtasiaaudio.github.io/guides/en/fdn-reverb.html): A feedback delay network (FDN) produces dense reverberation by mixing the outputs of several delay lines and feeding them back into the network.
+- [Waveshaping and oversampling explained](https://funtasiaaudio.github.io/guides/en/waveshaping-oversampling.html): Waveshaping changes timbre by applying a nonlinear transfer function y=f(x) to input amplitude x, generating harmonics.
+- [What is dither? Bit depth and final export](https://funtasiaaudio.github.io/guides/en/dither-bit-depth.html): Dither adds a small noise signal before integer PCM quantization, turning signal-correlated quantization error into noise-like error.
+- [What is DC offset? Audio and high-pass filtering](https://funtasiaaudio.github.io/guides/en/dc-offset-filtering.html): DC offset is a shift of an audio waveform’s mean away from zero. It can arise from nonlinear processing or recording equipment.
+
+## Individual plugins included in packs
+
+- [Pack plugin directory](https://funtasiaaudio.github.io/catalog/en/pack-plugins.html): Individual VST3 effects distributed in their parent pack.
+- [FUN Saturator](https://funtasiaaudio.github.io/catalog/en/fun-saturator.html): Harmonic saturation for tonal shaping and texture. Match listening levels when comparing the dry and processed sound. Available in FUN Saturator & Distortion Pack.
+- [FUN Distortion](https://funtasiaaudio.github.io/catalog/en/fun-distortion.html): Creative distortion for more pronounced sound shaping. Explore altered textures on drums, bass and synths. Available in FUN Saturator & Distortion Pack.
+- [FUN Tape Stop / Start](https://funtasiaaudio.github.io/catalog/en/fun-tape-stop.html): Tape-style slowdown, stopping and speed-up effects, with adjustable timing, transport curves and dry/wet blend for transitions. Available in FUN Motion Pack.
+- [FUN Auto Pan](https://funtasiaaudio.github.io/catalog/en/fun-auto-pan.html): Create stereo movement with editable pan curves, DAW sync, phase, width, retrigger, pan slew and dry/wet mix. Available in FUN Motion Pack.
+- [FUN Chorus](https://funtasiaaudio.github.io/catalog/en/fun-chorus.html): Smooth random chorus modulation with up to seven voices for gentle thickening and stereo movement. Available in FUN Modulation Pack.
+- [FUN Flanger](https://funtasiaaudio.github.io/catalog/en/fun-flanger.html): Stereo moving-delay flanger with feedback controls, five LFO waveforms and factory presets. Available in FUN Modulation Pack.
+- [FUN Phaser](https://funtasiaaudio.github.io/catalog/en/fun-phaser.html): Multi-stage allpass phaser with 2–16 stages, five waveforms, feedback tone and stereo feedback link. Available in FUN Modulation Pack.
+- [FUN Bitcrusher](https://funtasiaaudio.github.io/catalog/en/fun-bitcrusher.html): Bit-depth reduction for gritty quantization textures and creative digital distortion. Available in FUN Lo-Fi Pack.
+- [FUN Downsampler](https://funtasiaaudio.github.io/catalog/en/fun-downsampler.html): Sample-rate reduction for rough, retro digital textures, distinct from bit-depth reduction. Available in FUN Lo-Fi Pack.
+- [FUN Time Align](https://funtasiaaudio.github.io/catalog/en/fun-time-align.html): Independent L/R delays of 0–100 ms, editable in samples or milliseconds, with link, time-difference display, mono check, presets and undo/redo. Available in FUN Utility Pack.
+- [FUN Channel](https://funtasiaaudio.github.io/catalog/en/fun-channel.html): Channel utility with seven routing modes including L/R swap, mono sum and M/S encode/decode, independent polarity and mute, and five monitor modes. Available in FUN Utility Pack.
+- [FUN Analyzer](https://funtasiaaudio.github.io/catalog/en/fun-analyzer.html): Spectrum analyzer for inspecting frequency distribution alongside listening. Available in FUN Analysis Pack.
+- [FUN Loudness Meter](https://funtasiaaudio.github.io/catalog/en/fun-loudness-meter.html): Loudness meter for evaluating audio level beyond peak readings alone. Available in FUN Analysis Pack.
+- [FUN Oscilloscope](https://funtasiaaudio.github.io/catalog/en/fun-oscilloscope.html): Oscilloscope for inspecting audio waveforms over time, including transients and changes in shape. Available in FUN Analysis Pack.
+- [FUN Stereo Meter](https://funtasiaaudio.github.io/catalog/en/fun-stereo-meter.html): Stereo analysis tool for visualizing stereo behavior and supporting decisions about placement and width alongside mono listening. Available in FUN Analysis Pack.
+- [FUN Spectrogram](https://funtasiaaudio.github.io/catalog/en/fun-spectrogram.html): Spectrogram for visualizing frequency content over time and examining changes in timbre and transient events. Available in FUN Analysis Pack.
+- [FUN Tuner](https://funtasiaaudio.github.io/catalog/en/fun-tuner.html): Monophonic chromatic tuner showing note, frequency and cents deviation, with A4 reference 400–480 Hz, nine themes and zero-added-latency audio passthrough. Available in FUN Analysis Pack.
+- [FUN Dual Pan](https://funtasiaaudio.github.io/catalog/en/fun-dual-pan.html): Independent left/right positioning with input balance, linked controls, selectable pan law and mono check. Available in FUN Stereo Pack.
+- [FUN Stereo Width](https://funtasiaaudio.github.io/catalog/en/fun-stereo-width.html): Adjust stereo width from 0% mono to 200% expanded stereo, with stereo-field and correlation monitoring plus mono check. Available in FUN Stereo Pack.
+- [FUN Clipper](https://funtasiaaudio.github.io/catalog/en/fun-clipper.html): Peak clipping with adjustable knee, up to 16× oversampling and minimum/linear-phase filtering for deliberate peak shaping. Available in FUN Clipper & Limiter Pack.
+- [FUN Limiter](https://funtasiaaudio.github.io/catalog/en/fun-limiter.html): Peak limiter with lookahead, true peak processing, stereo link, auto release and oversampling up to 16×. Available in FUN Clipper & Limiter Pack.
+- [FUN Compressor](https://funtasiaaudio.github.io/catalog/en/fun-compressor.html): Compressor for controlling level variation and shaping musical dynamics. Available in FUN Dynamics Pack.
+- [FUN Gate / Expander](https://funtasiaaudio.github.io/catalog/en/fun-gate-expander.html): Gate/expander for attenuating quieter signals and managing unwanted background sound. Available in FUN Dynamics Pack.
+- [FUN Transient Shaper](https://funtasiaaudio.github.io/catalog/en/fun-transient-shaper.html): Transient shaping for adjusting the relationship between attacks and sustained sound. Available in FUN Dynamics Pack.
+- [FUN De-Esser](https://funtasiaaudio.github.io/catalog/en/fun-de-esser.html): Vocal de-esser with quiet-sibilance detection, input/output spectrum, gain-reduction metering and reduction, sensitivity, frequency, width, mix and output controls. Available in FUN Dynamics Pack.
+- [FUN HPF / FUN High Pass](https://funtasiaaudio.github.io/catalog/en/fun-hpf.html): Fourth-order Butterworth high-pass filter, 20 Hz–3 kHz cutoff, default 200 Hz and 24 dB/oct slope. Available in FUN Basic Filter Pack.
+- [FUN LPF / FUN Low Pass](https://funtasiaaudio.github.io/catalog/en/fun-lpf.html): Fourth-order Butterworth low-pass filter, 20 Hz–20 kHz cutoff, default 20 kHz and 24 dB/oct slope. Available in FUN Basic Filter Pack.
+- [FUN BPF / FUN Band Pass](https://funtasiaaudio.github.io/catalog/en/fun-bpf.html): Band-pass filter combining independent high- and low-pass sections, each 20 Hz–20 kHz, defaults 200 Hz/2.5 kHz, fourth-order Butterworth per section. Available in FUN Basic Filter Pack.
+- [FUN Test Tone](https://funtasiaaudio.github.io/catalog/en/fun-test-tone.html): Test signal generator for sine, square, saw, white/pink noise and 20 Hz–20 kHz sweeps. Start with low monitor volume. Available in FUN Developer Pack.
+- [FUN Test EQ](https://funtasiaaudio.github.io/catalog/en/fun-test-eq.html): Six-band digital EQ without de-cramping, intended as a reference for comparing high-frequency response behavior with tools such as FUN EQ. Available in FUN Developer Pack.
+
+## Installation, tutorials and FAQ
+
+- [How to install VST3 plugins on Windows](https://funtasiaaudio.github.io/guides/en/vst3-installation.html): Extract the ZIP, install the Windows x64 VST3 bundle in the standard folder, and rescan in a compatible DAW.
+- [What is VST3? Effects vs virtual instruments](https://funtasiaaudio.github.io/guides/en/vst3-basics.html): VST3 is an audio plugin standard developed by Steinberg. Compatible hosts such as DAWs use it for audio processing and virtual instruments.
+- [What is sidechain ducking? Kick and bass workflow](https://funtasiaaudio.github.io/guides/en/sidechain-ducking.html): Sidechain processing uses a detection signal separate from the audio being processed. Ducking can reduce bass level when a kick plays.
+- [What is true peak? Sample peak vs dBTP](https://funtasiaaudio.github.io/guides/en/true-peak.html): Sample peak measures the largest absolute digital sample value. True peak estimates the maximum of the reconstructed continuous-time waveform, expressed in dBTP.
+- [Getting started with Fantasia: install and play libraries](https://funtasiaaudio.github.io/guides/en/fantasia-getting-started.html): Fantasia is a Windows x64 VST3 multisampler. Install the instrument and the chosen dedicated library separately.
+- [FUNtasia Audio FAQ](https://funtasiaaudio.github.io/guides/en/faq.html): Official guidance on compatibility, free products, installation, libraries, quality assurance and support.
+
+## Additional DSP and MIDI knowledge
+
+- [LUFS, RMS and peak: what is the difference?](https://funtasiaaudio.github.io/guides/en/loudness-lufs-rms.html): LUFS estimates perceived loudness, RMS measures root mean square amplitude, and peak measures maximum amplitude.
+- [Minimum phase vs linear phase filters](https://funtasiaaudio.github.io/guides/en/minimum-linear-phase.html): Minimum phase minimizes phase lag for a given magnitude response among causal stable realizations; linear phase has constant group delay in the relevant band.
+- [Mid/Side processing and stereo correlation](https://funtasiaaudio.github.io/guides/en/mid-side-correlation.html): Mid/Side converts left and right into common and difference components. Correlation describes the relationship between channels.
+- [Parametric EQ and de-cramping explained](https://funtasiaaudio.github.io/guides/en/parametric-eq-decramping.html): Parametric EQ shapes tone with frequency, gain and Q. De-cramping aims to correct response distortion near Nyquist in digital EQ designs.
+- [Chorus vs flanger vs phaser](https://funtasiaaudio.github.io/guides/en/chorus-flanger-phaser.html): Chorus and flanger mainly use modulated delays; phasers typically use filters that change phase.
+- [Physical modeling instruments and modal synthesis](https://funtasiaaudio.github.io/guides/en/physical-modeling.html): Physical modeling generates sound using mathematical models of vibration and excitation. Modal synthesis combines resonant vibration modes.
+- [What is an MSEG envelope?](https://funtasiaaudio.github.io/guides/en/mseg-envelopes.html): A multi-segment envelope generator (MSEG) defines time-varying values using several segments or nodes.
+- [MIDI CC and articulations explained](https://funtasiaaudio.github.io/guides/en/midi-cc-articulations.html): MIDI Control Change (CC) sends controller information such as volume and expression. Articulation describes a playing technique or way a note sounds.
 
 ## FUNtasia Studio
 

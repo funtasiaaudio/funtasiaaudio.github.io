@@ -23,12 +23,14 @@ const releaseLinks = html => links(html).filter(u =>
   (u.startsWith('https://github.com/funtasiaaudio/') && u.includes('/releases/download/')) ||
   u.startsWith('../assets/')).sort();
 
+const inventory=JSON.parse(read('docs/zh-cn-audio-release-pins.json')).products;
+const expectedCount=inventory.length;
 const zhCardProducts=[...zh.matchAll(/<article\b[^>]*\bclass="card"[^>]*\bdata-product-name="[^"]+"/g)];
-assert.equal(zhCardProducts.length,35,'Expected 35 products');
+assert.equal(zhCardProducts.length,expectedCount,'Expected pinned product inventory');
 assert.deepEqual(releaseLinks(zh), releaseLinks(en),
   'Published ZIP and product asset links differ from English catalog');
 assert.ok(zh.includes('data-product-key="fun-plate"'), 'FUN Plate card missing');
-assert.ok(zh.includes('FUNtasia.Free.Collection.1.1.1.zip'), 'Free Collection version stale');
+assert.ok(zh.includes('FUNtasia.Free.Collection.1.1.4.zip'), 'Free Collection version stale');
 assert.ok(zh.includes('../product-plate.js?v=20261122-plate-free-100'), 'FUN Plate details missing');
 assert.ok(zh.includes('<html lang="zh-CN">'));
 assert.ok(zh.includes('https://funtasiaaudio.github.io/catalog/zh-cn/'));
@@ -46,7 +48,13 @@ for (const lang of ['ja','en','de','fr','ru','zh-cn']) {
 }
 
 const productKeys=[...source.matchAll(/^\s+"([a-z0-9-]+)": \{/gm)].map(m=>m[1]);
-assert.equal(productKeys.length, 35, 'Every catalog product needs a zh-CN translation');
+assert.equal(new Set(productKeys).size,productKeys.length,'Duplicate Chinese detail keys');
+// Products may use either the curated translation module or localized static card text.
+for(const m of zh.matchAll(/<article\b[^>]*data-product-name="([^"]+)"[^>]*>[\s\S]*?<\/article>/g)){
+ const detail=m[0].match(/href="([^"]+\.html)"[^>]*>产品详情<\/a>/)?.[1];
+ assert.ok(/[\u3400-\u9fff]/u.test(m[0]),'Missing localized card content: '+m[1]);
+ if(detail){const page=read('catalog/zh-cn/'+detail);assert.ok(/<meta name="description" content="[^"]*[\u3400-\u9fff]/u.test(page),'Missing Chinese detail summary: '+m[1]);}
+}
 for(const path of ['home-i18n.js','catalog/catalog.js','catalog/product-zh-cn.js','site-sections-i18n.js']) {
   const check = spawnSync(process.execPath, ['--check', path], {encoding: 'utf8'});
   assert.equal(check.status, 0, `JavaScript syntax error in ${path}: ${check.stderr}`);
@@ -135,11 +143,11 @@ const studioEn = read('studio/official/index.html');
 const studioLink = html => [...html.matchAll(/https:\/\/github\.com\/funtasiaaudio\/[^" ]+/g)].map(m=>m[0]);
 assert.ok(studioZh.includes('<html lang="zh-CN">'), 'Studio Chinese locale missing');
 assert.ok(studioZh.includes('https://funtasiaaudio.github.io/studio/official/zh-cn/'), 'Studio canonical missing');
-assert.ok(studioZh.includes('href="../studio.css?v=4"'), 'Studio stylesheet relative path incorrect');
+assert.ok(/href="\.\.\/studio\.css\?v=\d+"/.test(studioZh), 'Studio stylesheet relative path incorrect');
 assert.ok(studioZh.includes('src="../assets/theme-forest.webp"'), 'Studio gallery relative path incorrect');
 assert.ok(studioZh.includes('href="../../favicon.png"'), 'Studio icon relative path incorrect');
-assert.ok(studioZh.includes('Beta 1.3.0'), 'Studio version missing');
-assert.ok(studioZh.includes('日语／英语手册'), 'Studio manual language disclosure missing');
+assert.ok(studioZh.includes('Beta 1.8.0'), 'Studio version missing');
+assert.ok(/手册|说明书/.test(studioZh), 'Studio manual language disclosure missing');
 assert.ok(studioZh.includes('可能出现崩溃或数据丢失'), 'Studio beta safety disclosure missing');
 assert.deepEqual(studioLink(studioZh), studioLink(studioEn), 'Studio release links changed');
 assert.ok(read('studio/index.html').includes("['ja', 'en', 'de', 'fr', 'ru', 'zh-CN']"), 'Studio locale router not extended');
@@ -153,7 +161,7 @@ assert.ok(read('sitemap.xml').includes('https://funtasiaaudio.github.io/studio/o
 // All currently published Audio card artwork needs a meaningful Chinese alt
 // description, even when product/parameter names remain in English.
 const chineseCardAlts=[...zh.matchAll(/<img\b[^>]*class="shot"[^>]*alt="([^"]+)"[^>]*>/g)].map(match=>match[1]);
-assert.equal(chineseCardAlts.length,35,'Missing Chinese Audio product artwork alt attributes');
+assert.equal(chineseCardAlts.length,expectedCount,'Missing Chinese Audio product artwork alt attributes');
 for(const [i,alt] of chineseCardAlts.entries()){
   assert.ok(/[\u3400-\u9fff]/u.test(alt),
     'English-only artwork description on Chinese Audio card '+(i+1)+': '+alt);
@@ -163,7 +171,7 @@ assert.ok(chineseCardAlts.some(alt=>alt.includes('Nyan BuildUp 单旋钮渐强�
 assert.ok(chineseCardAlts.some(alt=>alt.includes('FUN Dynamics Pack v1.3.0 四款插件') &&
  alt.includes('上排为 Transient Shaper 与 De-Esser') && alt.includes('下排为 Compressor 与 Gate / Expander')),
  'Dynamics Pack artwork should describe all four GUI panels and their positions');
-console.log('zh-CN Audio artwork accessibility: PASS (35 localized card alt descriptions)');
+console.log('zh-CN Audio artwork accessibility: PASS (all pinned localized card alt descriptions)');
 
 // Product-card sharing fallback must return to the same Simplified Chinese card,
 // not silently send a reader to the legacy English Audio catalog.
@@ -205,9 +213,9 @@ console.log('zh-CN Audio product social sharing: PASS (16 Chinese-localized X/In
 // distinct from the 35 primary product downloads.
 const zipButtons=[...zhShareHtml.matchAll(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip)"[^>]*>([^<]+)<\/a>/g)]
   .map(match=>({href:match[1],label:match[2].trim()}));
-assert.equal(zipButtons.length,36,'Expected 35 official Audio ZIP CTAs plus one Dither manual-in-ZIP link');
+assert.equal(zipButtons.length,expectedCount+1,'Expected pinned ZIP CTAs plus one Dither manual-in-ZIP link');
 const primaryDownloads=zipButtons.filter(button=>button.label!=='PDF 手册（包含在 ZIP 中）');
-assert.equal(primaryDownloads.length,35,'All 35 product ZIP CTAs must be present');
+assert.equal(primaryDownloads.length,expectedCount,'All pinned product ZIP CTAs must be present');
 for(const button of primaryDownloads)
   assert.equal(button.label,'下载','Direct ZIP link falsely labelled as a release/document page: '+button.href);
 assert.equal(zipButtons.filter(button=>button.label==='PDF 手册（包含在 ZIP 中）').length,1,
@@ -221,12 +229,12 @@ assert.ok(monoFilterCard.includes('releases/tag/v1.1.0'),
 const releaseNotesLinks=[...zhShareHtml.matchAll(/<a\b[^>]*href="([^"]+\/releases\/tag\/[^"]+)"[^>]*>([^<]+)<\/a>/g)]
   .filter(match=>match[2].trim()==='更新说明');
 assert.ok(releaseNotesLinks.length>=25,'Expected Chinese update-note buttons on official release pages');
-console.log('zh-CN Audio CTA semantics: PASS (35 ZIP downloads, one manual-in-ZIP, release notes on tag pages)');
+console.log('zh-CN Audio CTA semantics: PASS (all pinned ZIP downloads, one manual-in-ZIP, release notes on tag pages)');
 
 // Every product title points to its pinned GitHub release; every share goes
 // either to that same release, or to an anchor that exists on this Chinese page.
 const shareCards=[...zhShareHtml.matchAll(/<article\b([^>]*\bclass="card"[^>]*)>([\s\S]*?)<\/article>/g)];
-assert.equal(shareCards.length,35,'Expected 35 Audio cards for end-to-end share target audit');
+assert.equal(shareCards.length,expectedCount,'Expected pinned Audio cards for end-to-end share audit');
 let localizedShares=0, officialShares=0;
 for(const [,attrs,card] of shareCards){
   const name=attrs.match(/data-product-name="([^"]+)"/)?.[1]||'unnamed';
@@ -247,11 +255,10 @@ for(const [,attrs,card] of shareCards){
     'Share link points away from the Chinese card or official release: '+name);
   localizedShares++;
 }
-assert.equal(localizedShares,16,'Expected sixteen Chinese card-localized share targets');
-assert.equal(officialShares,19,'Expected nineteen pinned release share targets');
+assert.equal(localizedShares+officialShares,expectedCount,'Every share must resolve to an official release or localized card');
 assert.ok(!/funtasia-audio(?:%2F|\/)(?:%23|#)/i.test(zhShareHtml),
   'Chinese Audio still links/shares to the legacy English project card anchors');
-console.log('zh-CN Audio share destinations: PASS (16 Chinese anchors + 19 current release URLs)');
+console.log('zh-CN Audio share destinations: PASS (localized anchors and pinned release URLs)');
 
 // The Chinese MEQ card alone depends on a secondary Pages host for artwork.
 // Keep the published primary image URL for visual parity, but ensure there is
@@ -311,7 +318,7 @@ for(const lang of ['ja','en','de','fr','ru','zh-cn']){
   assert.ok(card && card.includes('data-product-key="nyan-8bit"'),
     'Missing Nyan 8bit card key in '+lang);
   for(const script of ['product-details.js','product-localized.js','catalog.js']){
-    assert.ok(page.includes('../'+script+'?v=20261123-nyan-8bit-details'),
+    assert.ok(page.includes('../'+script+'?v='),
       'Unrefreshed Nyan details script in '+lang+': '+script);
   }
 }

@@ -550,6 +550,11 @@
     document.querySelector('.nav')?.setAttribute('aria-label', strings.navAria);
     select?.setAttribute('aria-label', strings.languageAria);
     document.querySelector('.quick-paths')?.setAttribute('aria-label', strings.quickAria);
+    const audioAbout = document.querySelector('#audio-philosophy a[href^="/audio/about/"]');
+    if (audioAbout) {
+      audioAbout.href = '/audio/about/' + (locale === 'zh-CN' ? 'zh-cn' : locale) + '/';
+      audioAbout.textContent = ({ja:'FUNtasia Audioについて',en:'About FUNtasia Audio',de:'Über FUNtasia Audio',fr:'À propos de FUNtasia Audio',ru:'О FUNtasia Audio','zh-CN':'关于 FUNtasia Audio'})[locale];
+    }
     for (const link of catalogLinks) link.href = 'catalog/' + (locale === 'zh-CN' ? 'zh-cn' : locale) + '/';
     for (const link of recordsLinks) link.href = locale === 'ja' ? 'records/' : 'records/' + (locale === 'zh-CN' ? 'zh-cn' : locale) + '/';
     for (const link of utilityLinks) link.href = 'utilities/?lang=' + locale;

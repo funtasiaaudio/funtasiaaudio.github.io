@@ -93,6 +93,11 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Velocity layers and round robin](https://funtasiaaudio.github.io/guides/en/velocity-layers-round-robin.html): Sampling principles with practical library examples.
 - [Published validation records](https://funtasiaaudio.github.io/guides/en/validation-records.html): Version-specific developer-reported results with official release links.
 
+- [What is FDN reverb? Decay and feedback explained](https://funtasiaaudio.github.io/guides/en/fdn-reverb.html): A feedback delay network (FDN) produces dense reverberation by mixing the outputs of several delay lines and feeding them back into the network.
+- [Waveshaping and oversampling explained](https://funtasiaaudio.github.io/guides/en/waveshaping-oversampling.html): Waveshaping changes timbre by applying a nonlinear transfer function y=f(x) to input amplitude x, generating harmonics.
+- [What is dither? Bit depth and final export](https://funtasiaaudio.github.io/guides/en/dither-bit-depth.html): Dither adds a small noise signal before integer PCM quantization, turning signal-correlated quantization error into noise-like error.
+- [What is DC offset? Audio and high-pass filtering](https://funtasiaaudio.github.io/guides/en/dc-offset-filtering.html): DC offset is a shift of an audio waveform’s mean away from zero. It can arise from nonlinear processing or recording equipment.
+
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.

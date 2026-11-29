@@ -1,0 +1,3 @@
+# Static product pages
+
+Run `node scripts/generate-product-pages.mjs` from the repository root after editing the existing catalog or description data. The script parses data literals, not executable browser code. Review generated diffs, translations, release links and prices before deployment. Chinese summaries are included for gaps in the existing data; English technical detail is explicitly marked with its language. Update the inventory guard and remove obsolete pages/sitemap entries when adding or retiring catalog items. No ratings or invented prices are generated. Product images may be concept art.

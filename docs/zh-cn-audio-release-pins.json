@@ -23,6 +23,15 @@
       "sha256": "705940fcab9ee8621cdb2d7cfc3f05289d7348f901d4abed02125ebc7ddea10e"
     },
     {
+      "name": "Lumina Pan Flute",
+      "repository": "Lumina-Pan-Flute",
+      "tag": "v1.0.0",
+      "asset": "Lumina.Pan.Flute.zip",
+      "version": "v1.0.0",
+      "bytes": 284722658,
+      "sha256": "0ad289d62303deed1454820ad45e920221a3365edaba3bdc7c16d620fad5be9b"
+    },
+    {
       "name": "Selene Strings",
       "repository": "Selene-Strings",
       "tag": "v1.0.0",

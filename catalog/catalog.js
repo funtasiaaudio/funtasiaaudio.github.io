@@ -216,7 +216,9 @@ renderGenres();filter();openLinkedLibrary();
 if (localeFilter === 'zh-CN') {
   document.addEventListener('click', (event) => {
     const anchor = event.target.closest?.('a.mini-btn[href]');
-    if (!anchor || !/\/releases\/download\/|\.zip(?:[?#]|$)/i.test(anchor.href)) return;
+    // Only the localized product ZIP CTA counts; artwork and manual links do not.
+    if (!anchor || anchor.classList.contains('image-download-btn') ||
+        !/\.zip$/i.test(new URL(anchor.href).pathname) || anchor.textContent.trim() !== '下载') return;
     const product = anchor.closest('[data-product-name]');
     if (!product) return;
     window.dataLayer = window.dataLayer || [];

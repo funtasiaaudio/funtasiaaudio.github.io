@@ -2,7 +2,7 @@
   "schema": "funtasia-audio-catalog-release-pins-v1",
   "verifiedOn": "2026-11-29",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Luciela Hammered Dulcimer v1.0.0 metadata verified 2026-11-29.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -75,6 +75,15 @@
       "version": "v1.0.0",
       "bytes": 58656737,
       "sha256": "ed7bfc755badc848f1deff85c84831ce1f7c05cdc3862d3ac2a1b37c0dc622f4"
+    },
+    {
+      "name": "Luciela Hammered Dulcimer",
+      "repository": "Luciela-Hammered-Dulcimer",
+      "tag": "v1.0.0",
+      "asset": "Luciela.Hammered.Dulcimer.zip",
+      "version": "v1.0.0",
+      "bytes": 91786323,
+      "sha256": "388d1890e72f72319e090ae4831b045a0ae2351ea82eddee3d40e4343bff8be2"
     },
     {
       "name": "FUNtasia Free Collection",

@@ -8,6 +8,7 @@ import { once } from 'node:events';
 import { chromium } from 'playwright';
 
 const root = process.cwd();
+const expectedCount=JSON.parse(await fs.readFile(path.join(root,'docs/zh-cn-audio-release-pins.json'),'utf8')).products.length;
 const dir = path.join(root, 'artifacts', 'zh-cn-site-browser');
 await fs.mkdir(dir, {recursive:true});
 const types = {
@@ -181,10 +182,10 @@ try {
           label+' English PDF language not disclosed: '+enManualLabels.join(' | '));
         // Browser DOM: a direct asset ZIP link must say "download", not "release notes".
         const zipAnchors=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"]');
-        verify(await zipAnchors.count()===35,
-          label+' expected 34 official ZIP downloads plus Dither bundled PDF link');
+        verify(await zipAnchors.count()===expectedCount+1,
+          label+' expected pinned official ZIP downloads plus Dither bundled PDF link');
         const zipLabels=await zipAnchors.allTextContents();
-        verify(zipLabels.filter(text=>text.trim()==='下载').length===34,
+        verify(zipLabels.filter(text=>text.trim()==='下载').length===expectedCount,
           label+' a ZIP download is incorrectly labelled as release notes: '+zipLabels.join(' | '));
         verify(zipLabels.filter(text=>text.trim()==='PDF 手册（包含在 ZIP 中）').length===1,
           label+' the Dither manual-in-ZIP label is inaccurate');
@@ -196,16 +197,16 @@ try {
           .includes('/FUN-MonoFilter/releases/tag/v1.1.0'),
           label+' MonoFilter official release page became inaccessible');
         const cards=page.locator('[data-product-name]');
-        verify(await cards.count()===34,label+' expected 34 catalog products');
+        verify(await cards.count()===expectedCount,label+' expected pinned catalog products');
         const count=await page.locator('#product-count').textContent();
-        verify(count.includes('34'),label+' total product counter: '+count);
+        verify(count.includes(String(expectedCount)),label+' total product counter: '+count);
         await page.locator('[data-filter="effect"]').click();
         const effectCount=await page.locator('[data-product-name]:not([hidden])').count();
-        verify(effectCount>0&&effectCount<34,label+' effects filter '+effectCount);
+        verify(effectCount>0&&effectCount<expectedCount,label+' effects filter '+effectCount);
         await page.locator('[data-filter="all"]').click();
         await page.locator('#product-search').fill('FUN Plate');
         const matched=await page.locator('[data-product-name]:not([hidden])').count();
-        verify(matched>=1&&matched<34,label+' search results '+matched);
+        verify(matched>=1&&matched<expectedCount,label+' search results '+matched);
         await page.locator('#product-search').fill('ChineseQaUnlikelyNoMatch98765');
         verify(await page.locator('[data-product-name]:not([hidden])').count()===0,label+' search no-results');
         verify(await page.locator('#empty-state').isVisible(),label+' no-results state');
@@ -588,7 +589,7 @@ try {
   verify(legacyAlts.length===0,'Chinese catalog has untranslated image descriptions: '+legacyAlts.join('; '));
   const cardAlts=await aliasPage.locator('article.card img.shot').evaluateAll(images=>
     images.map(img=>img.getAttribute('alt')||''));
-  verify(cardAlts.length===34,'Expected all 34 Audio card image descriptions');
+  verify(cardAlts.length===expectedCount,'Expected all pinned Audio card image descriptions');
   verify(cardAlts.every(alt=>/[\u3400-\u9fff]/u.test(alt)),
     'Some Chinese catalog artwork descriptions are still entirely English: '+
     cardAlts.filter(alt=>!/[\u3400-\u9fff]/u.test(alt)).join(' | '));

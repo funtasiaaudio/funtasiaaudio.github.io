@@ -1,17 +1,98 @@
 {
   "schema": "funtasia-audio-catalog-release-pins-v1",
-  "verifiedOn": "2026-11-23 JST",
+  "verifiedOn": "2026-11-29",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8).",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained.",
   "products": [
+    {
+      "name": "Leonia Brass",
+      "repository": "Leonia-Brass",
+      "tag": "v1.1.0",
+      "asset": "Leonia.Brass.zip",
+      "version": "v1.1.0",
+      "bytes": 1486635650,
+      "sha256": "66c1ed003db8327fa9eab88c3cd3aaa7dcb5962f424c4e9d85362cf4100e48df"
+    },
+    {
+      "name": "Lumina Woodwinds",
+      "repository": "Lumina-Woodwinds",
+      "tag": "v1.0.0",
+      "asset": "Lumina.Woodwinds.zip",
+      "version": "v1.0.0",
+      "bytes": 1590216598,
+      "sha256": "705940fcab9ee8621cdb2d7cfc3f05289d7348f901d4abed02125ebc7ddea10e"
+    },
+    {
+      "name": "Selene Strings",
+      "repository": "Selene-Strings",
+      "tag": "v1.0.0",
+      "asset": "Selene.Strings.zip",
+      "version": "v1.0.0",
+      "bytes": 1455749737,
+      "sha256": "305870cd6d88edbe50e938f22f99ca1f81e9944d01cee4f2ead0f560152d5a59"
+    },
+    {
+      "name": "Noela Orchestral Percussion",
+      "repository": "Noela-Orchestral-Percussion",
+      "tag": "v1.0.0",
+      "asset": "Noela.Orchestral.Percussion.zip",
+      "version": "v1.0.0",
+      "bytes": 600385430,
+      "sha256": "685fd83c47b818dc81d2a3c8e13c8e54a952e214a31f3341a9f57a37499db024"
+    },
+    {
+      "name": "Mireille Acoustic Bass",
+      "repository": "Mireille-Acoustic-Bass",
+      "tag": "v1.0.0",
+      "asset": "Mireille.Acoustic.Bass.zip",
+      "version": "v1.0.0",
+      "bytes": 2092735662,
+      "sha256": "c4d2cbbcf496086366dd6f9a1f4004ee0687c6d70e424231e26e3c4dc3ad1a9d"
+    },
+    {
+      "name": "Selene Piano",
+      "repository": "selene-piano",
+      "tag": "v0.6.0",
+      "asset": "Selene.Piano.0.6.0.zip",
+      "version": "v0.6.0",
+      "bytes": 37435140,
+      "sha256": "bed5d73ed40fea723f4a4a3396990452ae2c2cc10939249a62d74345f4eae6e1"
+    },
+    {
+      "name": "Myrie Harpsichord",
+      "repository": "myrie-harpsichord",
+      "tag": "v1.0.0",
+      "asset": "Myrie.Harpsichord.1.0.0.zip",
+      "version": "v1.0.0",
+      "bytes": 848315035,
+      "sha256": "8e384b0e1acc8352908d5daa1881b960b61400fed8741ec606adb30df8fa3e6e"
+    },
+    {
+      "name": "Luciela Harp",
+      "repository": "Luciela-Harp",
+      "tag": "v1.0.0",
+      "asset": "Luciela.Harp.1.0.0.zip",
+      "version": "v1.0.0",
+      "bytes": 58656737,
+      "sha256": "ed7bfc755badc848f1deff85c84831ce1f7c05cdc3862d3ac2a1b37c0dc622f4"
+    },
     {
       "name": "FUNtasia Free Collection",
       "repository": "FUNtasia-Free-Collection",
-      "tag": "v1.1.1",
-      "asset": "FUNtasia.Free.Collection.1.1.1.zip",
-      "version": "v1.1.1",
-      "bytes": 554687940,
-      "sha256": "1ee002d88a953ea4197135213febe4592c3d2e2ed49ab1deedf95d7c43381548"
+      "tag": "v1.1.4",
+      "asset": "FUNtasia.Free.Collection.1.1.4.zip",
+      "version": "v1.1.4",
+      "bytes": 573403144,
+      "sha256": "de76fdcf20b44fec09a714b125d0f1e39a9498836c01eebded2f92f64682c6a9"
+    },
+    {
+      "name": "FUN Delay",
+      "repository": "FUN-Delay",
+      "tag": "v1.0.0",
+      "asset": "FUN.Delay.1.0.0.zip",
+      "version": "v1.0.0",
+      "bytes": 5365800,
+      "sha256": "ddedd5687cc130e29e652d6ddfd6aa18af75690e131c4368b2bedbfd40e8dc65"
     },
     {
       "name": "FUN Plate",
@@ -21,6 +102,15 @@
       "version": "v1.0.0",
       "bytes": 16311514,
       "sha256": "6460e8ee848a88b23440151c761206cdfb6c8d46bb2636f5bbee7cca8535a7d0"
+    },
+    {
+      "name": "Fantasia",
+      "repository": "Fantasia",
+      "tag": "v1.1.2",
+      "asset": "Fantasia.1.1.2.zip",
+      "version": "v1.1.2",
+      "bytes": 12098906,
+      "sha256": "c68c05e2d1e54d06700466717b617b1295009590c1083882dad7ba7f1144b38c"
     },
     {
       "name": "Nyan 8bit",
@@ -48,6 +138,15 @@
       "version": "v1.0.0",
       "bytes": 23231035,
       "sha256": "e3d519fdca3fb666a732cce9681c0f93c6c74cc007423b0e7f7ff88b0a752ab1"
+    },
+    {
+      "name": "FUN Saturator &amp; Distortion Pack",
+      "repository": "FUN-Saturator-Distortion-Pack",
+      "tag": "v1.0.0",
+      "asset": "FUN.Saturator.Distortion.Pack.1.0.0.zip",
+      "version": "v1.0.0",
+      "bytes": 13357520,
+      "sha256": "a1e3b76ffa68cfcdb00b83dd852ce9ce68dbc2b968eb121facf3cc019f94ccf1"
     },
     {
       "name": "FUN Motion Pack",

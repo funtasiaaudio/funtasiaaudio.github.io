@@ -22,6 +22,9 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Quality assurance (English)](https://funtasiaaudio.github.io/quality/en/): Plugin validation, testing practices, and quality information.
 - [Quality assurance (Japanese)](https://funtasiaaudio.github.io/quality/ja/): Japanese-language quality assurance information.
 
+- [Fantasia Libraries (English)](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Free orchestral and acoustic instruments, compatibility and setup.
+- [Fantasia Libraries (Japanese)](https://funtasiaaudio.github.io/catalog/ja/fantasia-libraries.html): Dedicated instrument library guide.
+
 ## Official Audio product pages (English)
 
 - [Leonia Brass](https://funtasiaaudio.github.io/catalog/en/leonia-brass.html): Fantasia instrument library; requires Fantasia.

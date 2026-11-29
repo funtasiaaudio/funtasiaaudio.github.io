@@ -98,6 +98,40 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [What is dither? Bit depth and final export](https://funtasiaaudio.github.io/guides/en/dither-bit-depth.html): Dither adds a small noise signal before integer PCM quantization, turning signal-correlated quantization error into noise-like error.
 - [What is DC offset? Audio and high-pass filtering](https://funtasiaaudio.github.io/guides/en/dc-offset-filtering.html): DC offset is a shift of an audio waveform’s mean away from zero. It can arise from nonlinear processing or recording equipment.
 
+## Individual plugins included in packs
+
+- [Pack plugin directory](https://funtasiaaudio.github.io/catalog/en/pack-plugins.html): Individual VST3 effects distributed in their parent pack.
+- [FUN Saturator](https://funtasiaaudio.github.io/catalog/en/fun-saturator.html): Harmonic saturation for tonal shaping and texture. Match listening levels when comparing the dry and processed sound. Available in FUN Saturator & Distortion Pack.
+- [FUN Distortion](https://funtasiaaudio.github.io/catalog/en/fun-distortion.html): Creative distortion for more pronounced sound shaping. Explore altered textures on drums, bass and synths. Available in FUN Saturator & Distortion Pack.
+- [FUN Tape Stop / Start](https://funtasiaaudio.github.io/catalog/en/fun-tape-stop.html): Tape-style slowdown, stopping and speed-up effects, with adjustable timing, transport curves and dry/wet blend for transitions. Available in FUN Motion Pack.
+- [FUN Auto Pan](https://funtasiaaudio.github.io/catalog/en/fun-auto-pan.html): Create stereo movement with editable pan curves, DAW sync, phase, width, retrigger, pan slew and dry/wet mix. Available in FUN Motion Pack.
+- [FUN Chorus](https://funtasiaaudio.github.io/catalog/en/fun-chorus.html): Smooth random chorus modulation with up to seven voices for gentle thickening and stereo movement. Available in FUN Modulation Pack.
+- [FUN Flanger](https://funtasiaaudio.github.io/catalog/en/fun-flanger.html): Stereo moving-delay flanger with feedback controls, five LFO waveforms and factory presets. Available in FUN Modulation Pack.
+- [FUN Phaser](https://funtasiaaudio.github.io/catalog/en/fun-phaser.html): Multi-stage allpass phaser with 2–16 stages, five waveforms, feedback tone and stereo feedback link. Available in FUN Modulation Pack.
+- [FUN Bitcrusher](https://funtasiaaudio.github.io/catalog/en/fun-bitcrusher.html): Bit-depth reduction for gritty quantization textures and creative digital distortion. Available in FUN Lo-Fi Pack.
+- [FUN Downsampler](https://funtasiaaudio.github.io/catalog/en/fun-downsampler.html): Sample-rate reduction for rough, retro digital textures, distinct from bit-depth reduction. Available in FUN Lo-Fi Pack.
+- [FUN Time Align](https://funtasiaaudio.github.io/catalog/en/fun-time-align.html): Independent L/R delays of 0–100 ms, editable in samples or milliseconds, with link, time-difference display, mono check, presets and undo/redo. Available in FUN Utility Pack.
+- [FUN Channel](https://funtasiaaudio.github.io/catalog/en/fun-channel.html): Channel utility with seven routing modes including L/R swap, mono sum and M/S encode/decode, independent polarity and mute, and five monitor modes. Available in FUN Utility Pack.
+- [FUN Analyzer](https://funtasiaaudio.github.io/catalog/en/fun-analyzer.html): Spectrum analyzer for inspecting frequency distribution alongside listening. Available in FUN Analysis Pack.
+- [FUN Loudness Meter](https://funtasiaaudio.github.io/catalog/en/fun-loudness-meter.html): Loudness meter for evaluating audio level beyond peak readings alone. Available in FUN Analysis Pack.
+- [FUN Oscilloscope](https://funtasiaaudio.github.io/catalog/en/fun-oscilloscope.html): Oscilloscope for inspecting audio waveforms over time, including transients and changes in shape. Available in FUN Analysis Pack.
+- [FUN Stereo Meter](https://funtasiaaudio.github.io/catalog/en/fun-stereo-meter.html): Stereo analysis tool for visualizing stereo behavior and supporting decisions about placement and width alongside mono listening. Available in FUN Analysis Pack.
+- [FUN Spectrogram](https://funtasiaaudio.github.io/catalog/en/fun-spectrogram.html): Spectrogram for visualizing frequency content over time and examining changes in timbre and transient events. Available in FUN Analysis Pack.
+- [FUN Tuner](https://funtasiaaudio.github.io/catalog/en/fun-tuner.html): Monophonic chromatic tuner showing note, frequency and cents deviation, with A4 reference 400–480 Hz, nine themes and zero-added-latency audio passthrough. Available in FUN Analysis Pack.
+- [FUN Dual Pan](https://funtasiaaudio.github.io/catalog/en/fun-dual-pan.html): Independent left/right positioning with input balance, linked controls, selectable pan law and mono check. Available in FUN Stereo Pack.
+- [FUN Stereo Width](https://funtasiaaudio.github.io/catalog/en/fun-stereo-width.html): Adjust stereo width from 0% mono to 200% expanded stereo, with stereo-field and correlation monitoring plus mono check. Available in FUN Stereo Pack.
+- [FUN Clipper](https://funtasiaaudio.github.io/catalog/en/fun-clipper.html): Peak clipping with adjustable knee, up to 16× oversampling and minimum/linear-phase filtering for deliberate peak shaping. Available in FUN Clipper & Limiter Pack.
+- [FUN Limiter](https://funtasiaaudio.github.io/catalog/en/fun-limiter.html): Peak limiter with lookahead, true peak processing, stereo link, auto release and oversampling up to 16×. Available in FUN Clipper & Limiter Pack.
+- [FUN Compressor](https://funtasiaaudio.github.io/catalog/en/fun-compressor.html): Compressor for controlling level variation and shaping musical dynamics. Available in FUN Dynamics Pack.
+- [FUN Gate / Expander](https://funtasiaaudio.github.io/catalog/en/fun-gate-expander.html): Gate/expander for attenuating quieter signals and managing unwanted background sound. Available in FUN Dynamics Pack.
+- [FUN Transient Shaper](https://funtasiaaudio.github.io/catalog/en/fun-transient-shaper.html): Transient shaping for adjusting the relationship between attacks and sustained sound. Available in FUN Dynamics Pack.
+- [FUN De-Esser](https://funtasiaaudio.github.io/catalog/en/fun-de-esser.html): Vocal de-esser with quiet-sibilance detection, input/output spectrum, gain-reduction metering and reduction, sensitivity, frequency, width, mix and output controls. Available in FUN Dynamics Pack.
+- [FUN HPF / FUN High Pass](https://funtasiaaudio.github.io/catalog/en/fun-hpf.html): Fourth-order Butterworth high-pass filter, 20 Hz–3 kHz cutoff, default 200 Hz and 24 dB/oct slope. Available in FUN Basic Filter Pack.
+- [FUN LPF / FUN Low Pass](https://funtasiaaudio.github.io/catalog/en/fun-lpf.html): Fourth-order Butterworth low-pass filter, 20 Hz–20 kHz cutoff, default 20 kHz and 24 dB/oct slope. Available in FUN Basic Filter Pack.
+- [FUN BPF / FUN Band Pass](https://funtasiaaudio.github.io/catalog/en/fun-bpf.html): Band-pass filter combining independent high- and low-pass sections, each 20 Hz–20 kHz, defaults 200 Hz/2.5 kHz, fourth-order Butterworth per section. Available in FUN Basic Filter Pack.
+- [FUN Test Tone](https://funtasiaaudio.github.io/catalog/en/fun-test-tone.html): Test signal generator for sine, square, saw, white/pink noise and 20 Hz–20 kHz sweeps. Start with low monitor volume. Available in FUN Developer Pack.
+- [FUN Test EQ](https://funtasiaaudio.github.io/catalog/en/fun-test-eq.html): Six-band digital EQ without de-cramping, intended as a reference for comparing high-frequency response behavior with tools such as FUN EQ. Available in FUN Developer Pack.
+
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.

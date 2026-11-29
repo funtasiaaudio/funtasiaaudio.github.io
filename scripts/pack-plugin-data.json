@@ -1,0 +1,645 @@
+{
+  "packs": [
+    [
+      "fun-saturator-distortion-pack",
+      "FUN Saturator & Distortion Pack",
+      "FUN-Saturator-Distortion-Pack",
+      "v1.0.0",
+      "FUN.Saturator.Distortion.Pack.1.0.0.zip"
+    ],
+    [
+      "fun-motion-pack",
+      "FUN Motion Pack",
+      "FUN-Motion-Pack",
+      "v1.0.0",
+      "FUN.Motion.Pack.1.0.0.zip"
+    ],
+    [
+      "fun-modulation-pack",
+      "FUN Modulation Pack",
+      "FUN-Modulation-Pack",
+      "v1.0.0",
+      "FUN.Modulation.Pack.1.0.0.zip"
+    ],
+    [
+      "fun-lo-fi-pack",
+      "FUN Lo-Fi Pack",
+      "FUN-Lo-Fi-Pack",
+      "v1.0.0",
+      "FUN.Lo-Fi.Pack.1.0.0.zip"
+    ],
+    [
+      "fun-utility-pack",
+      "FUN Utility Pack",
+      "FUN-Utility-Pack",
+      "v1.1.0",
+      "FUN.Utility.Pack.1.1.0.zip"
+    ],
+    [
+      "fun-analysis-pack",
+      "FUN Analysis Pack",
+      "FUN-Analysis-Pack",
+      "v1.2.0",
+      "FUN.Analysis.Pack.1.2.0.zip"
+    ],
+    [
+      "fun-stereo-pack",
+      "FUN Stereo Pack",
+      "FUN-Stereo-Pack",
+      "v1.1.0",
+      "FUN.Stereo.Pack.1.1.0.zip"
+    ],
+    [
+      "fun-clipper-limiter-pack",
+      "FUN Clipper & Limiter Pack",
+      "FUN-Clipper-Limiter-Pack",
+      "v1.2.0",
+      "FUN.Clipper.Limiter.Pack1.2.0.zip"
+    ],
+    [
+      "fun-dynamics-pack",
+      "FUN Dynamics Pack",
+      "FUN-Dynamics-Pack",
+      "v1.3.0",
+      "FUN.Dynamics.Pack.1.3.0.zip"
+    ],
+    [
+      "basic-filter-pack",
+      "FUN Basic Filter Pack",
+      "FUN-Basic-Filter-Pack",
+      "v1.2.4",
+      "FUN.Filter.Pack.1.2.4.zip"
+    ],
+    [
+      "fun-developer-pack",
+      "FUN Developer Pack",
+      "FUN-Developer-Pack",
+      "v1.0.0",
+      "FUN.Developer.Pack.1.0.0.zip"
+    ]
+  ],
+  "items": [
+    [
+      "fun-saturator",
+      "FUN Saturator",
+      0,
+      "v1.0.9",
+      0,
+      [
+        "倍音を加えて音色や質感を整えるサチュレーションエフェクト。原音と加工後の音量を合わせて、必要な倍音の量を判断できます。",
+        "Harmonic saturation for tonal shaping and texture. Match listening levels when comparing the dry and processed sound.",
+        "Harmonische Sättigung zur Klangformung. Vergleichen Sie Original und Bearbeitung bei ähnlichem Pegel.",
+        "Saturation harmonique pour modeler le timbre. Comparez le signal traité et original à niveau similaire.",
+        "Гармоническая сатурация для окраски тембра. Сравнивайте исходный и обработанный звук при близкой громкости.",
+        "谐波饱和与音色塑形。以相近音量比较原声与处理后的声音。"
+      ]
+    ],
+    [
+      "fun-distortion",
+      "FUN Distortion",
+      0,
+      "v1.0.1",
+      0,
+      [
+        "積極的な音色加工を目的としたディストーション。ドラム、ベース、シンセなどに歪みを加えて質感を変化させます。",
+        "Creative distortion for more pronounced sound shaping. Explore altered textures on drums, bass and synths.",
+        "Kreative Verzerrung für deutliche Klangveränderungen, etwa bei Drums, Bass und Synthesizern.",
+        "Distorsion créative pour transformer la texture des batteries, basses et synthés.",
+        "Творческое искажение для изменения текстуры ударных, баса и синтезаторов.",
+        "创意失真，用于明显改变鼓、贝斯及合成器的声音质感。"
+      ]
+    ],
+    [
+      "fun-tape-stop",
+      "FUN Tape Stop / Start",
+      1,
+      "",
+      0,
+      [
+        "テープ風の減速・停止・再始動を演出するエフェクト。停止・開始時間、変化カーブ、Dry/Wetを調整して楽曲の展開に活用します。",
+        "Tape-style slowdown, stopping and speed-up effects, with adjustable timing, transport curves and dry/wet blend for transitions.",
+        "Bandartige Verlangsamung, Stopp und Neustart mit einstellbaren Zeiten, Kurven und Dry/Wet-Mischung.",
+        "Ralentissement, arrêt et redémarrage de type bande, avec durées, courbes et mix dry/wet réglables.",
+        "Эффект замедления, остановки и запуска ленты с настройкой времени, кривых и dry/wet.",
+        "磁带式减速、停止与重新启动效果，支持时间、曲线及干湿混合调节。"
+      ]
+    ],
+    [
+      "fun-auto-pan",
+      "FUN Auto Pan",
+      1,
+      "",
+      0,
+      [
+        "編集可能なパンカーブで左右の動きを作るオートパン。DAW同期、Phase、Width、Retrigger、Pan Slew、Dry/Wetを備えます。",
+        "Create stereo movement with editable pan curves, DAW sync, phase, width, retrigger, pan slew and dry/wet mix.",
+        "Editierbare Panoramakurven mit DAW-Sync, Phase, Breite, Retrigger, Pan Slew und Dry/Wet.",
+        "Courbes de panoramique éditables, synchronisation DAW, phase, largeur, retrigger, Pan Slew et mix dry/wet.",
+        "Редактируемые кривые панорамы, синхронизация DAW, фаза, ширина, retrigger, Pan Slew и dry/wet.",
+        "可编辑声像曲线，支持 DAW 同步、相位、宽度、重触发、Pan Slew 及干湿混合。"
+      ]
+    ],
+    [
+      "fun-chorus",
+      "FUN Chorus",
+      2,
+      "",
+      0,
+      [
+        "最大7ボイスの滑らかなランダムモジュレーションによるコーラス。音を厚くしたりステレオの動きを加えたりできます。",
+        "Smooth random chorus modulation with up to seven voices for gentle thickening and stereo movement.",
+        "Sanfte zufällige Chorus-Modulation mit bis zu sieben Stimmen für Verdichtung und Stereobewegung.",
+        "Chorus à modulation aléatoire douce, jusqu’à sept voix, pour épaissir le son et animer la stéréo.",
+        "Плавная случайная модуляция хоруса до семи голосов для уплотнения и стереодвижения.",
+        "最多七声部的平滑随机合唱调制，用于增厚音色及增加立体声运动。"
+      ]
+    ],
+    [
+      "fun-flanger",
+      "FUN Flanger",
+      2,
+      "",
+      0,
+      [
+        "遅延時間を変化させるステレオフランジャー。Feedback、5種類のLFO波形、ファクトリープリセットを備えます。",
+        "Stereo moving-delay flanger with feedback controls, five LFO waveforms and factory presets.",
+        "Stereo-Flanger mit bewegter Verzögerung, Feedback, fünf LFO-Wellenformen und Factory-Presets.",
+        "Flanger stéréo à retard variable, avec feedback, cinq formes de LFO et presets d’usine.",
+        "Стереофлэнжер с модулируемой задержкой, обратной связью, пятью формами LFO и пресетами.",
+        "立体声可变延迟镶边器，提供反馈控制、五种 LFO 波形及工厂预设。"
+      ]
+    ],
+    [
+      "fun-phaser",
+      "FUN Phaser",
+      2,
+      "",
+      0,
+      [
+        "2〜16段のオールパスを用いるフェイザー。5種類の波形、Feedback Tone、Stereo Feedback Linkで位相効果を調整できます。",
+        "Multi-stage allpass phaser with 2–16 stages, five waveforms, feedback tone and stereo feedback link.",
+        "Allpass-Phaser mit 2–16 Stufen, fünf Wellenformen, Feedback Tone und Stereo Feedback Link.",
+        "Phaser passe-tout de 2 à 16 étages, cinq formes d’onde, feedback tone et liaison stéréo du feedback.",
+        "Фейзер на всепропускающих фильтрах, 2–16 ступеней, пять форм волн, Feedback Tone и Stereo Feedback Link.",
+        "2–16 级全通移相器，提供五种波形、反馈音色与立体声反馈链接。"
+      ]
+    ],
+    [
+      "fun-bitcrusher",
+      "FUN Bitcrusher",
+      3,
+      "",
+      0,
+      [
+        "ビット深度を下げ、量子化に由来するザラつきやデジタル歪みを作るLo-Fiエフェクト。",
+        "Bit-depth reduction for gritty quantization textures and creative digital distortion.",
+        "Bit-Tiefenreduktion für körnige Quantisierungstexturen und digitale Verzerrung.",
+        "Réduction de résolution pour des textures de quantification granuleuses et une distorsion numérique.",
+        "Снижение разрядности для зернистой текстуры квантования и цифровых искажений.",
+        "降低位深，产生粗糙量化质感与创意数字失真。"
+      ]
+    ],
+    [
+      "fun-downsampler",
+      "FUN Downsampler",
+      3,
+      "",
+      0,
+      [
+        "サンプルレートを下げる効果で荒々しいレトロなデジタル質感を作るLo-Fiエフェクト。Bitcrusherとは異なる処理です。",
+        "Sample-rate reduction for rough, retro digital textures, distinct from bit-depth reduction.",
+        "Sampleratenreduktion für raue Retro-Digitalklänge, im Unterschied zur Bit-Tiefenreduktion.",
+        "Réduction de fréquence d’échantillonnage pour des textures rétro, distincte de la réduction de résolution.",
+        "Снижение частоты дискретизации для грубых ретро-текстур, в отличие от снижения разрядности.",
+        "降低采样率以获得粗糙复古数字质感，与位深降低不同。"
+      ]
+    ],
+    [
+      "fun-time-align",
+      "FUN Time Align",
+      4,
+      "v1.1.0",
+      2,
+      [
+        "左右独立の0〜100 ms遅延をサンプルまたはms単位で調整。L/R Link、時間差表示、Mono Check、プリセット、Undo/Redoを備えます。",
+        "Independent L/R delays of 0–100 ms, editable in samples or milliseconds, with link, time-difference display, mono check, presets and undo/redo.",
+        "Unabhängige L/R-Verzögerungen von 0–100 ms, Eingabe in Samples oder ms, Link, Differenzanzeige, Mono Check, Presets und Undo/Redo.",
+        "Délais L/R indépendants de 0 à 100 ms, réglables en samples ou ms, liaison, affichage de différence, mono check, presets et undo/redo.",
+        "Независимые задержки L/R 0–100 мс, настройка в сэмплах или мс, Link, разница времени, Mono Check, пресеты и undo/redo.",
+        "独立左右延迟 0–100 ms，以采样或毫秒编辑，支持链接、时间差显示、单声道检查、预设及撤销重做。"
+      ]
+    ],
+    [
+      "fun-channel",
+      "FUN Channel",
+      4,
+      "v1.1.0",
+      2,
+      [
+        "L/R Swap、Mono Sum、M/S Encode/Decodeを含む7種類のルーティング、左右独立Polarity／Mute、5種類のモニターを備えるチャンネル処理ツール。",
+        "Channel utility with seven routing modes including L/R swap, mono sum and M/S encode/decode, independent polarity and mute, and five monitor modes.",
+        "Kanalwerkzeug mit sieben Routings inklusive L/R Swap, Mono Sum, M/S Encode/Decode, unabhängiger Polarität und Mute sowie fünf Monitormodi.",
+        "Utilitaire de canaux : sept routages dont permutation L/R, somme mono, encodage/décodage M/S, polarité et mute indépendants, cinq modes d’écoute.",
+        "Канальная утилита с семью режимами, включая L/R Swap, Mono Sum и M/S, независимой полярностью, mute и пятью режимами мониторинга.",
+        "通道工具：七种路由（含左右交换、单声道合成、M/S 编解码）、独立极性与静音及五种监听模式。"
+      ]
+    ],
+    [
+      "fun-analyzer",
+      "FUN Analyzer",
+      5,
+      "",
+      0,
+      [
+        "音声の周波数スペクトラムを確認する解析ツール。帯域の分布を聴感と照らし合わせて判断するために使います。",
+        "Spectrum analyzer for inspecting frequency distribution alongside listening.",
+        "Spektrumanalysator zur Beurteilung der Frequenzverteilung ergänzend zum Hören.",
+        "Analyseur de spectre pour examiner la répartition fréquentielle en complément de l’écoute.",
+        "Анализатор спектра для оценки распределения частот вместе с прослушиванием.",
+        "频谱分析工具，用于结合听感检查频率分布。"
+      ]
+    ],
+    [
+      "fun-loudness-meter",
+      "FUN Loudness Meter",
+      5,
+      "",
+      0,
+      [
+        "楽曲や音声のラウドネスを確認するメーター。ピークレベルだけでは分からない音量の評価を補助します。",
+        "Loudness meter for evaluating audio level beyond peak readings alone.",
+        "Lautheitsmesser zur Pegelbeurteilung über reine Spitzenwerte hinaus.",
+        "Mesureur de sonie pour évaluer le niveau au-delà des seules crêtes.",
+        "Измеритель громкости для оценки уровня не только по пикам.",
+        "响度测量工具，辅助评估仅凭峰值无法反映的音量表现。"
+      ]
+    ],
+    [
+      "fun-oscilloscope",
+      "FUN Oscilloscope",
+      5,
+      "",
+      0,
+      [
+        "時間軸上の音声波形を確認するオシロスコープ。過渡音や波形の変化を視覚的に確認する用途に使えます。",
+        "Oscilloscope for inspecting audio waveforms over time, including transients and changes in shape.",
+        "Oszilloskop zur Betrachtung zeitlicher Wellenformen, Transienten und Formänderungen.",
+        "Oscilloscope pour examiner les formes d’onde dans le temps, les transitoires et leurs variations.",
+        "Осциллограф для просмотра волны во времени, транзиентов и изменений формы.",
+        "示波器，用于观察时域波形、瞬态与波形变化。"
+      ]
+    ],
+    [
+      "fun-stereo-meter",
+      "FUN Stereo Meter",
+      5,
+      "",
+      0,
+      [
+        "ステレオ信号の状態を可視化する解析ツール。定位や広がりの判断を補助し、モノラル試聴と併用できます。",
+        "Stereo analysis tool for visualizing stereo behavior and supporting decisions about placement and width alongside mono listening.",
+        "Stereoanalyse zur visuellen Beurteilung von Position und Breite, ergänzend zur Monokontrolle.",
+        "Analyse stéréo pour visualiser le comportement des canaux et aider à juger placement et largeur avec une écoute mono.",
+        "Стереоанализ для оценки расположения и ширины в дополнение к монопроверке.",
+        "立体声分析工具，可视化声道状态，结合单声道试听判断定位及宽度。"
+      ]
+    ],
+    [
+      "fun-spectrogram",
+      "FUN Spectrogram",
+      5,
+      "",
+      0,
+      [
+        "時間経過に伴う周波数成分を視覚化するスペクトログラム。音色の変化や過渡的な周波数成分を調べるのに役立ちます。",
+        "Spectrogram for visualizing frequency content over time and examining changes in timbre and transient events.",
+        "Spektrogramm zur Darstellung von Frequenzen im Zeitverlauf und Analyse von Klangfarbenänderungen.",
+        "Spectrogramme pour visualiser les fréquences au fil du temps et observer les changements de timbre.",
+        "Спектрограмма для просмотра частот во времени и изменений тембра.",
+        "频谱图，用于观察频率成分随时间的变化及瞬态。"
+      ]
+    ],
+    [
+      "fun-tuner",
+      "FUN Tuner",
+      5,
+      "v1.1.2",
+      2,
+      [
+        "単音クロマチックチューナー。音名、周波数、セント偏差、A4=400〜480 Hz調整、9テーマを備え、音声は追加レイテンシーなしで通過します。",
+        "Monophonic chromatic tuner showing note, frequency and cents deviation, with A4 reference 400–480 Hz, nine themes and zero-added-latency audio passthrough.",
+        "Monophoner chromatischer Tuner mit Note, Frequenz, Cent-Abweichung, A4 400–480 Hz, neun Themes und latenzfreiem Durchschleifen.",
+        "Accordeur chromatique monophonique : note, fréquence, écart en cents, A4 400–480 Hz, neuf thèmes et passage audio sans latence ajoutée.",
+        "Монофонический хроматический тюнер: нота, частота, отклонение в центах, A4 400–480 Гц, девять тем и проход без добавленной задержки.",
+        "单音半音阶调音器，显示音名、频率及音分偏差，A4 400–480 Hz，九种主题，音频通过不增加延迟。"
+      ]
+    ],
+    [
+      "fun-dual-pan",
+      "FUN Dual Pan",
+      6,
+      "",
+      0,
+      [
+        "左右チャンネルの独立定位、Input Balance、Link、Pan Law、Mono Checkを備えるステレオパンツール。",
+        "Independent left/right positioning with input balance, linked controls, selectable pan law and mono check.",
+        "Unabhängige L/R-Positionierung mit Input Balance, Link, Pan Law und Mono Check.",
+        "Positionnement L/R indépendant, balance d’entrée, commandes liées, loi de panoramique et mono check.",
+        "Независимое позиционирование L/R, баланс входа, связь, закон панорамы и Mono Check.",
+        "独立左右声道定位，支持输入平衡、链接、声像法则及单声道检查。"
+      ]
+    ],
+    [
+      "fun-stereo-width",
+      "FUN Stereo Width",
+      6,
+      "",
+      0,
+      [
+        "0%のモノから200%の広がりまでステレオ幅を調整。ステレオフィールド、相関表示、Mono Checkを備えます。",
+        "Adjust stereo width from 0% mono to 200% expanded stereo, with stereo-field and correlation monitoring plus mono check.",
+        "Stereobreite von 0% Mono bis 200%, mit Stereofeld, Korrelationsanzeige und Mono Check.",
+        "Largeur stéréo de 0 % mono à 200 %, affichage du champ stéréo, corrélation et mono check.",
+        "Стереоширина от 0% моно до 200%, отображение поля, корреляции и Mono Check.",
+        "立体声宽度从 0% 单声道至 200%，提供声场、相关性显示及单声道检查。"
+      ]
+    ],
+    [
+      "fun-clipper",
+      "FUN Clipper",
+      7,
+      "",
+      2,
+      [
+        "Knee調整、最大16倍オーバーサンプリング、Minimum／Linear Phaseフィルターを備えるクリッピングエフェクト。ピークを意図的に整形します。",
+        "Peak clipping with adjustable knee, up to 16× oversampling and minimum/linear-phase filtering for deliberate peak shaping.",
+        "Clipping mit einstellbarem Knee, bis 16× Oversampling und Minimum-/Linear-Phase-Filterung zur Spitzenformung.",
+        "Écrêtage avec knee réglable, suréchantillonnage jusqu’à 16× et filtres à phase minimale/linéaire.",
+        "Клиппинг с настройкой Knee, оверсэмплингом до 16× и минимально-/линейно-фазовой фильтрацией.",
+        "削波峰值塑形，提供可调 Knee、最高 16 倍过采样及最小／线性相位滤波。"
+      ]
+    ],
+    [
+      "fun-limiter",
+      "FUN Limiter",
+      7,
+      "",
+      2,
+      [
+        "Lookahead、True Peak処理、Stereo Link、Auto Release、最大16倍オーバーサンプリングを備えるピークリミッター。",
+        "Peak limiter with lookahead, true peak processing, stereo link, auto release and oversampling up to 16×.",
+        "Peak-Limiter mit Lookahead, True-Peak-Verarbeitung, Stereo Link, Auto Release und bis 16× Oversampling.",
+        "Limiteur de crêtes avec lookahead, traitement true peak, stereo link, auto release et suréchantillonnage jusqu’à 16×.",
+        "Пиковый лимитер с Lookahead, True Peak, Stereo Link, Auto Release и оверсэмплингом до 16×.",
+        "峰值限制器，具备前瞻、真峰值处理、立体声链接、自动释放及最高 16 倍过采样。"
+      ]
+    ],
+    [
+      "fun-compressor",
+      "FUN Compressor",
+      8,
+      "",
+      0,
+      [
+        "音量変動をコントロールするコンプレッサー。演奏やミックスのダイナミクス調整に使う独立エフェクトです。",
+        "Compressor for controlling level variation and shaping musical dynamics.",
+        "Kompressor zur Kontrolle von Pegelschwankungen und musikalischer Dynamik.",
+        "Compresseur pour contrôler les variations de niveau et modeler la dynamique musicale.",
+        "Компрессор для управления перепадами уровня и музыкальной динамикой.",
+        "压缩器，用于控制音量变化及塑造音乐动态。"
+      ]
+    ],
+    [
+      "fun-gate-expander",
+      "FUN Gate / Expander",
+      8,
+      "",
+      0,
+      [
+        "小さな信号を抑えてダイナミックレンジを広げるゲート／エクスパンダー。不要な背景音の抑制などに活用できます。",
+        "Gate/expander for attenuating quieter signals and managing unwanted background sound.",
+        "Gate/Expander zur Absenkung leiser Signale und Kontrolle störender Hintergrundgeräusche.",
+        "Gate/expandeur pour atténuer les signaux faibles et gérer les bruits de fond.",
+        "Гейт/экспандер для ослабления тихих сигналов и нежелательного фонового шума.",
+        "门限／扩展器，用于衰减较小信号及控制不需要的背景声音。"
+      ]
+    ],
+    [
+      "fun-transient-shaper",
+      "FUN Transient Shaper",
+      8,
+      "",
+      0,
+      [
+        "打楽器などの立ち上がりや持続成分のバランスを整えるトランジェントシェイピングエフェクト。",
+        "Transient shaping for adjusting the relationship between attacks and sustained sound.",
+        "Transientenbearbeitung zur Gestaltung von Attack und anhaltenden Klanganteilen.",
+        "Traitement des transitoires pour modeler le rapport entre attaque et sustain.",
+        "Обработка транзиентов для формирования соотношения атаки и устойчивой части звука.",
+        "瞬态塑形，用于调整声音起音与持续部分之间的关系。"
+      ]
+    ],
+    [
+      "fun-de-esser",
+      "FUN De-Esser",
+      8,
+      "v1.0.0",
+      2,
+      [
+        "歌声の歯擦音を抑えるディエッサー。静かな歯擦音の検出、入出力スペクトラム、Gain Reduction表示、Reduction・Sensitivity・Frequency・Width・Mix・Outputを備えます。",
+        "Vocal de-esser with quiet-sibilance detection, input/output spectrum, gain-reduction metering and reduction, sensitivity, frequency, width, mix and output controls.",
+        "Vocal-De-Esser mit Erkennung leiser Zischlaute, Ein-/Ausgangsspektrum, Gain-Reduction-Anzeige und Reglern für Reduction, Sensitivity, Frequency, Width, Mix und Output.",
+        "Dé-esseur vocal : détection des sifflantes faibles, spectres entrée/sortie, réduction de gain, réglages réduction, sensibilité, fréquence, largeur, mix et sortie.",
+        "Вокальный де-эссер: детекция тихих сибилянтов, спектры входа/выхода, индикатор подавления, Reduction, Sensitivity, Frequency, Width, Mix и Output.",
+        "人声齿音消除器，支持轻微齿音检测、输入输出频谱、增益衰减显示及 Reduction、Sensitivity、Frequency、Width、Mix、Output 调节。"
+      ]
+    ],
+    [
+      "fun-hpf",
+      "FUN HPF / FUN High Pass",
+      9,
+      "",
+      1,
+      [
+        "4次Butterworthハイパスフィルター。Cutoff 20 Hz〜3 kHz、初期200 Hz、24 dB/octの傾きで低域を整えます。",
+        "Fourth-order Butterworth high-pass filter, 20 Hz–3 kHz cutoff, default 200 Hz and 24 dB/oct slope.",
+        "Butterworth-Hochpass vierter Ordnung, 20 Hz–3 kHz, Standard 200 Hz, 24 dB/Okt.",
+        "Passe-haut Butterworth d’ordre 4, coupure 20 Hz–3 kHz, défaut 200 Hz, pente 24 dB/oct.",
+        "ФВЧ Баттерворта 4-го порядка, срез 20 Гц–3 кГц, по умолчанию 200 Гц, 24 дБ/окт.",
+        "四阶巴特沃斯高通，截止 20 Hz–3 kHz，默认 200 Hz，斜率 24 dB/oct。"
+      ]
+    ],
+    [
+      "fun-lpf",
+      "FUN LPF / FUN Low Pass",
+      9,
+      "",
+      1,
+      [
+        "4次Butterworthローパスフィルター。Cutoff 20 Hz〜20 kHz、初期20 kHz、24 dB/octの傾きで高域を整えます。",
+        "Fourth-order Butterworth low-pass filter, 20 Hz–20 kHz cutoff, default 20 kHz and 24 dB/oct slope.",
+        "Butterworth-Tiefpass vierter Ordnung, 20 Hz–20 kHz, Standard 20 kHz, 24 dB/Okt.",
+        "Passe-bas Butterworth d’ordre 4, coupure 20 Hz–20 kHz, défaut 20 kHz, pente 24 dB/oct.",
+        "ФНЧ Баттерворта 4-го порядка, срез 20 Гц–20 кГц, по умолчанию 20 кГц, 24 дБ/окт.",
+        "四阶巴特沃斯低通，截止 20 Hz–20 kHz，默认 20 kHz，斜率 24 dB/oct。"
+      ]
+    ],
+    [
+      "fun-bpf",
+      "FUN BPF / FUN Band Pass",
+      9,
+      "",
+      1,
+      [
+        "独立したHPFとLPFを組み合わせるバンドパス。各Cutoff 20 Hz〜20 kHz、初期200 Hz／2.5 kHz、各段4次Butterworth。",
+        "Band-pass filter combining independent high- and low-pass sections, each 20 Hz–20 kHz, defaults 200 Hz/2.5 kHz, fourth-order Butterworth per section.",
+        "Bandpass mit unabhängigen Hoch- und Tiefpassstufen, jeweils 20 Hz–20 kHz, Standard 200 Hz/2,5 kHz, Butterworth vierter Ordnung pro Stufe.",
+        "Passe-bande avec sections passe-haut et passe-bas indépendantes, 20 Hz–20 kHz chacune, défaut 200 Hz/2,5 kHz, Butterworth d’ordre 4 par section.",
+        "Полосовой фильтр с независимыми ФВЧ и ФНЧ по 20 Гц–20 кГц, по умолчанию 200 Гц/2,5 кГц, Баттерворт 4-го порядка в каждой секции.",
+        "独立高通与低通组合带通，各截止 20 Hz–20 kHz，默认 200 Hz／2.5 kHz，每段四阶巴特沃斯。"
+      ]
+    ],
+    [
+      "fun-test-tone",
+      "FUN Test Tone",
+      10,
+      "v1.1.0",
+      0,
+      [
+        "正弦波、矩形波、ノコギリ波、ホワイト／ピンクノイズ、20 Hz〜20 kHzスイープを生成するテスト信号ツール。使用前にモニター音量を下げてください。",
+        "Test signal generator for sine, square, saw, white/pink noise and 20 Hz–20 kHz sweeps. Start with low monitor volume.",
+        "Testsignalgenerator für Sinus, Rechteck, Sägezahn, weißes/rosa Rauschen und 20 Hz–20 kHz Sweep. Mit niedrigem Monitorpegel starten.",
+        "Générateur de signaux sinus, carré, dent de scie, bruit blanc/rose et balayage 20 Hz–20 kHz. Commencez à faible volume.",
+        "Генератор синуса, прямоугольника, пилы, белого/розового шума и свипа 20 Гц–20 кГц. Начинайте с малой громкости.",
+        "测试信号发生器：正弦、方波、锯齿、白／粉红噪声及 20 Hz–20 kHz 扫频。使用前降低监听音量。"
+      ]
+    ],
+    [
+      "fun-test-eq",
+      "FUN Test EQ",
+      10,
+      "v1.0.0",
+      2,
+      [
+        "デクランピング補正を行わない6バンドデジタルEQ。一般的な双一次変換で生じる高域の周波数特性変化をFUN EQなどと比較するための参照ツールです。",
+        "Six-band digital EQ without de-cramping, intended as a reference for comparing high-frequency response behavior with tools such as FUN EQ.",
+        "Digitaler 6-Band-EQ ohne De-Cramping als Referenz für den Vergleich des Hochfrequenzverhaltens mit FUN EQ.",
+        "EQ numérique six bandes sans correction de cramping, servant de référence pour comparer la réponse haute fréquence avec FUN EQ.",
+        "Шестиполосный цифровой EQ без de-cramping для сравнения высокочастотного отклика с FUN EQ.",
+        "六频段数字均衡器，不进行 de-cramping 补偿，用于与 FUN EQ 等工具对比高频响应。"
+      ]
+    ]
+  ],
+  "locales": [
+    "ja",
+    "en",
+    "de",
+    "fr",
+    "ru",
+    "zh-cn"
+  ],
+  "labels": [
+    [
+      "パック収録プラグイン",
+      "無料VST3エフェクト",
+      "収録パック",
+      "パックの版",
+      "個別プラグインの版",
+      "パックからダウンロード",
+      "公式リリース情報・説明書",
+      "用途・機能",
+      "配布について",
+      "単体のVST3として使用できます。ダウンロードZIPは収録パックのものです。個別プラグインとパックの版番号は異なる場合があります。対応環境・利用条件は公式リリースを確認してください。",
+      "公開検証実績",
+      "公式リリースは対象プラグインのpluginval Strictness Level 10合格とSteinberg VST3 Validator 537件合格・失敗0件を報告しています。",
+      "公式リリースは3製品のWindows検証（pluginval・Steinberg VST3 Validatorを含む）に合格したと報告しています。レベルと件数は明記されていません。",
+      "同じパックの製品",
+      "製品カタログ"
+    ],
+    [
+      "Plugins included in packs",
+      "Free VST3 effect",
+      "Included in",
+      "Pack version",
+      "Plugin version",
+      "Download the pack",
+      "Official release & manuals",
+      "Purpose & features",
+      "Distribution",
+      "Use the plugin individually as a VST3 effect. The download ZIP is the parent pack. Plugin and pack versions may differ. See the official release for requirements and terms.",
+      "Published validation",
+      "The official release reports pluginval Strictness Level 10 success and 537 passed / 0 failed Steinberg VST3 Validator tests for this plugin.",
+      "The release reports all three plugins passed Windows validation including pluginval and Steinberg VST3 Validator; the level and count are not specified.",
+      "Other plugins in this pack",
+      "Product catalog"
+    ],
+    [
+      "Plug-ins in Paketen",
+      "Kostenloser VST3-Effekt",
+      "Enthalten in",
+      "Paketversion",
+      "Plug-in-Version",
+      "Paket herunterladen",
+      "Offizieller Release und Handbücher",
+      "Zweck und Funktionen",
+      "Vertrieb",
+      "Das Plug-in ist einzeln als VST3-Effekt nutzbar. Das ZIP gehört zum Paket. Versionsnummern können abweichen. Anforderungen und Bedingungen stehen im offiziellen Release.",
+      "Veröffentlichte Testergebnisse",
+      "Der Release meldet pluginval Strictness Level 10 und 537 bestandene / 0 fehlgeschlagene Steinberg-VST3-Validator-Tests für dieses Plug-in.",
+      "Der Release meldet bestandene Windows-Tests aller drei Plug-ins einschließlich pluginval und Steinberg VST3 Validator; Level und Anzahl sind nicht genannt.",
+      "Weitere Plug-ins im Paket",
+      "Produktkatalog"
+    ],
+    [
+      "Plug-ins inclus dans les packs",
+      "Effet VST3 gratuit",
+      "Inclus dans",
+      "Version du pack",
+      "Version du plug-in",
+      "Télécharger le pack",
+      "Release officiel et manuels",
+      "Usage et fonctionnalités",
+      "Distribution",
+      "Le plug-in s’utilise séparément comme effet VST3. Le ZIP contient le pack. Les versions peuvent différer. Consultez le release officiel pour les prérequis et conditions.",
+      "Validation publiée",
+      "Le release officiel rapporte pluginval Strictness Level 10 réussi et 537 tests Steinberg VST3 Validator réussis, 0 échec, pour ce plug-in.",
+      "Le release rapporte la réussite des tests Windows des trois plug-ins, dont pluginval et Steinberg VST3 Validator, sans préciser le niveau ni le nombre.",
+      "Autres plug-ins du pack",
+      "Catalogue"
+    ],
+    [
+      "Плагины в наборах",
+      "Бесплатный VST3-эффект",
+      "В составе",
+      "Версия набора",
+      "Версия плагина",
+      "Скачать набор",
+      "Официальный релиз и руководства",
+      "Назначение и функции",
+      "Распространение",
+      "Плагин используется отдельно как VST3-эффект. ZIP содержит набор. Версии могут различаться. Требования и условия указаны в официальном релизе.",
+      "Опубликованная проверка",
+      "Релиз сообщает об успехе pluginval Strictness Level 10 и 537 пройденных / 0 неудачных тестах Steinberg VST3 Validator для этого плагина.",
+      "Релиз сообщает о прохождении Windows-тестов всеми тремя плагинами, включая pluginval и Steinberg VST3 Validator; уровень и число не указаны.",
+      "Другие плагины набора",
+      "Каталог"
+    ],
+    [
+      "套装内的独立插件",
+      "免费 VST3 效果器",
+      "所属套装",
+      "套装版本",
+      "插件版本",
+      "下载套装",
+      "官方发布与手册",
+      "用途与功能",
+      "分发方式",
+      "插件可作为独立 VST3 效果器使用。下载 ZIP 为所属套装，插件版本与套装版本可能不同。系统要求及许可见官方发布。",
+      "公开验证",
+      "官方发布报告该插件通过 pluginval Strictness Level 10 及 Steinberg VST3 Validator 537 项测试，失败 0 项。",
+      "官方发布报告三款插件均通过 Windows 验证（含 pluginval 与 Steinberg VST3 Validator），未注明级别及测试数。",
+      "套装内其他插件",
+      "产品目录"
+    ]
+  ]
+}

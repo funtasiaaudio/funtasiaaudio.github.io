@@ -85,6 +85,14 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Audio analysis and metering tools](https://funtasiaaudio.github.io/catalog/en/guides/audio-analysis.html): Explore spectrum, waveform, loudness, stereo, pitch and signal-testing tools.
 - [Samplers and sample-based instruments](https://funtasiaaudio.github.io/catalog/en/guides/sampling.html): Compare single-sample editing, drum kits, multisampling and dedicated instrument libraries.
 
+## DSP and published validation records
+
+- [DSP knowledge (English)](https://funtasiaaudio.github.io/guides/en/): Technical articles and official validation records.
+- [DSP knowledge (Japanese)](https://funtasiaaudio.github.io/guides/ja/): Japanese technical resources.
+- [Upward and downward compression](https://funtasiaaudio.github.io/guides/en/upward-downward-compression.html): Compression principles and FUN OTT controls.
+- [Velocity layers and round robin](https://funtasiaaudio.github.io/guides/en/velocity-layers-round-robin.html): Sampling principles with practical library examples.
+- [Published validation records](https://funtasiaaudio.github.io/guides/en/validation-records.html): Version-specific developer-reported results with official release links.
+
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.

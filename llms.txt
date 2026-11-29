@@ -32,6 +32,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Selene Strings](https://funtasiaaudio.github.io/catalog/en/selene-strings.html): Fantasia instrument library; requires Fantasia.
 - [Noela Orchestral Percussion](https://funtasiaaudio.github.io/catalog/en/noela-orchestral-percussion.html): Fantasia instrument library; requires Fantasia.
 - [Mireille Acoustic Bass](https://funtasiaaudio.github.io/catalog/en/mireille-acoustic-bass.html): Fantasia instrument library; requires Fantasia.
+- [Fiora Acoustic Guitar](https://funtasiaaudio.github.io/catalog/en/fiora-acoustic-guitar.html): Fantasia instrument library; requires Fantasia.
 - [Selene Piano](https://funtasiaaudio.github.io/catalog/en/selene-piano.html): Fantasia instrument library; requires Fantasia.
 - [Myrie Harpsichord](https://funtasiaaudio.github.io/catalog/en/myrie-harpsichord.html): Fantasia instrument library; requires Fantasia.
 - [Luciela Harp](https://funtasiaaudio.github.io/catalog/en/luciela-harp.html): Fantasia instrument library; requires Fantasia.

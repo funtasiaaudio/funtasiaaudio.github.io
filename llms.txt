@@ -141,6 +141,17 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Getting started with Fantasia: install and play libraries](https://funtasiaaudio.github.io/guides/en/fantasia-getting-started.html): Fantasia is a Windows x64 VST3 multisampler. Install the instrument and the chosen dedicated library separately.
 - [FUNtasia Audio FAQ](https://funtasiaaudio.github.io/guides/en/faq.html): Official guidance on compatibility, free products, installation, libraries, quality assurance and support.
 
+## Additional DSP and MIDI knowledge
+
+- [LUFS, RMS and peak: what is the difference?](https://funtasiaaudio.github.io/guides/en/loudness-lufs-rms.html): LUFS estimates perceived loudness, RMS measures root mean square amplitude, and peak measures maximum amplitude.
+- [Minimum phase vs linear phase filters](https://funtasiaaudio.github.io/guides/en/minimum-linear-phase.html): Minimum phase minimizes phase lag for a given magnitude response among causal stable realizations; linear phase has constant group delay in the relevant band.
+- [Mid/Side processing and stereo correlation](https://funtasiaaudio.github.io/guides/en/mid-side-correlation.html): Mid/Side converts left and right into common and difference components. Correlation describes the relationship between channels.
+- [Parametric EQ and de-cramping explained](https://funtasiaaudio.github.io/guides/en/parametric-eq-decramping.html): Parametric EQ shapes tone with frequency, gain and Q. De-cramping aims to correct response distortion near Nyquist in digital EQ designs.
+- [Chorus vs flanger vs phaser](https://funtasiaaudio.github.io/guides/en/chorus-flanger-phaser.html): Chorus and flanger mainly use modulated delays; phasers typically use filters that change phase.
+- [Physical modeling instruments and modal synthesis](https://funtasiaaudio.github.io/guides/en/physical-modeling.html): Physical modeling generates sound using mathematical models of vibration and excitation. Modal synthesis combines resonant vibration modes.
+- [What is an MSEG envelope?](https://funtasiaaudio.github.io/guides/en/mseg-envelopes.html): A multi-segment envelope generator (MSEG) defines time-varying values using several segments or nodes.
+- [MIDI CC and articulations explained](https://funtasiaaudio.github.io/guides/en/midi-cc-articulations.html): MIDI Control Change (CC) sends controller information such as volume and expression. Articulation describes a playing technique or way a note sounds.
+
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.

@@ -1,0 +1,483 @@
+{
+  "locales": [
+    "ja",
+    "en",
+    "de",
+    "fr",
+    "ru",
+    "zh-cn"
+  ],
+  "topics": [
+    [
+      "loudness-lufs-rms",
+      [
+        "fun-loudness-meter",
+        "fun-limiter",
+        "fun-analysis-pack"
+      ],
+      [
+        [
+          "ITU-R BS.1770",
+          "https://www.itu.int/rec/R-REC-BS.1770/en"
+        ],
+        [
+          "AES — Loudness Basics",
+          "https://aes.org/resources/audio-topics/loudness-project/loudness-basics/"
+        ]
+      ],
+      [
+        [
+          "LUFS・RMS・ピークの違い",
+          "LUFSは知覚されるラウドネスの推定値、RMSは振幅の二乗平均平方根、ピークは最大振幅です。",
+          "正弦波のピーク振幅が1ならRMSは1/√2≒0.7071、フルスケール振幅1基準では−3.01 dBFSです。RMSメーターによっては正弦波を0 dBFSとする校正もあるため、基準を確認します。ITU-R BS.1770はK-weighting、チャンネル重み付け、Integrated測定のゲーティングなどを用います。LUFSとRMSは固定値で換算できません。",
+          "FUN Loudness Meterは音量評価を補助し、FUN Analysis Packには波形・スペクトラム等の解析ツールもあります。納品仕様に従いIntegrated LoudnessとTrue Peakを最終ファイルで測定し、音量を合わせて試聴します。特定のLUFSをすべての楽曲に強制する必要はありません。"
+        ],
+        [
+          "LUFS, RMS and peak: what is the difference?",
+          "LUFS estimates perceived loudness, RMS measures root mean square amplitude, and peak measures maximum amplitude.",
+          "A sine with peak amplitude 1 has RMS 1/√2 ≈ 0.7071, or −3.01 dBFS relative to amplitude 1. Some RMS meters use sine-wave calibration instead. ITU-R BS.1770 uses K-weighting, channel weighting and integrated loudness gating. No fixed conversion exists between RMS and LUFS.",
+          "FUN Loudness Meter supports level assessment, alongside waveform and spectrum tools in FUN Analysis Pack. Measure integrated loudness and true peak on the final render according to delivery requirements; compare at matched listening levels rather than forcing every song to one LUFS target."
+        ],
+        [
+          "LUFS, RMS und Peak: die Unterschiede",
+          "LUFS schätzt die wahrgenommene Lautheit, RMS misst den quadratischen Mittelwert der Amplitude als Wurzel, Peak den Spitzenwert.",
+          "Ein Sinus mit Spitzenamplitude 1 hat RMS 1/√2 ≈ 0,7071 bzw. −3,01 dBFS relativ zu Amplitude 1. RMS-Meter können anders kalibriert sein. ITU-R BS.1770 nutzt K-Gewichtung, Kanalgewichtung und Gating für Integrated Loudness. Es gibt keine feste Umrechnung.",
+          "FUN Loudness Meter ergänzt die Wellenform- und Spektrumanalyse im FUN Analysis Pack. Messen Sie Integrated Loudness und True Peak im finalen Export nach Liefervorgaben; vergleichen Sie bei angeglichener Hörlautstärke."
+        ],
+        [
+          "LUFS, RMS et crêtes : quelles différences ?",
+          "LUFS estime la sonie perçue, RMS mesure la valeur efficace de l’amplitude et peak mesure sa valeur maximale.",
+          "Un sinus de crête 1 a une valeur RMS de 1/√2 ≈ 0,7071, soit −3,01 dBFS par rapport à 1. Certains appareils utilisent un autre étalonnage. ITU-R BS.1770 utilise pondération K, pondération des canaux et gating pour la sonie intégrée. Aucune conversion fixe RMS/LUFS.",
+          "FUN Loudness Meter complète les outils de spectre et de forme d’onde du FUN Analysis Pack. Mesurez la sonie intégrée et le true peak sur le rendu final selon les exigences de livraison, puis comparez à niveau d’écoute égal."
+        ],
+        [
+          "LUFS, RMS и Peak: в чём разница?",
+          "LUFS оценивает воспринимаемую громкость, RMS измеряет среднеквадратичную амплитуду, Peak — максимальную амплитуду.",
+          "Для синусоиды с пиком 1 RMS равен 1/√2 ≈ 0,7071, или −3,01 dBFS относительно амплитуды 1. Калибровка RMS может отличаться. ITU-R BS.1770 использует K-взвешивание, веса каналов и гейтинг интегральной громкости. Фиксированного пересчёта нет.",
+          "FUN Loudness Meter дополняет анализ спектра и формы волны в FUN Analysis Pack. Измеряйте интегральную громкость и True Peak финального файла по требованиям сдачи, сравнивайте при одинаковой громкости прослушивания."
+        ],
+        [
+          "LUFS、RMS 与峰值的区别",
+          "LUFS 估计感知响度，RMS 测量振幅均方根，峰值测量最大振幅。",
+          "峰值为 1 的正弦波 RMS 为 1/√2≈0.7071，相对振幅 1 为 −3.01 dBFS。不同 RMS 表可能采用不同校准。ITU-R BS.1770 使用 K 加权、声道加权及综合响度门限。RMS 与 LUFS 无固定换算。",
+          "FUN Loudness Meter 与 FUN Analysis Pack 中的波形及频谱工具互补。按交付要求测量最终文件的综合响度及真峰值，并在相近听感音量下比较，不必强制所有歌曲采用同一 LUFS。"
+        ]
+      ]
+    ],
+    [
+      "minimum-linear-phase",
+      [
+        "fun-waveshaper",
+        "fun-clipper",
+        "fun-meq"
+      ],
+      [
+        [
+          "MathWorks — FIR Filter Design",
+          "https://www.mathworks.com/help/signal/ug/fir-filter-design.html"
+        ]
+      ],
+      [
+        [
+          "Minimum PhaseとLinear Phaseの違い",
+          "Minimum Phaseは同じ振幅特性を持つ因果的な安定系の中で位相遅れを抑える性質、Linear Phaseは対象帯域で一定の群遅延を持つ性質です。",
+          "対称な129タップの線形位相FIRなら群遅延は64サンプル、48 kHzで約1.333 msです。急峻な線形位相フィルターでは過渡音の前にリンギングが生じる場合があります。Minimum Phaseもゼロ位相ではなく周波数ごとに位相が異なります。DAWのPDCは固定遅延を補償しても位相応答そのものは変えません。",
+          "FUN WaveShaperとFUN ClipperはMinimum／Linear Phaseの選択に対応します。FUN MEQのForward / Backwardは別の処理方式で、単純な線形位相FIRと同一ではありません。打楽器やパラレル処理で音量・時間を揃えて比較してください。"
+        ],
+        [
+          "Minimum phase vs linear phase filters",
+          "Minimum phase minimizes phase lag for a given magnitude response among causal stable realizations; linear phase has constant group delay in the relevant band.",
+          "A symmetric 129-tap linear-phase FIR has 64 samples of delay, about 1.333 ms at 48 kHz. Steep linear-phase filters may produce pre-ringing. Minimum phase is not zero phase; phase varies with frequency. Host PDC compensates reported fixed latency, not the filter’s phase response.",
+          "FUN WaveShaper and FUN Clipper offer minimum/linear phase options. FUN MEQ's forward/backward processing is distinct from a conventional linear-phase FIR. Compare transient sounds and parallel paths at matched level and timing."
+        ],
+        [
+          "Minimum Phase und Linear Phase",
+          "Minimum Phase minimiert die Phasenverzögerung bei gleichem Betragsgang unter kausalen stabilen Realisierungen; Linear Phase hat konstante Gruppenlaufzeit.",
+          "Ein symmetrischer FIR mit 129 Koeffizienten hat 64 Samples Laufzeit, etwa 1,333 ms bei 48 kHz. Steile Linear-Phase-Filter können Vorschwingen erzeugen. Minimum Phase ist nicht phasenlos. PDC gleicht gemeldete feste Latenz aus, nicht den Phasengang.",
+          "FUN WaveShaper und FUN Clipper bieten beide Modi. Forward/Backward in FUN MEQ ist kein gewöhnlicher Linear-Phase-FIR. Vergleichen Sie Transienten und Parallelpfade bei gleichem Pegel und Timing."
+        ],
+        [
+          "Phase minimale et phase linéaire",
+          "La phase minimale minimise le retard de phase pour une réponse en amplitude donnée parmi les réalisations causales stables ; la phase linéaire donne un retard de groupe constant.",
+          "Un FIR symétrique de 129 coefficients retarde de 64 échantillons, soit 1,333 ms à 48 kHz. Une pente raide peut créer du pré-ringing. Phase minimale ne signifie pas phase nulle. La compensation du DAW corrige la latence fixe déclarée, pas la réponse de phase.",
+          "FUN WaveShaper et FUN Clipper proposent ces modes. Le traitement Forward/Backward de FUN MEQ diffère d’un FIR à phase linéaire classique. Comparez transitoires et voies parallèles à niveau et timing égaux."
+        ],
+        [
+          "Минимальная и линейная фаза",
+          "Минимальная фаза минимизирует фазовое запаздывание при заданной АЧХ среди причинных устойчивых реализаций; линейная фаза даёт постоянную групповую задержку.",
+          "Симметричный FIR из 129 коэффициентов задерживает на 64 отсчёта, около 1,333 мс при 48 кГц. Крутые линейно-фазовые фильтры могут давать предзвон. Минимальная фаза не нулевая. PDC компенсирует заявленную постоянную задержку, а не фазовый отклик.",
+          "FUN WaveShaper и FUN Clipper предлагают оба режима. Forward/Backward в FUN MEQ отличается от обычного линейно-фазового FIR. Сравнивайте транзиенты и параллельные пути при равных уровнях и времени."
+        ],
+        [
+          "最小相位与线性相位的区别",
+          "最小相位在给定幅频响应的因果稳定实现中使相位滞后最小；线性相位在相关频带具有恒定群延迟。",
+          "129 抽头的对称线性相位 FIR 延迟 64 个采样，48 kHz 时约 1.333 ms。陡峭滤波可能产生前振铃。最小相位并非零相位；PDC 补偿报告的固定延迟，不改变滤波器相位响应。",
+          "FUN WaveShaper 与 FUN Clipper 提供两种相位选项。FUN MEQ 的 Forward/Backward 不等同于常规线性相位 FIR。对比瞬态及并行路径时匹配音量和时间。"
+        ]
+      ]
+    ],
+    [
+      "mid-side-correlation",
+      [
+        "fun-channel",
+        "fun-stereo-width",
+        "fun-stereo-meter",
+        "fun-monofilter"
+      ],
+      [],
+      [
+        [
+          "Mid/Side処理とステレオ相関",
+          "Mid/Sideは左右信号を共通成分と差分成分に変換する方法です。相関は左右の類似性を評価する指標です。",
+          "一例としてM=(L+R)/2、S=(L−R)/2、復号はL=M+S、R=M−Sです。L=RではS=0、L=−RではM=0になります。正規化方式には別の慣例もあります。相関係数+1は同方向、−1は逆方向の完全な線形関係、0は線形相関なしを示します。無音では分母がゼロになり得ます。",
+          "FUN ChannelはM/S変換とモニター、FUN Stereo Widthは幅0〜200%と相関表示、FUN MonoFilterは低域ステレオ幅調整を提供します。広げた結果は必ずモノでも聴き、重要な音が打ち消されないか確認しましょう。MonoFilterがM/S方式を用いるという意味ではありません。"
+        ],
+        [
+          "Mid/Side processing and stereo correlation",
+          "Mid/Side converts left and right into common and difference components. Correlation describes the relationship between channels.",
+          "One convention is M=(L+R)/2, S=(L−R)/2, then L=M+S, R=M−S. If L=R, S=0; if L=−R, M=0. Other normalization conventions exist. Correlation +1 and −1 indicate perfect positive and negative linear relationships; 0 means no linear correlation. Silence can make the denominator zero.",
+          "FUN Channel provides M/S routing and monitoring; FUN Stereo Width offers 0–200% width and correlation indication; FUN MonoFilter controls low-frequency width. Check mono compatibility by ear. This does not imply MonoFilter uses M/S internally."
+        ],
+        [
+          "Mid/Side und Stereokorrelation",
+          "Mid/Side wandelt Links/Rechts in gemeinsame und Differenzanteile um. Korrelation beschreibt den Zusammenhang der Kanäle.",
+          "Eine Konvention: M=(L+R)/2, S=(L−R)/2; zurück L=M+S, R=M−S. Bei L=R ist S=0, bei L=−R ist M=0. Andere Normierungen existieren. +1/−1 bedeutet perfekte positive/negative lineare Beziehung, 0 keine lineare Korrelation. Bei Stille kann der Nenner null sein.",
+          "FUN Channel bietet M/S-Routing, FUN Stereo Width 0–200 % Breite und Korrelation, FUN MonoFilter Tiefen-Stereobreite. Kontrollieren Sie Mono nach Gehör. Dies behauptet kein internes M/S-Verfahren von MonoFilter."
+        ],
+        [
+          "Traitement Mid/Side et corrélation stéréo",
+          "Mid/Side convertit gauche/droite en composantes commune et différentielle. La corrélation décrit le lien entre canaux.",
+          "Une convention : M=(L+R)/2, S=(L−R)/2 ; retour L=M+S, R=M−S. Si L=R, S=0 ; si L=−R, M=0. D’autres normalisations existent. +1/−1 indique une relation linéaire positive/négative parfaite ; 0 aucune corrélation linéaire. Le silence peut rendre le dénominateur nul.",
+          "FUN Channel offre routage M/S ; FUN Stereo Width largeur 0–200 % et corrélation ; FUN MonoFilter règle la largeur des graves. Vérifiez en mono. Cela ne signifie pas que MonoFilter utilise M/S en interne."
+        ],
+        [
+          "Mid/Side и стереокорреляция",
+          "Mid/Side преобразует L/R в общую и разностную составляющие. Корреляция описывает связь каналов.",
+          "Один вариант: M=(L+R)/2, S=(L−R)/2; обратно L=M+S, R=M−S. При L=R, S=0; при L=−R, M=0. Есть другие нормировки. +1/−1 означает идеальную прямую/обратную линейную связь, 0 — отсутствие линейной корреляции. При тишине знаменатель может быть нулём.",
+          "FUN Channel предлагает M/S, FUN Stereo Width — ширину 0–200% и корреляцию, FUN MonoFilter — ширину низких частот. Проверяйте моно на слух. Это не утверждение о внутреннем M/S в MonoFilter."
+        ],
+        [
+          "Mid/Side 处理与立体声相关性",
+          "Mid/Side 将左右信号转换为共通及差分成分。相关性描述两个声道的关系。",
+          "一种约定为 M=(L+R)/2、S=(L−R)/2，解码 L=M+S、R=M−S。L=R 时 S=0；L=−R 时 M=0。还存在其他归一化约定。+1/−1 表示完全正／负线性关系，0 表示无线性相关。静音可能使分母为零。",
+          "FUN Channel 提供 M/S 路由；FUN Stereo Width 提供 0–200% 宽度及相关性显示；FUN MonoFilter 调节低频宽度。请进行单声道试听。这不表示 MonoFilter 内部采用 M/S。"
+        ]
+      ]
+    ],
+    [
+      "parametric-eq-decramping",
+      [
+        "fun-eq",
+        "fun-meq",
+        "fun-test-eq"
+      ],
+      [],
+      [
+        [
+          "パラメトリックEQとデクランピング",
+          "パラメトリックEQは周波数、ゲイン、Qなどで音色を調整するツールです。デクランピングはナイキスト周波数近傍でのデジタルEQの応答変形を補正する考え方です。",
+          "中心周波数、Gain、Qを調整するとピーク型フィルターの形状が変わります。Qと帯域幅の関係はフィルター方式・ゲインの定義に依存します。双一次変換はアナログ周波数を非線形に写像するため、高域で左右の応答が非対称になる場合があります。単一周波数のプリワーピングだけで全帯域の形が一致するわけではありません。",
+          "FUN EQは6バンドと直接ノード編集、FUN Test EQはデクランピングなしの比較用6バンドEQです。同じ周波数・Gain・Qで低域と高域の応答を比較し、サンプルレートも記録しましょう。FUN MEQの位相モードは別の選択肢です。"
+        ],
+        [
+          "Parametric EQ and de-cramping explained",
+          "Parametric EQ shapes tone with frequency, gain and Q. De-cramping aims to correct response distortion near Nyquist in digital EQ designs.",
+          "Frequency, gain and Q control a bell filter's shape; Q-to-bandwidth relationships depend on topology and gain conventions. Bilinear transforms map analog frequencies nonlinearly, which can compress the response near Nyquist. Prewarping one frequency does not preserve the entire curve.",
+          "FUN EQ provides six bands and direct node editing. FUN Test EQ is a six-band reference without de-cramping. Compare responses at matched frequency, gain and Q in low and high ranges, and record the sample rate. FUN MEQ offers separate phase-processing choices."
+        ],
+        [
+          "Parametrischer EQ und De-Cramping",
+          "Parametrische EQs formen Klang mit Frequenz, Gain und Q. De-Cramping soll Verformungen des digitalen Frequenzgangs nahe Nyquist korrigieren.",
+          "Frequenz, Gain und Q bestimmen die Glockenkurve; Q und Bandbreite hängen von Topologie und Definition ab. Bilineare Transformation bildet analoge Frequenzen nichtlinear ab und kann den Hochtonbereich stauchen. Prewarping einer Frequenz erhält nicht die ganze Kurve.",
+          "FUN EQ bietet sechs Bänder und Knotenbearbeitung. FUN Test EQ ist eine Sechsband-Referenz ohne De-Cramping. Vergleichen Sie bei gleichem Gain, Q, Frequenz und dokumentierter Samplerate. FUN MEQ bietet separate Phasenmodi."
+        ],
+        [
+          "EQ paramétrique et de-cramping",
+          "Un EQ paramétrique règle le timbre via fréquence, gain et Q. Le de-cramping vise à corriger la déformation des courbes près de Nyquist.",
+          "Fréquence, gain et Q déterminent la cloche ; le lien Q/largeur dépend de la topologie. La transformation bilinéaire déforme non linéairement les fréquences analogiques, comprimant parfois la réponse aiguë. Le pré-gauchissement d’une fréquence ne préserve pas toute la courbe.",
+          "FUN EQ propose six bandes et édition graphique. FUN Test EQ est une référence six bandes sans de-cramping. Comparez mêmes fréquence, gain et Q, notez la fréquence d’échantillonnage. FUN MEQ propose des modes de phase distincts."
+        ],
+        [
+          "Параметрический EQ и de-cramping",
+          "Параметрический EQ формирует тембр с помощью частоты, усиления и Q. De-cramping корректирует деформации цифровой АЧХ около Найквиста.",
+          "Частота, gain и Q определяют форму колокола; связь Q и ширины зависит от топологии. Билинейное преобразование нелинейно отображает аналоговые частоты и может сжимать верхнюю часть АЧХ. Предыскажение одной частоты не сохраняет всю кривую.",
+          "FUN EQ имеет шесть полос и редактирование узлов. FUN Test EQ — шестиполосный эталон без de-cramping. Сравните при одинаковых частоте, gain, Q и зафиксируйте частоту дискретизации. FUN MEQ имеет отдельные фазовые режимы."
+        ],
+        [
+          "参数均衡器与 De-cramping 原理",
+          "参数均衡器通过频率、增益及 Q 塑造音色。De-cramping 旨在补偿数字均衡器接近奈奎斯特频率时的响应变形。",
+          "中心频率、增益、Q 决定钟形滤波器形状；Q 与带宽关系取决于拓扑及定义。双线性变换以非线性方式映射模拟频率，可能压缩高频响应。单一频率预扭曲不能保持整条曲线。",
+          "FUN EQ 提供六频段及图形节点编辑。FUN Test EQ 是不带 de-cramping 的六频段参考工具。以相同频率、增益及 Q 比较低频与高频响应，并记录采样率。FUN MEQ 提供独立相位模式。"
+        ]
+      ]
+    ],
+    [
+      "chorus-flanger-phaser",
+      [
+        "fun-chorus",
+        "fun-flanger",
+        "fun-phaser"
+      ],
+      [
+        [
+          "Julius O. Smith III — Phasing",
+          "https://www.dsprelated.com/freebooks/pasp/Virtual_Analog_Example_Phasing.html"
+        ]
+      ],
+      [
+        [
+          "Chorus・Flanger・Phaserの違い",
+          "ChorusとFlangerは主に変調された遅延を使い、Phaserは主に位相を変化させるフィルターを用います。",
+          "Chorusは複数の変調音を混ぜて厚みを作り、Flangerは短い遅延と原音の干渉による櫛形特性を動かします。Phaserは典型的にはオールパス出力と原音を混ぜてノッチを作ります。固定遅延5 msを同振幅・同極性で原音に足す理想例では、ノッチは100 Hz、300 Hz、500 Hz…です。",
+          "FUN Chorusは最大7ボイスのSmooth Random変調、FUN Flangerは5 LFO波形とFeedback、FUN Phaserは2〜16段と5波形を備えます。同じ素材でDepth、Rate、Feedbackを変え、厚みと周期的な色付けの違いを試聴しましょう。"
+        ],
+        [
+          "Chorus vs flanger vs phaser",
+          "Chorus and flanger mainly use modulated delays; phasers typically use filters that change phase.",
+          "Chorus blends modulated copies for thickness. Flanger moves comb filtering caused by interference with a short delay. A typical phaser mixes allpass output with the dry signal to create notches. An ideal equal-amplitude, same-polarity mix with a fixed 5 ms delay has notches at 100, 300, 500 Hz and so on.",
+          "FUN Chorus offers smooth random modulation with up to seven voices; FUN Flanger has five LFO waveforms and feedback; FUN Phaser has 2–16 stages and five waveforms. Compare depth, rate and feedback using the same source."
+        ],
+        [
+          "Chorus, Flanger und Phaser im Vergleich",
+          "Chorus und Flanger nutzen überwiegend modulierte Verzögerungen, Phaser meist phasenverändernde Filter.",
+          "Chorus mischt modulierte Kopien zur Verdichtung. Flanger bewegt Kammfilter durch Interferenz mit kurzer Verzögerung. Phaser mischt typischerweise Allpass-Ausgang und Original. Bei ideal gleicher Amplitude und Polarität mit 5 ms Verzögerung liegen Kerben bei 100, 300, 500 Hz usw.",
+          "FUN Chorus bietet bis sieben Stimmen mit sanfter Zufallsmodulation, FUN Flanger fünf LFO-Wellenformen und Feedback, FUN Phaser 2–16 Stufen und fünf Wellenformen. Vergleichen Sie Depth, Rate und Feedback an derselben Quelle."
+        ],
+        [
+          "Chorus, flanger et phaser : les différences",
+          "Chorus et flanger utilisent surtout des délais modulés ; le phaser utilise généralement des filtres modifiant la phase.",
+          "Le chorus mélange des copies modulées pour épaissir le son. Le flanger déplace un filtre en peigne issu d’un court délai. Le phaser mélange typiquement une sortie passe-tout et le signal direct. Avec un délai fixe de 5 ms, même amplitude et polarité, les creux idéaux sont à 100, 300, 500 Hz, etc.",
+          "FUN Chorus propose jusqu’à sept voix aléatoires douces, FUN Flanger cinq formes LFO et feedback, FUN Phaser 2–16 étages et cinq formes. Comparez Depth, Rate et Feedback sur la même source."
+        ],
+        [
+          "Chorus, Flanger и Phaser: различия",
+          "Chorus и Flanger используют модулируемые задержки; Phaser обычно использует фильтры, изменяющие фазу.",
+          "Chorus смешивает модулируемые копии для плотности. Flanger перемещает гребенчатую АЧХ от короткой задержки. Phaser обычно смешивает выход allpass с оригиналом. При идеальной смеси равной амплитуды и полярности с задержкой 5 мс провалы находятся на 100, 300, 500 Гц и далее.",
+          "FUN Chorus предлагает до семи голосов плавной случайной модуляции, FUN Flanger пять форм LFO и feedback, FUN Phaser 2–16 ступеней и пять форм. Сравните Depth, Rate и Feedback на одном сигнале."
+        ],
+        [
+          "Chorus、Flanger 与 Phaser 的区别",
+          "Chorus 与 Flanger 主要使用调制延迟；Phaser 通常使用改变相位的滤波器。",
+          "Chorus 混合调制副本增厚声音。Flanger 移动短延迟干涉形成的梳状响应。典型 Phaser 将全通滤波输出与干声混合形成陷波。理想等幅同极性混合固定 5 ms 延迟时，陷波位于 100、300、500 Hz 等。",
+          "FUN Chorus 提供最多七声部平滑随机调制；FUN Flanger 有五种 LFO 波形及反馈；FUN Phaser 有 2–16 级及五种波形。用同一音源比较 Depth、Rate、Feedback。"
+        ]
+      ]
+    ],
+    [
+      "physical-modeling",
+      [
+        "the-resonant-forge",
+        "the-hollow-winds",
+        "fantasia"
+      ],
+      [
+        [
+          "Julius O. Smith III — Modal Expansion",
+          "https://dsprelated.com/freebooks/pasp/Modal_Expansion.html"
+        ]
+      ],
+      [
+        [
+          "物理モデリング音源とモーダル合成",
+          "物理モデリングは楽器の振動・励振などを数理モデルで表して音を生成する方式です。モーダル合成では振動モードの組み合わせを利用します。",
+          "各モードは共鳴周波数、減衰、励起される強さなどを持ちます。例えば f=440 Hz、減衰時定数τ=0.1秒のモードを A exp(−t/τ) sin(2πft) とすると、0.1秒後の包絡は初期値の約36.8%。複数の非整数比モードを組み合わせると金属的な音なども表現できます。実際の実装はこの単純式に限りません。",
+          "The Resonant Forgeは独立した2つの共鳴体、各16モーダル部分音、素材・ストライカー・衝突位置などの制御を備えます。Fantasiaの録音ベース音源とは異なる音作りの選択肢です。共鳴周波数や減衰を一つずつ変えて聴き比べましょう。"
+        ],
+        [
+          "Physical modeling instruments and modal synthesis",
+          "Physical modeling generates sound using mathematical models of vibration and excitation. Modal synthesis combines resonant vibration modes.",
+          "Each mode has a frequency, decay and excitation strength. An illustrative mode A exp(−t/τ) sin(2πft) with f=440 Hz and τ=0.1 s retains about 36.8% of its initial envelope at 0.1 s. Combining inharmonic modes can produce metallic textures. Real implementations need not use this exact equation.",
+          "The Resonant Forge offers two independent resonating bodies, 16 modal partials per body, material, striker and impact controls. It complements Fantasia’s recorded instruments with a different sound-design method. Change resonant frequency and decay separately to hear their effects."
+        ],
+        [
+          "Physical Modeling und Modalsynthese",
+          "Physical Modeling erzeugt Klang mit mathematischen Modellen von Schwingung und Anregung. Modalsynthese kombiniert Resonanzmoden.",
+          "Jede Mode besitzt Frequenz, Dämpfung und Anregungsstärke. Beispiel A exp(−t/τ) sin(2πft), f=440 Hz, τ=0,1 s: Nach 0,1 s bleiben etwa 36,8 % der Hüllkurve. Nicht harmonische Moden können metallisch klingen. Reale Implementierungen sind nicht auf diese Formel beschränkt.",
+          "The Resonant Forge bietet zwei Resonanzkörper mit je 16 Modalanteilen sowie Material-, Schlägel- und Anschlagkontrolle. Anders als Fantasias Aufnahmen ermöglicht dies modellbasiertes Klangdesign. Ändern Sie Frequenz und Dämpfung einzeln."
+        ],
+        [
+          "Modélisation physique et synthèse modale",
+          "La modélisation physique produit du son via des modèles mathématiques de vibration et d’excitation. La synthèse modale combine des modes résonants.",
+          "Chaque mode possède fréquence, amortissement et excitation. Exemple A exp(−t/τ) sin(2πft), f=440 Hz, τ=0,1 s : après 0,1 s, l’enveloppe vaut environ 36,8 %. Des modes inharmoniques peuvent donner des sons métalliques. Les implémentations réelles ne se limitent pas à cette formule.",
+          "The Resonant Forge offre deux corps résonants indépendants, 16 partiels chacun, avec matériau, percuteur et position d’impact. Il complète les instruments enregistrés de Fantasia par une autre méthode. Modifiez fréquence et amortissement séparément."
+        ],
+        [
+          "Физическое моделирование и модальный синтез",
+          "Физическое моделирование генерирует звук математическими моделями колебаний и возбуждения. Модальный синтез объединяет резонансные моды.",
+          "У каждой моды есть частота, затухание и сила возбуждения. Пример A exp(−t/τ) sin(2πft), f=440 Гц, τ=0,1 с: через 0,1 с огибающая составляет около 36,8%. Негармонические моды могут давать металлические звуки. Реальные модели не ограничены этой формулой.",
+          "The Resonant Forge имеет два независимых резонатора, по 16 модальных составляющих, параметры материала и удара. Это иной метод, чем записи Fantasia. Меняйте частоты и затухание по отдельности."
+        ],
+        [
+          "物理建模乐器与模态合成",
+          "物理建模通过振动及激励的数学模型生成声音。模态合成结合多个共振模态。",
+          "各模态具有频率、衰减及激励强度。例如 A exp(−t/τ) sin(2πft)，f=440 Hz、τ=0.1 秒，0.1 秒后包络约为初始值的 36.8%。非整数倍频模态可形成金属质感。实际实现不限于此式。",
+          "The Resonant Forge 提供两个独立共振体、每体 16 个模态分音，以及材料、击槌及撞击位置控制。与 Fantasia 录音音源形成不同音色设计方式。逐项改变频率及衰减进行试听。"
+        ]
+      ]
+    ],
+    [
+      "mseg-envelopes",
+      [
+        "fun-kick",
+        "fun-volume-shaper",
+        "nyan-8bit"
+      ],
+      [],
+      [
+        [
+          "MSEGとは？ マルチセグメントエンベロープ",
+          "MSEG（Multi-Segment Envelope Generator）は複数の区間やノードで時間変化を描くエンベロープ生成方式です。",
+          "ADSRは通常Attack、Decay、Sustain、Releaseの段階を持ちます。MSEGは設計によって任意の複数ノードとカーブを配置できます。例えばピッチを100 Hzから50 Hzへ対数周波数上で移動すると中点は√(100×50)≒70.71 Hz。線形Hz補間なら75 Hzです。補間方式で聴感が変わります。",
+          "FUN Kickは正弦波OSCにPitch MSEGとAmp MSEG、さらにClick Samplerを搭載します。ピッチでキックの下降感、振幅で長さと輪郭を整え、Clickを別に調整します。FUN Volume Shaperも編集可能な音量カーブを提供しますが、同一のエンベロープ実装という意味ではありません。"
+        ],
+        [
+          "What is an MSEG envelope?",
+          "A multi-segment envelope generator (MSEG) defines time-varying values using several segments or nodes.",
+          "ADSR usually has attack, decay, sustain and release stages. An MSEG can support more freely placed nodes and curves. A log-frequency glide from 100 to 50 Hz reaches √(100×50) ≈ 70.71 Hz at its midpoint, while linear-Hz interpolation gives 75 Hz. Interpolation affects perceived motion.",
+          "FUN Kick combines a sine oscillator, pitch and amplitude MSEGs and a click sampler. Shape the pitch drop, then amplitude duration and contour, then the click. FUN Volume Shaper also has editable volume curves, not necessarily the same internal envelope implementation."
+        ],
+        [
+          "Was ist eine MSEG-Hüllkurve?",
+          "Ein Multi-Segment Envelope Generator (MSEG) definiert zeitliche Werte über mehrere Segmente oder Knoten.",
+          "ADSR hat meist Attack, Decay, Sustain und Release. MSEG erlaubt je nach Design freie Knoten und Kurven. Eine logarithmische Bewegung 100–50 Hz erreicht mittig √(100×50) ≈ 70,71 Hz; lineare Hz-Interpolation 75 Hz. Die Interpolation beeinflusst den Höreindruck.",
+          "FUN Kick kombiniert Sinusoszillator, Pitch- und Amp-MSEG sowie Click-Sampler. Formen Sie Tonhöhenabfall, Länge und Click getrennt. FUN Volume Shaper bietet editierbare Lautstärkekurven, nicht zwingend dieselbe Implementierung."
+        ],
+        [
+          "Qu’est-ce qu’une enveloppe MSEG ?",
+          "Un générateur d’enveloppe multisegment (MSEG) définit l’évolution temporelle par plusieurs segments ou nœuds.",
+          "ADSR comporte généralement attaque, décroissance, sustain et relâchement. MSEG peut permettre des nœuds et courbes libres. Un glissement logarithmique de 100 à 50 Hz atteint √(100×50) ≈ 70,71 Hz au milieu, contre 75 Hz en interpolation linéaire Hz. Le choix modifie la perception.",
+          "FUN Kick combine sinus, MSEG de hauteur et amplitude, et click sampler. Réglez chute de hauteur, durée et click séparément. FUN Volume Shaper offre des courbes de volume éditables, sans présumer du même moteur."
+        ],
+        [
+          "Что такое MSEG-огибающая?",
+          "Multi-Segment Envelope Generator (MSEG) задаёт изменение параметра во времени несколькими сегментами или узлами.",
+          "ADSR обычно содержит Attack, Decay, Sustain, Release. MSEG может позволять свободные узлы и кривые. Логарифмический переход 100–50 Гц в середине даёт √(100×50) ≈ 70,71 Гц; линейный в герцах — 75 Гц. Интерполяция влияет на восприятие.",
+          "FUN Kick сочетает синус, Pitch/Amp MSEG и Click Sampler. Настройте спад высоты, длительность и click отдельно. FUN Volume Shaper также имеет редактируемые кривые громкости, не обязательно с той же реализацией."
+        ],
+        [
+          "什么是 MSEG 多段包络？",
+          "MSEG（多段包络发生器）通过多个区段或节点定义参数随时间的变化。",
+          "ADSR 通常有起音、衰减、持续、释放。MSEG 可按设计自由设置多个节点及曲线。100 Hz 至 50 Hz 的对数频率滑动中点为 √(100×50)≈70.71 Hz，线性 Hz 插值为 75 Hz。插值影响听感。",
+          "FUN Kick 结合正弦振荡器、音高及振幅 MSEG、Click Sampler。分别调整下降音高、音量轮廓及 Click。FUN Volume Shaper 也提供可编辑音量曲线，但不意味着内部包络实现相同。"
+        ]
+      ]
+    ],
+    [
+      "midi-cc-articulations",
+      [
+        "fantasia",
+        "fantasia-libraries",
+        "leonia-brass",
+        "lumina-woodwinds"
+      ],
+      [
+        [
+          "MIDI Association — MIDI 1.0 Control Change Messages",
+          "https://midi.org/midi-1-0-control-change-messages"
+        ]
+      ],
+      [
+        [
+          "MIDI CCとアーティキュレーション",
+          "MIDI Control Change（CC）は音量・表情などの制御情報を送るメッセージです。アーティキュレーションは楽器の奏法や発音の仕方です。",
+          "MIDI 1.0の一般的なCC値は0〜127。CC1はModulation、CC7はChannel Volume、CC11はExpression、CC64はDamper Pedalです。CC64は通常0〜63がOFF、64〜127がONです。ベロシティはNote Onの演奏強度情報でありCCとは別。奏法の切替方法はライブラリーごとに異なり、キー切替やCCなどがあります。",
+          "Fantasiaは音源が提供するアーティキュレーション、MIDI表現、ベロシティマッピングに対応します。Leonia Brassなどのパッチ説明を確認し、まず音域・ベロシティ、次に対応する表情操作を編集してください。全CC・全奏法が全音源で使えるとは限りません。"
+        ],
+        [
+          "MIDI CC and articulations explained",
+          "MIDI Control Change (CC) sends controller information such as volume and expression. Articulation describes a playing technique or way a note sounds.",
+          "Typical MIDI 1.0 CC values are 0–127. CC1 is modulation, CC7 channel volume, CC11 expression and CC64 damper pedal (normally 0–63 off, 64–127 on). Note-on velocity is separate from CC. Articulation switching varies by library, for example keyswitches or CC.",
+          "Fantasia supports articulations, MIDI expression and velocity mapping supplied by instruments. Check patch documentation for libraries such as Leonia Brass; edit range and velocity first, then supported expression controls. Not every library supports every CC or articulation."
+        ],
+        [
+          "MIDI CC und Artikulationen",
+          "MIDI Control Change (CC) überträgt Steuerdaten wie Lautstärke und Ausdruck. Artikulation bezeichnet die Spielweise.",
+          "Typische MIDI-1.0-CC-Werte sind 0–127. CC1 Modulation, CC7 Channel Volume, CC11 Expression, CC64 Haltepedal (normal 0–63 aus, 64–127 ein). Note-On-Velocity ist kein CC. Artikulationswechsel hängen von der Library ab, etwa Keyswitch oder CC.",
+          "Fantasia unterstützt bereitgestellte Artikulationen, MIDI-Ausdruck und Velocity-Mapping. Prüfen Sie Patch-Dokumentation, etwa Leonia Brass; bearbeiten Sie zunächst Tonumfang und Velocity, dann unterstützte Ausdrucksdaten."
+        ],
+        [
+          "MIDI CC et articulations",
+          "MIDI Control Change (CC) transmet des commandes de volume ou d’expression. L’articulation décrit une technique de jeu.",
+          "Valeurs MIDI 1.0 habituelles : 0–127. CC1 modulation, CC7 volume du canal, CC11 expression, CC64 pédale forte (0–63 off, 64–127 on). La vélocité Note On est distincte. Le changement d’articulation dépend de la bibliothèque, par exemple keyswitch ou CC.",
+          "Fantasia exploite articulations, expression MIDI et mapping de vélocité fournis. Vérifiez les patches de Leonia Brass, par exemple ; éditez registre et vélocité avant les commandes d’expression disponibles."
+        ],
+        [
+          "MIDI CC и артикуляции",
+          "MIDI Control Change (CC) передаёт управление громкостью и выразительностью. Артикуляция — способ исполнения ноты.",
+          "Типичные значения CC MIDI 1.0 — 0–127. CC1 модуляция, CC7 громкость канала, CC11 экспрессия, CC64 педаль (0–63 выкл., 64–127 вкл.). Velocity Note On не является CC. Переключение артикуляций зависит от библиотеки: keyswitch, CC и другие способы.",
+          "Fantasia поддерживает артикуляции, MIDI-экспрессию и velocity mapping, предоставленные инструментом. Изучите патчи Leonia Brass; сначала диапазон и velocity, затем доступное управление выразительностью."
+        ],
+        [
+          "MIDI CC 与演奏法",
+          "MIDI Control Change（CC）传输音量、表情等控制信息；演奏法描述乐器的发声及演奏方式。",
+          "MIDI 1.0 常规 CC 值为 0–127。CC1 调制、CC7 声道音量、CC11 表情、CC64 延音踏板（通常 0–63 关，64–127 开）。Note On 力度不是 CC。演奏法切换因音色库而异，例如键位切换或 CC。",
+          "Fantasia 支持乐器提供的演奏法、MIDI 表情及力度映射。查看 Leonia Brass 等预设说明，先编辑音域及力度，再编辑支持的表情控制。并非所有音色库均支持全部 CC 及演奏法。"
+        ]
+      ]
+    ]
+  ],
+  "labels": [
+    [
+      "原理と数値例",
+      "製品と実践",
+      "関連製品・資料",
+      "公式参考資料"
+    ],
+    [
+      "Principles and examples",
+      "Products and practical workflow",
+      "Related products & resources",
+      "References"
+    ],
+    [
+      "Prinzip und Beispiele",
+      "Produkte und Praxis",
+      "Verwandte Produkte",
+      "Quellen"
+    ],
+    [
+      "Principes et exemples",
+      "Produits et pratique",
+      "Produits associés",
+      "Références"
+    ],
+    [
+      "Принципы и примеры",
+      "Продукты и практика",
+      "Связанные продукты",
+      "Источники"
+    ],
+    [
+      "原理与示例",
+      "产品与实践",
+      "相关产品",
+      "参考资料"
+    ]
+  ],
+  "names": {
+    "fun-loudness-meter": "FUN Loudness Meter",
+    "fun-limiter": "FUN Limiter",
+    "fun-analysis-pack": "FUN Analysis Pack",
+    "fun-waveshaper": "FUN WaveShaper",
+    "fun-clipper": "FUN Clipper",
+    "fun-meq": "FUN MEQ",
+    "fun-channel": "FUN Channel",
+    "fun-stereo-width": "FUN Stereo Width",
+    "fun-stereo-meter": "FUN Stereo Meter",
+    "fun-monofilter": "FUN MonoFilter",
+    "fun-eq": "FUN EQ",
+    "fun-test-eq": "FUN Test EQ",
+    "fun-chorus": "FUN Chorus",
+    "fun-flanger": "FUN Flanger",
+    "fun-phaser": "FUN Phaser",
+    "the-resonant-forge": "The Resonant Forge",
+    "the-hollow-winds": "The Hollow Winds",
+    "fantasia": "Fantasia",
+    "fun-kick": "FUN Kick",
+    "fun-volume-shaper": "FUN Volume Shaper",
+    "nyan-8bit": "Nyan 8bit",
+    "fantasia-libraries": "Fantasia Libraries",
+    "leonia-brass": "Leonia Brass",
+    "lumina-woodwinds": "Lumina Woodwinds"
+  }
+}

@@ -1,0 +1,33 @@
+name: Audio SEO integrity
+on:
+  pull_request:
+    paths:
+      - 'catalog/**'
+      - 'guides/**'
+      - 'audio/about/**'
+      - 'sitemap.xml'
+      - 'llms.txt'
+      - 'scripts/**'
+      - '.github/workflows/audio-seo-integrity.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'catalog/**'
+      - 'guides/**'
+      - 'audio/about/**'
+      - 'sitemap.xml'
+      - 'llms.txt'
+      - 'scripts/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static-seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/test-seo-maintenance.mjs
+      - run: node scripts/seo-maintenance.mjs --check

@@ -1,6 +1,7 @@
 // Run from repository root: node scripts/generate-product-pages.mjs
 import fs from 'node:fs';
 import path from 'node:path';
+import {replaceSection,preserveTutorialLinks,applySeoPlan} from './seo-maintenance.mjs';
 const paths=["catalog/ja/index.html","catalog/en/index.html","catalog/de/index.html","catalog/fr/index.html","catalog/ru/index.html","catalog/zh-cn/index.html","catalog/product-details.js","catalog/product-localized.js","catalog/product-dc-filter.js","catalog/product-plate.js","catalog/catalog.js","sitemap.xml","llms.txt"];
 function build(src){
 const L=["ja","en","de","fr","ru","zh-cn"],U="https://funtasiaaudio.github.io",lang=l=>l==="zh-cn"?"zh-CN":l,langs=["日本語","English","Deutsch","Français","Русский","简体中文"],out={},stats={};
@@ -76,7 +77,7 @@ const a=m[1],b=m[2],name=attr(a,"data-product-name"),key=attr(a,"data-product-ke
 return {raw:m[0],key,id,name,title:plain(b.match(/<h2[^>]*>([\s\S]*?)<\/h2>/)?.[1])||name,version:attr(a,"data-version"),cat:attr(a,"data-category"),price:attr(a,"data-pricing")||"free",image:attr(img,"src"),alt:attr(img,"alt"),width:attr(img,"width"),height:attr(img,"height"),paras:[...b.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map(x=>plain(x[1])).filter(Boolean),links:[...b.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].map(x=>({href:attr(x[1],"href"),label:plain(x[2]),cl:attr(x[1],"class")})).filter(x=>x.href&&x.label&&x.cl.includes("mini-btn")&&!/social-share|official-product-page/.test(x.cl)&&!/twitter\.com|x\.com/.test(x.href))};
 })]));
 const keys=cards.en.map(p=>p.id),urls=[];
-if(new Set(keys).size!==46||keys.length!==46)throw Error("Unexpected catalog count");
+if(!keys.length||new Set(keys).size!==keys.length)throw Error("Empty or duplicate catalog inventory");
 for(const l of L){const c=C[l],list=cards[l];if(list.length!==keys.length||list.some(x=>!keys.includes(x.id)))throw Error("Mismatch "+l);let fallback=0,translated=0;
 for(const p of list){const path=`catalog/${l}/${p.id}.html`,url=U+"/"+path,eng=cards.en.find(x=>x.id===p.id),item=D[p.key]||{},t=T[lang(l)]?.[p.key],english=[...new Set([...eng.paras,...(item.paras||[])])].map(decode);
 let main=[...new Set([...p.paras,...(l==="en"?item.paras||[]:t?.paras?.length?t.paras:t?.summary?[t.summary]:[])])].filter(Boolean).map(decode);
@@ -113,11 +114,14 @@ out[`catalog/${l}/index.html`]=catalog;stats[l]={pages:list.length,fallback,tran
 out["catalog/product-page.css"]=`.pp{max-width:1100px;margin:auto;padding:2rem 1.25rem 4rem}.pp-langs,.pp-actions{display:flex;flex-wrap:wrap;gap:.65rem}.pp-langs{padding:.6rem 0}.pp-langs a[aria-current=page]{font-weight:700;text-decoration:underline}.pp-crumb{margin:0 0 1.5rem}.pp-hero{display:grid;grid-template-columns:1fr minmax(0,1fr);align-items:start;gap:2rem}.pp h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;margin:.4rem 0}.pp-kicker{letter-spacing:.06em;font-size:.9rem}.pp-lead{font-size:1.15rem;line-height:1.75}.pp figure{margin:0}.pp-image{width:100%;height:auto;display:block;border-radius:.75rem}.pp figcaption{font-size:.85rem;margin-top:.6rem;opacity:.85}.pp-facts{display:grid;grid-template-columns:max-content 1fr;gap:.4rem 1rem}.pp-facts dd{margin:0}.pp section{border-top:1px solid #829b8d66;padding-top:1.6rem;margin-top:2.2rem}.pp section p{max-width:75ch;line-height:1.85}.pp-features,.pp-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.6rem 1.3rem;padding-left:1.3rem}.pp a:focus-visible{outline:2px solid currentColor;outline-offset:4px}@media(max-width:720px){.pp-hero{grid-template-columns:1fr}.pp figure{max-width:100%}}`;
 const old=src["sitemap.xml"],existing=new Set([...old.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1])),missing=urls.filter(u=>!existing.has(u));
 out["sitemap.xml"]=missing.length?old.replace("</urlset>",missing.map(u=>`  <url><loc>${u}</loc></url>`).join("\n")+"\n</urlset>"):old;
-let llms=src["llms.txt"].replace(/## Official Audio product pages \(English\)\n[\s\S]*?(?=## FUNtasia Studio\n)/,"");if(!llms.includes("/audio/about/en/"))llms=llms.replace("## FUNtasia Audio\n","## FUNtasia Audio\n\n- [About FUNtasia Audio (English)]("+U+"/audio/about/en/): Brand philosophy, product ecosystem, DSP, development and quality assurance.\n- [About FUNtasia Audio (Japanese)]("+U+"/audio/about/ja/): Japanese brand overview.\n");
-out["llms.txt"]=llms.replace("## FUNtasia Studio\n","## Official Audio product pages (English)\n\n"+cards.en.map(p=>`- [${p.name}](${U}/catalog/en/${p.id}.html): ${p.cat==="library"?"Fantasia instrument library; requires Fantasia.":"Official product details and downloads."}`).join("\n")+"\n\n## FUNtasia Studio\n");
+out["llms.txt"]=replaceSection(src["llms.txt"],"## Official Audio product pages (English)",cards.en.map(p=>`- [${p.name}](${U}/catalog/en/${p.id}.html): ${p.cat==="library"?"Fantasia instrument library; requires Fantasia.":"Official product details and downloads."}`).join("\n"));
 return {out,stats,missing:missing.length};
 }
 const src=Object.fromEntries(paths.map(p=>[p,fs.readFileSync(p,'utf8')]));
 const {out,stats}=build(src);
+// Validate proposed output and preserve tutorial links before writing.
+for(const p of Object.keys(out))if(/^catalog\/[^/]+\/(?!index\.html)[^/]+\.html$/.test(p)&&fs.existsSync(p))out[p]=preserveTutorialLinks(out[p],fs.readFileSync(p,'utf8'));
+const seo=applySeoPlan(out);Object.assign(out,seo.changes);
 for(const [p,c] of Object.entries(out)){fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,c);}
+console.log(JSON.stringify(seo.stats,null,2));
 console.log(JSON.stringify(stats,null,2));

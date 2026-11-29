@@ -641,5 +641,17 @@
       "套装内其他插件",
       "产品目录"
     ]
-  ]
+  ],
+  "qaReleasePins": {
+    "fun-time-align": "v1.1.0",
+    "fun-channel": "v1.1.0",
+    "fun-tuner": "v1.2.0",
+    "fun-clipper": "v1.2.0",
+    "fun-limiter": "v1.2.0",
+    "fun-de-esser": "v1.3.0",
+    "fun-hpf": "v1.2.4",
+    "fun-lpf": "v1.2.4",
+    "fun-bpf": "v1.2.4",
+    "fun-test-eq": "v1.0.0"
+  }
 }

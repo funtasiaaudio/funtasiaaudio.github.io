@@ -8,7 +8,9 @@ import { once } from 'node:events';
 import { chromium } from 'playwright';
 
 const root=process.cwd();
-const expectedCount=JSON.parse(await fs.readFile(path.join(root,'docs/zh-cn-audio-release-pins.json'),'utf8')).products.length;
+const inventory=JSON.parse(await fs.readFile(path.join(root,'docs/zh-cn-audio-release-pins.json'),'utf8')).products;
+const expectedCount=inventory.length;
+const expectedAssets=inventory.reduce((n,p)=>n+1+(p.additionalAssets||[]).length,0);
 const dir=path.join(root,'artifacts','zh-cn-network-fallback');
 await fs.mkdir(dir,{recursive:true});
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
@@ -151,10 +153,10 @@ try{
  await page.goto(origin+'/catalog/zh-cn/',{waitUntil:'load'});
  verify(await page.locator('article.card[data-product-name]').count()===expectedCount,
   'No-JS Chinese Audio catalog lost its pinned static product cards');
- const zipLinks=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"]');
- verify(await zipLinks.count()===expectedCount+1,
+ const zipLinks=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"], article.card a.mini-btn[href*="/releases/download/"][href*=".zip."]:not(.image-download-btn)');
+ verify(await zipLinks.count()===expectedAssets+1,
   'No-JS Chinese Audio must retain all pinned product ZIP links and the Dither manual bundle link');
- verify(await zipLinks.filter({hasText:'下载'}).count()===expectedCount,
+ verify(await zipLinks.filter({hasText:'下载'}).count()===expectedAssets,
   'No-JS Audio product download CTAs are missing or incorrectly labelled');
  verify(await page.locator('article.card[data-product-name="FUN MEQ"] a[href*="/releases/tag/"]').count()>=1,
   'No-JS FUN MEQ official release information link missing');
@@ -163,7 +165,7 @@ try{
  verify(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),
   'No-JS Chinese Audio catalog overflows horizontally');
  results.push({page:'catalog',lang:'zh-CN',width:'default',mode:'no JavaScript + offsite blocked',
-  cardCount:expectedCount,zipAnchors:expectedCount+1,imageAltPresent:true});
+  cardCount:expectedCount,zipAnchors:expectedAssets+1,imageAltPresent:true});
  await nojs.close();
 }finally{
  await browser.close();

@@ -10,6 +10,7 @@ assert.ok(products.length>0 && new Set(products.map(p=>p.name)).size===products.
 const locales=['ja','en','de','fr','ru','zh-cn'];
 const expectedUrl=p=>'https://github.com/funtasiaaudio/'+p.repository+
   '/releases/download/'+encodeURIComponent(p.tag)+'/'+encodeURIComponent(p.asset);
+const assetsOf=p=>[p,...(p.additionalAssets||[]).map(a=>({...p,...a}))];
 const failures=[];
 let cardsChecked=0,linksChecked=0;
 for(const lang of locales){
@@ -23,18 +24,19 @@ for(const lang of locales){
     if(card.name!==p.name)failures.push(label+': product order/name is now '+card.name);
     const version=card.html.match(/\bdata-version="([^"]+)"/)?.[1];
     if(version!==p.version)failures.push(label+': displayed version '+version+' differs from '+p.version);
-    const hrefs=[...card.html.matchAll(/\bhref="(https:\/\/github\.com\/funtasiaaudio\/[^"]+?\.zip)"/g)]
+    const hrefs=[...card.html.matchAll(/\bhref="(https:\/\/github\.com\/funtasiaaudio\/[^"]+?\.zip(?:\.\d{3})?)"/g)]
       .map(m=>m[1]);
-    if(hrefs.length!==(p.name==='FUN Dither'?2:1))
+    const expected=assetsOf(p).map(expectedUrl);
+    if(hrefs.length!==(p.name==='FUN Dither'?2:expected.length) || expected.some(url=>!hrefs.includes(url)))
       failures.push(label+': unexpected number of ZIP CTAs '+hrefs.length);
     for(const href of hrefs){
-      if(href!==expectedUrl(p))failures.push(label+': ZIP URL mismatch '+href);
+      if(!expected.includes(href))failures.push(label+': ZIP URL mismatch '+href);
       linksChecked++;
     }
     cardsChecked++;
   }
 }
-for(const p of products){
+for(const p of products.flatMap(assetsOf)){
   if(!Number.isSafeInteger(p.bytes)||p.bytes<=0)
     failures.push(p.name+': invalid pinned file size');
   if(!/^[a-f0-9]{64}$/.test(p.sha256))
@@ -48,9 +50,10 @@ if(process.argv.includes('--remote')){
   const token=process.env.GH_TOKEN||'';
   let cursor=0;
   const verified=[],errors=[];
+  const allAssets=products.flatMap(assetsOf);
   async function worker(){
-    while(cursor<products.length){
-      const p=products[cursor++];
+    while(cursor<allAssets.length){
+      const p=allAssets[cursor++];
       const api='https://api.github.com/repos/funtasiaaudio/'+p.repository+
         '/releases/tags/'+encodeURIComponent(p.tag);
       try{
@@ -77,6 +80,6 @@ if(process.argv.includes('--remote')){
   }
   await Promise.all(Array.from({length:4},()=>worker()));
   assert.deepEqual(errors,[],'Official GitHub release metadata verification failed');
-  assert.equal(verified.length,products.length,'Not all pinned official assets were checked');
-  console.log('FUNtasia Audio GitHub release metadata: PASS ('+products.length+' assets, URLs, bytes and SHA-256)');
+  assert.equal(verified.length,allAssets.length,'Not all pinned official assets were checked');
+  console.log('FUNtasia Audio GitHub release metadata: PASS ('+allAssets.length+' assets, URLs, bytes and SHA-256)');
 }

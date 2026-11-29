@@ -218,7 +218,8 @@ if (localeFilter === 'zh-CN') {
     const anchor = event.target.closest?.('a.mini-btn[href]');
     // Only the localized product ZIP CTA counts; artwork and manual links do not.
     if (!anchor || anchor.classList.contains('image-download-btn') ||
-        !/\.zip$/i.test(new URL(anchor.href).pathname) || anchor.textContent.trim() !== '下载') return;
+        !(/\.zip$/i.test(new URL(anchor.href).pathname) && anchor.textContent.trim() === '下载') &&
+        !(/\.zip\.\d{3}$/i.test(new URL(anchor.href).pathname) && /^下载第 \d+ 部分$/.test(anchor.textContent.trim()))) return;
     const product = anchor.closest('[data-product-name]');
     if (!product) return;
     window.dataLayer = window.dataLayer || [];

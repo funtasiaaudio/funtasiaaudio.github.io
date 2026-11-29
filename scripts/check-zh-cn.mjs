@@ -25,6 +25,7 @@ const releaseLinks = html => links(html).filter(u =>
 
 const inventory=JSON.parse(read('docs/zh-cn-audio-release-pins.json')).products;
 const expectedCount=inventory.length;
+const expectedAssets=inventory.reduce((n,p)=>n+1+(p.additionalAssets||[]).length,0);
 const zhCardProducts=[...zh.matchAll(/<article\b[^>]*\bclass="card"[^>]*\bdata-product-name="[^"]+"/g)];
 assert.equal(zhCardProducts.length,expectedCount,'Expected pinned product inventory');
 assert.deepEqual(releaseLinks(zh), releaseLinks(en),
@@ -213,13 +214,13 @@ console.log('zh-CN Audio product social sharing: PASS (16 Chinese-localized X/In
 // A direct Release asset must be described as a ZIP download, not as
 // "release notes". Keep the documented FUN Dither manual-in-ZIP link
 // distinct from the 35 primary product downloads.
-const zipButtons=[...zhShareHtml.matchAll(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip)"[^>]*>([^<]+)<\/a>/g)]
+const zipButtons=[...zhShareHtml.matchAll(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip(?:\.\d{3})?)"[^>]*>([^<]+)<\/a>/g)]
   .map(match=>({href:match[1],label:match[2].trim()}));
-assert.equal(zipButtons.length,expectedCount+1,'Expected pinned ZIP CTAs plus one Dither manual-in-ZIP link');
+assert.equal(zipButtons.length,expectedAssets+1,'Expected pinned ZIP CTAs plus one Dither manual-in-ZIP link');
 const primaryDownloads=zipButtons.filter(button=>button.label!=='PDF 手册（包含在 ZIP 中）');
-assert.equal(primaryDownloads.length,expectedCount,'All pinned product ZIP CTAs must be present');
+assert.equal(primaryDownloads.length,expectedAssets,'All pinned product ZIP CTAs must be present');
 for(const button of primaryDownloads)
-  assert.equal(button.label,'下载','Direct ZIP link falsely labelled as a release/document page: '+button.href);
+  assert.ok(button.label==='下载'||(/^下载第 \d+ 部分$/.test(button.label)&&/\.zip\.\d{3}$/.test(button.href)),'Direct ZIP link falsely labelled as a release/document page: '+button.href);
 assert.equal(zipButtons.filter(button=>button.label==='PDF 手册（包含在 ZIP 中）').length,1,
   'The Dither PDF manual link must disclose that it leads to a ZIP bundle');
 const monoFilterCard=zhShareHtml.match(/<article\b[^>]*data-product-key="fun-monofilter"[^>]*>[\s\S]*?<\/article>/)?.[0];
@@ -241,9 +242,9 @@ let localizedShares=0, officialShares=0;
 for(const [,attrs,card] of shareCards){
   const name=attrs.match(/data-product-name="([^"]+)"/)?.[1]||'unnamed';
   const titleLink=card.match(/^<a href="([^"]+)"/)?.[1];
-  const directZip=card.match(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip)"[^>]*>下载<\/a>/)?.[1];
+  const directZip=card.match(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip(?:\.\d{3})?)"[^>]*>(?:下载|下载第 1 部分)<\/a>/)?.[1];
   assert.ok(titleLink&&directZip,'Missing official title or ZIP link on '+name);
-  const expectedTag=directZip.replace(/\/releases\/download\/([^/]+)\/[^/]+\.zip$/,'/releases/tag/$1');
+  const expectedTag=directZip.replace(/\/releases\/download\/([^/]+)\/[^/]+\.zip(?:\.\d{3})?$/,'/releases/tag/$1');
   assert.equal(titleLink,expectedTag,'Product title points to an outdated/English legacy page: '+name);
   const intent=card.match(/class="mini-btn social-share-btn" href="([^"]+)"/)?.[1];
   const instagram=card.match(/class="mini-btn instagram-share-btn"[^>]*data-share-url="([^"]+)"/)?.[1];

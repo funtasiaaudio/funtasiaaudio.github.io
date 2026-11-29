@@ -32,6 +32,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Selene Strings](https://funtasiaaudio.github.io/catalog/en/selene-strings.html): Fantasia instrument library; requires Fantasia.
 - [Noela Orchestral Percussion](https://funtasiaaudio.github.io/catalog/en/noela-orchestral-percussion.html): Fantasia instrument library; requires Fantasia.
 - [Mireille Acoustic Bass](https://funtasiaaudio.github.io/catalog/en/mireille-acoustic-bass.html): Fantasia instrument library; requires Fantasia.
+- [Fiora Acoustic Guitar](https://funtasiaaudio.github.io/catalog/en/fiora-acoustic-guitar.html): Fantasia instrument library; requires Fantasia.
 - [Selene Piano](https://funtasiaaudio.github.io/catalog/en/selene-piano.html): Fantasia instrument library; requires Fantasia.
 - [Myrie Harpsichord](https://funtasiaaudio.github.io/catalog/en/myrie-harpsichord.html): Fantasia instrument library; requires Fantasia.
 - [Luciela Harp](https://funtasiaaudio.github.io/catalog/en/luciela-harp.html): Fantasia instrument library; requires Fantasia.
@@ -152,12 +153,6 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [What is an MSEG envelope?](https://funtasiaaudio.github.io/guides/en/mseg-envelopes.html): A multi-segment envelope generator (MSEG) defines time-varying values using several segments or nodes.
 - [MIDI CC and articulations explained](https://funtasiaaudio.github.io/guides/en/midi-cc-articulations.html): MIDI Control Change (CC) sends controller information such as volume and expression. Articulation describes a playing technique or way a note sounds.
 
-## Product comparisons and manuals
-
-- [Fantasia Libraries comparison](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Nine instrument libraries compared by use and published features.
-- [Effects by purpose](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Compare effects by production task.
-- [PDF manual directory](https://funtasiaaudio.github.io/guides/en/manuals.html): Published manuals, document versions and actual languages.
-
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.
@@ -176,3 +171,9 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [FUNtasia Audio on GitHub](https://github.com/funtasiaaudio): Official repositories, releases, and project information.
 - [Sitemap](https://funtasiaaudio.github.io/sitemap.xml): Site page index.
+
+## Product comparisons and manuals
+
+- [Fantasia Libraries comparison](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Instrument libraries and published features.
+- [Effects by purpose](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Compare effects by production task.
+- [PDF manual directory](https://funtasiaaudio.github.io/guides/en/manuals.html): Published manuals, document versions and actual languages.

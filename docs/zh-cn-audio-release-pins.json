@@ -2,7 +2,7 @@
   "schema": "funtasia-audio-catalog-release-pins-v1",
   "verifiedOn": "2026-11-29",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Luciela Hammered Dulcimer v1.0.0 metadata verified 2026-11-29.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -26,8 +26,8 @@
       "name": "Lumina Pan Flute",
       "repository": "Lumina-Pan-Flute",
       "tag": "v1.0.0",
-      "asset": "Lumina.Pan.Flute.zip",
       "version": "v1.0.0",
+      "asset": "Lumina.Pan.Flute.zip",
       "bytes": 284722658,
       "sha256": "0ad289d62303deed1454820ad45e920221a3365edaba3bdc7c16d620fad5be9b"
     },
@@ -57,6 +57,22 @@
       "version": "v1.0.0",
       "bytes": 2092735662,
       "sha256": "c4d2cbbcf496086366dd6f9a1f4004ee0687c6d70e424231e26e3c4dc3ad1a9d"
+    },
+    {
+      "name": "Fiora Acoustic Guitar",
+      "repository": "Fiora-Acoustic-Guitar",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Fiora.Acoustic.Guitar.zip.001",
+      "bytes": 1992294400,
+      "sha256": "eeca3ede894e22ac3b993ff7a591b0c3b586e9dba2d22845c499df38c21cd159",
+      "additionalAssets": [
+        {
+          "asset": "Fiora.Acoustic.Guitar.zip.002",
+          "bytes": 1906324140,
+          "sha256": "95b1d581a2063350013d87d01318ff813eab93c84a4db5473797749b106d1785"
+        }
+      ]
     },
     {
       "name": "Selene Piano",
@@ -89,8 +105,8 @@
       "name": "Luciela Hammered Dulcimer",
       "repository": "Luciela-Hammered-Dulcimer",
       "tag": "v1.0.0",
-      "asset": "Luciela.Hammered.Dulcimer.zip",
       "version": "v1.0.0",
+      "asset": "Luciela.Hammered.Dulcimer.zip",
       "bytes": 91786323,
       "sha256": "388d1890e72f72319e090ae4831b045a0ae2351ea82eddee3d40e4343bff8be2"
     },

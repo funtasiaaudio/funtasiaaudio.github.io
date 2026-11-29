@@ -8,7 +8,9 @@ import { once } from 'node:events';
 import { chromium } from 'playwright';
 
 const root = process.cwd();
-const expectedCount=JSON.parse(await fs.readFile(path.join(root,'docs/zh-cn-audio-release-pins.json'),'utf8')).products.length;
+const inventory=JSON.parse(await fs.readFile(path.join(root,'docs/zh-cn-audio-release-pins.json'),'utf8')).products;
+const expectedCount=inventory.length;
+const expectedAssets=inventory.reduce((n,p)=>n+1+(p.additionalAssets||[]).length,0);
 const dir = path.join(root, 'artifacts', 'zh-cn-site-browser');
 await fs.mkdir(dir, {recursive:true});
 const types = {
@@ -181,11 +183,11 @@ try {
         verify(enManualLabels.every(text=>text.trim()==='PDF 使用手册（英文）'),
           label+' English PDF language not disclosed: '+enManualLabels.join(' | '));
         // Browser DOM: a direct asset ZIP link must say "download", not "release notes".
-        const zipAnchors=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"]');
-        verify(await zipAnchors.count()===expectedCount+1,
+        const zipAnchors=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"], article.card a.mini-btn[href*="/releases/download/"][href*=".zip."]:not(.image-download-btn)');
+        verify(await zipAnchors.count()===expectedAssets+1,
           label+' expected pinned official ZIP downloads plus Dither bundled PDF link');
         const zipLabels=await zipAnchors.allTextContents();
-        verify(zipLabels.filter(text=>text.trim()==='下载').length===expectedCount,
+        verify(zipLabels.filter(text=>/^(下载|下载第 \d+ 部分)$/.test(text.trim())).length===expectedAssets,
           label+' a ZIP download is incorrectly labelled as release notes: '+zipLabels.join(' | '));
         verify(zipLabels.filter(text=>text.trim()==='PDF 手册（包含在 ZIP 中）').length===1,
           label+' the Dither manual-in-ZIP label is inaccurate');

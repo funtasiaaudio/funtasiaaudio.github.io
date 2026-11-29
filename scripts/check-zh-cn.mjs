@@ -146,7 +146,9 @@ assert.ok(studioZh.includes('https://funtasiaaudio.github.io/studio/official/zh-
 assert.ok(/href="\.\.\/studio\.css\?v=\d+"/.test(studioZh), 'Studio stylesheet relative path incorrect');
 assert.ok(studioZh.includes('src="../assets/theme-forest.webp"'), 'Studio gallery relative path incorrect');
 assert.ok(studioZh.includes('href="../../favicon.png"'), 'Studio icon relative path incorrect');
-assert.ok(studioZh.includes('Beta 1.8.0'), 'Studio version missing');
+assert.ok(studioZh.includes('Beta 1.9.0'), 'Studio version missing');
+assert.ok(studioZh.includes('href="https://github.com/funtasiaaudio/FUNtasia-Studio/releases/download/v1.9.0beta/FUNtasia.Studio.1.9.0beta.zip"'), 'Studio v1.9.0 installer archive link missing');
+assert.ok(studioZh.includes('id="beta19-highlights"'), 'Studio v1.9.0 highlights missing');
 assert.ok(/手册|说明书/.test(studioZh), 'Studio manual language disclosure missing');
 assert.ok(studioZh.includes('可能出现崩溃或数据丢失'), 'Studio beta safety disclosure missing');
 assert.deepEqual(studioLink(studioZh), studioLink(studioEn), 'Studio release links changed');

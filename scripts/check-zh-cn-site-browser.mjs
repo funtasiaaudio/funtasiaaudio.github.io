@@ -199,7 +199,17 @@ try {
         const cards=page.locator('[data-product-name]');
         verify(await cards.count()===expectedCount,label+' expected pinned catalog products');
         const count=await page.locator('#product-count').textContent();
-        verify(count.includes(String(expectedCount)),label+' total product counter: '+count);
+        const libraryCount=await page.locator('[data-product-name][data-category="library"]').count();
+        const nonLibraryCount=expectedCount-libraryCount;
+        verify(count.trim()===nonLibraryCount+' 款产品',label+' default non-library product counter: '+count);
+        verify(await page.locator('[data-product-name]:not([hidden])').count()===nonLibraryCount,
+          label+' default visible product count');
+        await page.locator('[data-filter="library"]').click();
+        verify(await page.locator('[data-product-name]:not([hidden])').count()===libraryCount,
+          label+' library filter count');
+        verify((await page.locator('#product-count').textContent()).trim()===libraryCount+' 个音源库',
+          label+' library counter');
+        await page.locator('[data-filter="all"]').click();
         await page.locator('[data-filter="effect"]').click();
         const effectCount=await page.locator('[data-product-name]:not([hidden])').count();
         verify(effectCount>0&&effectCount<expectedCount,label+' effects filter '+effectCount);
@@ -211,7 +221,7 @@ try {
         verify(await page.locator('[data-product-name]:not([hidden])').count()===0,label+' search no-results');
         verify(await page.locator('#empty-state').isVisible(),label+' no-results state');
         await page.locator('#product-search').fill('');
-        const dialogButton=page.locator('button.detail-btn').first();
+        const dialogButton=page.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
         verify(await dialogButton.count()>0,label+' detail dialog button generated');
         if(await dialogButton.count()){
           await dialogButton.click();
@@ -306,7 +316,7 @@ try {
         }
       }
       if(key==='monofilter'){
-        verify((await page.locator('main > p').first().textContent()).includes('低频'),
+        verify((await page.locator('main .pp-lead').textContent()).includes('低频'),
           label+' Chinese intro was not translated');
       }
       if(key==='utilities'||key==='goods'){
@@ -452,7 +462,7 @@ try {
   verify(await analyticsPage.evaluate(()=>
     (window.dataLayer||[]).filter(x=>x && x.event==='gtm.js').length)===1,
     'Chinese Audio catalog should initialize GTM dataLayer once');
-  const downloadLinks=analyticsPage.locator('article[data-product-name] a.mini-btn[href*="/releases/download/"]');
+  const downloadLinks=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".zip"]:not(.image-download-btn)').filter({hasText:/^下载$/});
   verify(await downloadLinks.count()>=2,'Expected at least 2 direct public ZIP links for analytics QA');
   const firstProduct=await downloadLinks.first().evaluate(el=>({
     product_name:el.closest('[data-product-name]')?.dataset.productName||'',
@@ -474,12 +484,23 @@ try {
     ['download_url','event','product_key','product_name','site_language'].sort().join(','),
     'GTM event unexpectedly adds personal data or changes contract');
 
-  const manual=analyticsPage.locator('article[data-product-name] a.mini-btn[href$=".pdf"]').first();
+  const artwork=analyticsPage.locator('article[data-product-name]:not([hidden]) a.image-download-btn').first();
+  verify(await artwork.count()===1,'Expected a visible product artwork link');
+  if(await artwork.count())await artwork.click();
+  const remoteArtwork=analyticsPage.locator('article[data-category="library"] a.image-download-btn[href*="/releases/download/"]').first();
+  verify(await remoteArtwork.count()===1,'Expected a remote library artwork link');
+  // Offsite images are deliberately blocked; exercise the event handler even if artwork is hidden.
+  if(await remoteArtwork.count())await remoteArtwork.dispatchEvent('click');
+  const bundledManual=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".zip"]').filter({hasText:/^PDF/}).first();
+  verify(await bundledManual.count()===1,'Expected Dither bundled manual link');
+  if(await bundledManual.count())await bundledManual.click();
+  verify((await customEvents()).length===1,'Artwork and bundled manual clicks must not count as product downloads');
+  const manual=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".pdf"]').first();
   verify(await manual.count()>0,'Expected a public PDF manual link');
   if(await manual.count())await manual.click();
   verify((await customEvents()).length===1,
     'Manual PDF click must not be counted as a product ZIP download');
-  const detailsButton=analyticsPage.locator('button.detail-btn').first();
+  const detailsButton=analyticsPage.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
   if(await detailsButton.count()){
     await detailsButton.click();
     verify((await customEvents()).length===1,'Opening product details must not count as download');
@@ -501,7 +522,7 @@ try {
       if(event.target.closest?.('a[href]'))event.preventDefault();
     },true);
   });
-  await analyticsPage.locator('article[data-product-name] a.mini-btn[href*="/releases/download/"]').first().click();
+  await analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".zip"]:not(.image-download-btn)').first().click();
   verify((await customEvents()).length===0,
     'English catalog must not emit zh-CN-only custom analytics events');
   await analyticsContext.close();
@@ -576,7 +597,7 @@ try {
   }
   // Keyboard-only opening and dismissal of the product detail dialog.
   await aliasPage.goto(origin+'/catalog/zh-cn/',{waitUntil:'load'});
-  const firstDetails=aliasPage.locator('button.detail-btn').first();
+  const firstDetails=aliasPage.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
   await firstDetails.focus();
   verify(await firstDetails.evaluate(el=>document.activeElement===el),
     'product details control cannot be focused');

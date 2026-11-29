@@ -107,7 +107,7 @@ try{
        label+' reverse Shift+Tab lost focus: '+JSON.stringify(focus));
     }
     if(key==='audio'){
-     const trigger=page.locator('button.detail-btn').first();
+     const trigger=page.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
      await trigger.focus();
      await page.keyboard.press('Enter');
      verify(await page.locator('dialog[open]').count()===1,label+' Enter did not open product detail');
@@ -144,7 +144,7 @@ try{
      // Shared catalog.js runs on all locales; verify the fix does not break JA/EN.
      for(const otherLocale of ['ja','en']){
       await page.goto(origin+'/catalog/'+otherLocale+'/',{waitUntil:'load'});
-      const otherTrigger=page.locator('button.detail-btn').first();
+      const otherTrigger=page.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
       await otherTrigger.focus();
       await page.keyboard.press('Enter');
       verify(await page.locator('dialog[open]').count()===1,

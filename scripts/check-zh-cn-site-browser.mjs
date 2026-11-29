@@ -8,6 +8,9 @@ import { once } from 'node:events';
 import { chromium } from 'playwright';
 
 const root = process.cwd();
+const inventory=JSON.parse(await fs.readFile(path.join(root,'docs/zh-cn-audio-release-pins.json'),'utf8')).products;
+const expectedCount=inventory.length;
+const expectedAssets=inventory.reduce((n,p)=>n+1+(p.additionalAssets||[]).length,0);
 const dir = path.join(root, 'artifacts', 'zh-cn-site-browser');
 await fs.mkdir(dir, {recursive:true});
 const types = {
@@ -180,11 +183,11 @@ try {
         verify(enManualLabels.every(text=>text.trim()==='PDF 使用手册（英文）'),
           label+' English PDF language not disclosed: '+enManualLabels.join(' | '));
         // Browser DOM: a direct asset ZIP link must say "download", not "release notes".
-        const zipAnchors=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"]');
-        verify(await zipAnchors.count()===35,
-          label+' expected 34 official ZIP downloads plus Dither bundled PDF link');
+        const zipAnchors=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"], article.card a.mini-btn[href*="/releases/download/"][href*=".zip."]:not(.image-download-btn)');
+        verify(await zipAnchors.count()===expectedAssets+1,
+          label+' expected pinned official ZIP downloads plus Dither bundled PDF link');
         const zipLabels=await zipAnchors.allTextContents();
-        verify(zipLabels.filter(text=>text.trim()==='下载').length===34,
+        verify(zipLabels.filter(text=>/^(下载|下载第 \d+ 部分)$/.test(text.trim())).length===expectedAssets,
           label+' a ZIP download is incorrectly labelled as release notes: '+zipLabels.join(' | '));
         verify(zipLabels.filter(text=>text.trim()==='PDF 手册（包含在 ZIP 中）').length===1,
           label+' the Dither manual-in-ZIP label is inaccurate');
@@ -196,21 +199,31 @@ try {
           .includes('/FUN-MonoFilter/releases/tag/v1.1.0'),
           label+' MonoFilter official release page became inaccessible');
         const cards=page.locator('[data-product-name]');
-        verify(await cards.count()===34,label+' expected 34 catalog products');
+        verify(await cards.count()===expectedCount,label+' expected pinned catalog products');
         const count=await page.locator('#product-count').textContent();
-        verify(count.includes('34'),label+' total product counter: '+count);
+        const libraryCount=await page.locator('[data-product-name][data-category="library"]').count();
+        const nonLibraryCount=expectedCount-libraryCount;
+        verify(count.trim()===nonLibraryCount+' 款产品',label+' default non-library product counter: '+count);
+        verify(await page.locator('[data-product-name]:not([hidden])').count()===nonLibraryCount,
+          label+' default visible product count');
+        await page.locator('[data-filter="library"]').click();
+        verify(await page.locator('[data-product-name]:not([hidden])').count()===libraryCount,
+          label+' library filter count');
+        verify((await page.locator('#product-count').textContent()).trim()===libraryCount+' 个音源库',
+          label+' library counter');
+        await page.locator('[data-filter="all"]').click();
         await page.locator('[data-filter="effect"]').click();
         const effectCount=await page.locator('[data-product-name]:not([hidden])').count();
-        verify(effectCount>0&&effectCount<34,label+' effects filter '+effectCount);
+        verify(effectCount>0&&effectCount<expectedCount,label+' effects filter '+effectCount);
         await page.locator('[data-filter="all"]').click();
         await page.locator('#product-search').fill('FUN Plate');
         const matched=await page.locator('[data-product-name]:not([hidden])').count();
-        verify(matched>=1&&matched<34,label+' search results '+matched);
+        verify(matched>=1&&matched<expectedCount,label+' search results '+matched);
         await page.locator('#product-search').fill('ChineseQaUnlikelyNoMatch98765');
         verify(await page.locator('[data-product-name]:not([hidden])').count()===0,label+' search no-results');
         verify(await page.locator('#empty-state').isVisible(),label+' no-results state');
         await page.locator('#product-search').fill('');
-        const dialogButton=page.locator('button.detail-btn').first();
+        const dialogButton=page.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
         verify(await dialogButton.count()>0,label+' detail dialog button generated');
         if(await dialogButton.count()){
           await dialogButton.click();
@@ -305,7 +318,7 @@ try {
         }
       }
       if(key==='monofilter'){
-        verify((await page.locator('main > p').first().textContent()).includes('低频'),
+        verify((await page.locator('main .pp-lead').textContent()).includes('低频'),
           label+' Chinese intro was not translated');
       }
       if(key==='utilities'||key==='goods'){
@@ -327,23 +340,28 @@ try {
   // Check actual release artwork/download link and mobile layout in all 6 localized detail pages.
   for(const viewport of sizes){
     const context=await browser.newContext({viewport,locale:'en-US',reducedMotion:'reduce'});
-    await context.route('**/*',route=>route.request().url().startsWith(origin+'/')
-      ?route.continue():route.fulfill({status:204,body:''}));
+    await context.route('**/*',async route=>{
+      const requested=route.request().url();
+      if(requested.startsWith(origin+'/'))return route.continue();
+      if(requested==='https://funtasiaaudio.github.io/catalog/assets/card-fun-monofilter-v1.1.0-sage-portrait.webp')
+        return route.fulfill({path:path.join(root,'catalog/assets/card-fun-monofilter-v1.1.0-sage-portrait.webp'),contentType:'image/webp'});
+      return route.fulfill({status:204,body:''});
+    });
     for(const lang of ['ja','en','de','fr','ru','zh-cn']){
       const page=await context.newPage();
       const errors=[];
       page.on('pageerror',e=>errors.push(e.message));
       await page.goto(origin+'/catalog/'+lang+'/fun-monofilter.html',{waitUntil:'load'});
       const snapshot=await page.evaluate(()=>{
-        const image=document.querySelector('img.shot');
-        const href=document.querySelector('a.btn.primary')?.getAttribute('href');
+        const image=document.querySelector('img.pp-image');
+        const href=document.querySelector('a[href*="/releases/download/"]')?.getAttribute('href');
         return {
           lang:document.documentElement.lang,
           title:document.title,
           width:document.documentElement.scrollWidth,
           viewport:innerWidth,
           imageLoaded:!!image&&image.complete&&image.naturalWidth>0,
-          href,footer:document.querySelector('footer')?.textContent||'',
+          href,version:document.querySelector('.pp-facts')?.textContent||'',
           headings:document.querySelectorAll('h1').length
         };
       });
@@ -354,7 +372,7 @@ try {
       verify(snapshot.imageLoaded,id+' updated v1.1.0 image failed to load');
       verify(snapshot.href==='https://github.com/funtasiaaudio/FUN-MonoFilter/releases/download/v1.1.0/FUN.MonoFilter.1.1.0.zip',
         id+' release ZIP mismatch');
-      verify(snapshot.footer.includes('v1.1.0'),id+' footer version mismatch');
+      verify(snapshot.version.includes('v1.1.0'),id+' product version mismatch');
       verify(errors.length===0,id+' browser errors '+errors.join('; '));
       report.push({key:'monofilter-'+lang,viewport:viewport.width,...snapshot});
       await page.screenshot({path:path.join(dir,id+'.png'),fullPage:false,animations:'disabled'});
@@ -446,7 +464,7 @@ try {
   verify(await analyticsPage.evaluate(()=>
     (window.dataLayer||[]).filter(x=>x && x.event==='gtm.js').length)===1,
     'Chinese Audio catalog should initialize GTM dataLayer once');
-  const downloadLinks=analyticsPage.locator('article[data-product-name] a.mini-btn[href*="/releases/download/"]');
+  const downloadLinks=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".zip"]:not(.image-download-btn)').filter({hasText:/^下载$/});
   verify(await downloadLinks.count()>=2,'Expected at least 2 direct public ZIP links for analytics QA');
   const firstProduct=await downloadLinks.first().evaluate(el=>({
     product_name:el.closest('[data-product-name]')?.dataset.productName||'',
@@ -468,12 +486,23 @@ try {
     ['download_url','event','product_key','product_name','site_language'].sort().join(','),
     'GTM event unexpectedly adds personal data or changes contract');
 
-  const manual=analyticsPage.locator('article[data-product-name] a.mini-btn[href$=".pdf"]').first();
+  const artwork=analyticsPage.locator('article[data-product-name]:not([hidden]) a.image-download-btn').first();
+  verify(await artwork.count()===1,'Expected a visible product artwork link');
+  if(await artwork.count())await artwork.click();
+  const remoteArtwork=analyticsPage.locator('article[data-category="library"] a.image-download-btn[href*="/releases/download/"]').first();
+  verify(await remoteArtwork.count()===1,'Expected a remote library artwork link');
+  // Offsite images are deliberately blocked; exercise the event handler even if artwork is hidden.
+  if(await remoteArtwork.count())await remoteArtwork.dispatchEvent('click');
+  const bundledManual=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".zip"]').filter({hasText:/^PDF/}).first();
+  verify(await bundledManual.count()===1,'Expected Dither bundled manual link');
+  if(await bundledManual.count())await bundledManual.click();
+  verify((await customEvents()).length===1,'Artwork and bundled manual clicks must not count as product downloads');
+  const manual=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".pdf"]').first();
   verify(await manual.count()>0,'Expected a public PDF manual link');
   if(await manual.count())await manual.click();
   verify((await customEvents()).length===1,
     'Manual PDF click must not be counted as a product ZIP download');
-  const detailsButton=analyticsPage.locator('button.detail-btn').first();
+  const detailsButton=analyticsPage.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
   if(await detailsButton.count()){
     await detailsButton.click();
     verify((await customEvents()).length===1,'Opening product details must not count as download');
@@ -495,7 +524,7 @@ try {
       if(event.target.closest?.('a[href]'))event.preventDefault();
     },true);
   });
-  await analyticsPage.locator('article[data-product-name] a.mini-btn[href*="/releases/download/"]').first().click();
+  await analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".zip"]:not(.image-download-btn)').first().click();
   verify((await customEvents()).length===0,
     'English catalog must not emit zh-CN-only custom analytics events');
   await analyticsContext.close();
@@ -570,7 +599,7 @@ try {
   }
   // Keyboard-only opening and dismissal of the product detail dialog.
   await aliasPage.goto(origin+'/catalog/zh-cn/',{waitUntil:'load'});
-  const firstDetails=aliasPage.locator('button.detail-btn').first();
+  const firstDetails=aliasPage.locator('article[data-product-name]:not([hidden]) button.detail-btn').first();
   await firstDetails.focus();
   verify(await firstDetails.evaluate(el=>document.activeElement===el),
     'product details control cannot be focused');
@@ -588,7 +617,7 @@ try {
   verify(legacyAlts.length===0,'Chinese catalog has untranslated image descriptions: '+legacyAlts.join('; '));
   const cardAlts=await aliasPage.locator('article.card img.shot').evaluateAll(images=>
     images.map(img=>img.getAttribute('alt')||''));
-  verify(cardAlts.length===34,'Expected all 34 Audio card image descriptions');
+  verify(cardAlts.length===expectedCount,'Expected all pinned Audio card image descriptions');
   verify(cardAlts.every(alt=>/[\u3400-\u9fff]/u.test(alt)),
     'Some Chinese catalog artwork descriptions are still entirely English: '+
     cardAlts.filter(alt=>!/[\u3400-\u9fff]/u.test(alt)).join(' | '));

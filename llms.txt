@@ -171,3 +171,9 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [FUNtasia Audio on GitHub](https://github.com/funtasiaaudio): Official repositories, releases, and project information.
 - [Sitemap](https://funtasiaaudio.github.io/sitemap.xml): Site page index.
+
+## Product comparisons and manuals
+
+- [Fantasia Libraries comparison](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Instrument libraries and published features.
+- [Effects by purpose](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Compare effects by production task.
+- [PDF manual directory](https://funtasiaaudio.github.io/guides/en/manuals.html): Published manuals, document versions and actual languages.

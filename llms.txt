@@ -132,6 +132,15 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [FUN Test Tone](https://funtasiaaudio.github.io/catalog/en/fun-test-tone.html): Test signal generator for sine, square, saw, white/pink noise and 20 Hz–20 kHz sweeps. Start with low monitor volume. Available in FUN Developer Pack.
 - [FUN Test EQ](https://funtasiaaudio.github.io/catalog/en/fun-test-eq.html): Six-band digital EQ without de-cramping, intended as a reference for comparing high-frequency response behavior with tools such as FUN EQ. Available in FUN Developer Pack.
 
+## Installation, tutorials and FAQ
+
+- [How to install VST3 plugins on Windows](https://funtasiaaudio.github.io/guides/en/vst3-installation.html): Extract the ZIP, install the Windows x64 VST3 bundle in the standard folder, and rescan in a compatible DAW.
+- [What is VST3? Effects vs virtual instruments](https://funtasiaaudio.github.io/guides/en/vst3-basics.html): VST3 is an audio plugin standard developed by Steinberg. Compatible hosts such as DAWs use it for audio processing and virtual instruments.
+- [What is sidechain ducking? Kick and bass workflow](https://funtasiaaudio.github.io/guides/en/sidechain-ducking.html): Sidechain processing uses a detection signal separate from the audio being processed. Ducking can reduce bass level when a kick plays.
+- [What is true peak? Sample peak vs dBTP](https://funtasiaaudio.github.io/guides/en/true-peak.html): Sample peak measures the largest absolute digital sample value. True peak estimates the maximum of the reconstructed continuous-time waveform, expressed in dBTP.
+- [Getting started with Fantasia: install and play libraries](https://funtasiaaudio.github.io/guides/en/fantasia-getting-started.html): Fantasia is a Windows x64 VST3 multisampler. Install the instrument and the chosen dedicated library separately.
+- [FUNtasia Audio FAQ](https://funtasiaaudio.github.io/guides/en/faq.html): Official guidance on compatibility, free products, installation, libraries, quality assurance and support.
+
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.

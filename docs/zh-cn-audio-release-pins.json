@@ -23,6 +23,15 @@
       "sha256": "705940fcab9ee8621cdb2d7cfc3f05289d7348f901d4abed02125ebc7ddea10e"
     },
     {
+      "name": "Lumina Pan Flute",
+      "repository": "Lumina-Pan-Flute",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Lumina.Pan.Flute.zip",
+      "bytes": 284722658,
+      "sha256": "0ad289d62303deed1454820ad45e920221a3365edaba3bdc7c16d620fad5be9b"
+    },
+    {
       "name": "Selene Strings",
       "repository": "Selene-Strings",
       "tag": "v1.0.0",
@@ -50,6 +59,22 @@
       "sha256": "c4d2cbbcf496086366dd6f9a1f4004ee0687c6d70e424231e26e3c4dc3ad1a9d"
     },
     {
+      "name": "Fiora Acoustic Guitar",
+      "repository": "Fiora-Acoustic-Guitar",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Fiora.Acoustic.Guitar.zip.001",
+      "bytes": 1992294400,
+      "sha256": "eeca3ede894e22ac3b993ff7a591b0c3b586e9dba2d22845c499df38c21cd159",
+      "additionalAssets": [
+        {
+          "asset": "Fiora.Acoustic.Guitar.zip.002",
+          "bytes": 1906324140,
+          "sha256": "95b1d581a2063350013d87d01318ff813eab93c84a4db5473797749b106d1785"
+        }
+      ]
+    },
+    {
       "name": "Selene Piano",
       "repository": "selene-piano",
       "tag": "v0.6.0",
@@ -75,6 +100,15 @@
       "version": "v1.0.0",
       "bytes": 58656737,
       "sha256": "ed7bfc755badc848f1deff85c84831ce1f7c05cdc3862d3ac2a1b37c0dc622f4"
+    },
+    {
+      "name": "Luciela Hammered Dulcimer",
+      "repository": "Luciela-Hammered-Dulcimer",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Luciela.Hammered.Dulcimer.zip",
+      "bytes": 91786323,
+      "sha256": "388d1890e72f72319e090ae4831b045a0ae2351ea82eddee3d40e4343bff8be2"
     },
     {
       "name": "FUNtasia Free Collection",

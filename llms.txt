@@ -74,6 +74,17 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [The Resonant Forge](https://funtasiaaudio.github.io/catalog/en/the-resonant-forge.html): Official product details and downloads.
 - [FUN Basic Filter Pack](https://funtasiaaudio.github.io/catalog/en/basic-filter-pack.html): Official product details and downloads.
 
+## Official product guides (English)
+
+- [Free VST3 plugins](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Find free VST3 effects, virtual instruments and utilities from FUNtasia Audio.
+- [Virtual instruments and synthesizers](https://funtasiaaudio.github.io/catalog/en/guides/virtual-instruments.html): Compare electronic synthesis, drum instruments, physical modeling and sample-based instruments.
+- [Free orchestral instrument libraries](https://funtasiaaudio.github.io/catalog/en/guides/orchestral-instruments.html): Explore free orchestral strings, woodwinds, brass, percussion and harp for Fantasia.
+- [Mixing and mastering plugins](https://funtasiaaudio.github.io/catalog/en/guides/mixing-mastering.html): Explore equalization, dynamics, peak control, low-frequency stereo management, metering and dithering.
+- [Reverb and delay plugins](https://funtasiaaudio.github.io/catalog/en/guides/reverb-delay.html): Choose between FDN reverb, plate reverb, digital delay and stereo spatial processing.
+- [Sound design tools](https://funtasiaaudio.github.io/catalog/en/guides/sound-design.html): Explore distortion, harmonics, waveshaping, volume modulation, stereo movement, Lo-Fi and retro sounds.
+- [Audio analysis and metering tools](https://funtasiaaudio.github.io/catalog/en/guides/audio-analysis.html): Explore spectrum, waveform, loudness, stereo, pitch and signal-testing tools.
+- [Samplers and sample-based instruments](https://funtasiaaudio.github.io/catalog/en/guides/sampling.html): Compare single-sample editing, drum kits, multisampling and dedicated instrument libraries.
+
 ## FUNtasia Studio
 
 - [FUNtasia Studio (English)](https://funtasiaaudio.github.io/studio/official/): Official page for the free Windows educational music-production beta, features, caveats, and download guidance.

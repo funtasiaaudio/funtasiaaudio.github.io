@@ -167,6 +167,10 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [FUNtasia Records (English)](https://funtasiaaudio.github.io/records/en/): Music, artists, and creative collaborations.
 - [FUNtasia Records (Japanese)](https://funtasiaaudio.github.io/records/): Japanese-language Records information.
 
+## Noela Acoustic Drums
+
+- [Noela Acoustic Drums](https://funtasiaaudio.github.io/catalog/en/noela-acoustic-drums.html): Free Fantasia acoustic drum library, 35 kits, v1.0.0.
+
 ## Optional
 
 - [FUNtasia Audio on GitHub](https://github.com/funtasiaaudio): Official repositories, releases, and project information.

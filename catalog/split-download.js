@@ -3,12 +3,16 @@
   'use strict';
   const both = "https://github.com/funtasiaaudio/Fiora-Acoustic-Guitar/releases/tag/v1.0.0#download-all";
   const parts = ["https://github.com/funtasiaaudio/Fiora-Acoustic-Guitar/releases/download/v1.0.0/Fiora.Acoustic.Guitar.zip.001","https://github.com/funtasiaaudio/Fiora-Acoustic-Guitar/releases/download/v1.0.0/Fiora.Acoustic.Guitar.zip.002"];
+  const mireille = "https://github.com/funtasiaaudio/mireille-electric-bass/releases/tag/v1.0.0#download-all";
+  const mireilleParts = ["https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.001","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.002","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.003","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.004","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.005","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.006","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.007","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.008"];
   document.addEventListener('click', event => {
     const link = event.target.closest?.('a[href]');
-    if (!link || link.href !== both || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!link || (link.href !== both && link.href !== mireille) || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    parts.forEach((url, index) => {
-      const id = 'fiora-download-part-' + index;
+    const selected = link.href === mireille ? mireilleParts : parts;
+    const prefix = link.href === mireille ? 'mireille' : 'fiora';
+    selected.forEach((url, index) => {
+      const id = prefix + '-download-part-' + index;
       let frame = document.getElementById(id);
       if (!frame) {
         frame = document.createElement('iframe');

@@ -5,12 +5,14 @@
   const parts = ["https://github.com/funtasiaaudio/Fiora-Acoustic-Guitar/releases/download/v1.0.0/Fiora.Acoustic.Guitar.zip.001","https://github.com/funtasiaaudio/Fiora-Acoustic-Guitar/releases/download/v1.0.0/Fiora.Acoustic.Guitar.zip.002"];
   const mireille = "https://github.com/funtasiaaudio/mireille-electric-bass/releases/tag/v1.0.0#download-all";
   const mireilleParts = ["https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.001","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.002","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.003","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.004","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.005","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.006","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.007","https://github.com/funtasiaaudio/mireille-electric-bass/releases/download/v1.0.0/Mireille.Electric.Bass.zip.008"];
+  const noela = "https://github.com/funtasiaaudio/Noela-Acoustic-Drums/releases/tag/v1.0.0#download-all";
+  const noelaParts = ["https://github.com/funtasiaaudio/Noela-Acoustic-Drums/releases/download/v1.0.0/Noela.Acoustic.Drums.zip.001","https://github.com/funtasiaaudio/Noela-Acoustic-Drums/releases/download/v1.0.0/Noela.Acoustic.Drums.zip.002","https://github.com/funtasiaaudio/Noela-Acoustic-Drums/releases/download/v1.0.0/Noela.Acoustic.Drums.zip.003","https://github.com/funtasiaaudio/Noela-Acoustic-Drums/releases/download/v1.0.0/Noela.Acoustic.Drums.zip.004","https://github.com/funtasiaaudio/Noela-Acoustic-Drums/releases/download/v1.0.0/Noela.Acoustic.Drums.zip.005"];
   document.addEventListener('click', event => {
     const link = event.target.closest?.('a[href]');
-    if (!link || (link.href !== both && link.href !== mireille) || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!link || (link.href !== both && link.href !== mireille && link.href !== noela) || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    const selected = link.href === mireille ? mireilleParts : parts;
-    const prefix = link.href === mireille ? 'mireille' : 'fiora';
+    const selected = link.href === noela ? noelaParts : link.href === mireille ? mireilleParts : parts;
+    const prefix = link.href === noela ? 'noela' : link.href === mireille ? 'mireille' : 'fiora';
     selected.forEach((url, index) => {
       const id = prefix + '-download-part-' + index;
       let frame = document.getElementById(id);

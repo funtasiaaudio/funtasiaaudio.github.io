@@ -1,8 +1,8 @@
 {
   "schema": "funtasia-audio-catalog-release-pins-v1",
-  "verifiedOn": "2026-11-29",
+  "verifiedOn": "2026-11-30",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -57,6 +57,52 @@
       "version": "v1.0.0",
       "bytes": 2092735662,
       "sha256": "c4d2cbbcf496086366dd6f9a1f4004ee0687c6d70e424231e26e3c4dc3ad1a9d"
+    },
+    {
+      "name": "Mireille Electric Bass",
+      "repository": "mireille-electric-bass",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Mireille.Electric.Bass.zip.001",
+      "bytes": 1992294400,
+      "sha256": "9d17d6de4bf6ed102058de25cc84430387417a647265f4ee35bed473884c96ad",
+      "additionalAssets": [
+        {
+          "asset": "Mireille.Electric.Bass.zip.002",
+          "bytes": 1992294400,
+          "sha256": "361072147793ea11e4dcb1671007259e0fa0e75279c22303cce26d011e6858f9"
+        },
+        {
+          "asset": "Mireille.Electric.Bass.zip.003",
+          "bytes": 1992294400,
+          "sha256": "349d1896e7014bf608f155ceef2a354654e61d85b0cbbc78b37dc9f9ef31e7aa"
+        },
+        {
+          "asset": "Mireille.Electric.Bass.zip.004",
+          "bytes": 1992294400,
+          "sha256": "ec86dec7eb9a4ae681af39a5bc1cc3136afc7dc34dfda717b80d06d8a727f6db"
+        },
+        {
+          "asset": "Mireille.Electric.Bass.zip.005",
+          "bytes": 1992294400,
+          "sha256": "834caced5d1ad01f786d1c41faf8734a81e96e4fe129856366b5365c2d937c23"
+        },
+        {
+          "asset": "Mireille.Electric.Bass.zip.006",
+          "bytes": 1992294400,
+          "sha256": "e586758171ff8ab5da5d3f9dc955f9db0c23c151bda6f3271821a36df7757cc1"
+        },
+        {
+          "asset": "Mireille.Electric.Bass.zip.007",
+          "bytes": 1992294400,
+          "sha256": "aec7eec90c45ec49024dd6f0ab821eca7eaef82821f602ff9841e98b4c912185"
+        },
+        {
+          "asset": "Mireille.Electric.Bass.zip.008",
+          "bytes": 1775001619,
+          "sha256": "db40ba71b27dbbc4f7eaf427a4dcea5fd690987f530123fe163cfab2cfdc7f71"
+        }
+      ]
     },
     {
       "name": "Fiora Acoustic Guitar",

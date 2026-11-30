@@ -25,6 +25,8 @@ const releaseLinks = html => links(html).filter(u =>
 
 const inventory=JSON.parse(read('docs/zh-cn-audio-release-pins.json')).products;
 const expectedCount=inventory.length;
+const splitProducts=inventory.filter(p=>p.additionalAssets?.length);
+const singleCount=expectedCount-splitProducts.length;
 const zhCardProducts=[...zh.matchAll(/<article\b[^>]*\bclass="card"[^>]*\bdata-product-name="[^"]+"/g)];
 assert.equal(zhCardProducts.length,expectedCount,'Expected pinned product inventory');
 assert.deepEqual(releaseLinks(zh), releaseLinks(en),
@@ -215,9 +217,9 @@ console.log('zh-CN Audio product social sharing: PASS (16 Chinese-localized X/In
 // distinct from the 35 primary product downloads.
 const zipButtons=[...zhShareHtml.matchAll(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip)"[^>]*>([^<]+)<\/a>/g)]
   .map(match=>({href:match[1],label:match[2].trim()}));
-assert.equal(zipButtons.length,expectedCount+1,'Expected pinned ZIP CTAs plus one Dither manual-in-ZIP link');
+assert.equal(zipButtons.length,singleCount+1,'Expected pinned ZIP CTAs plus one Dither manual-in-ZIP link');
 const primaryDownloads=zipButtons.filter(button=>button.label!=='PDF 手册（包含在 ZIP 中）');
-assert.equal(primaryDownloads.length,expectedCount,'All pinned product ZIP CTAs must be present');
+assert.equal(primaryDownloads.length,singleCount,'All pinned product ZIP CTAs must be present');
 for(const button of primaryDownloads)
   assert.equal(button.label,'下载','Direct ZIP link falsely labelled as a release/document page: '+button.href);
 assert.equal(zipButtons.filter(button=>button.label==='PDF 手册（包含在 ZIP 中）').length,1,
@@ -242,8 +244,19 @@ for(const [,attrs,card] of shareCards){
   const name=attrs.match(/data-product-name="([^"]+)"/)?.[1]||'unnamed';
   const titleLink=card.match(/^<a href="([^"]+)"/)?.[1];
   const directZip=card.match(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip)"[^>]*>下载<\/a>/)?.[1];
-  assert.ok(titleLink&&directZip,'Missing official title or ZIP link on '+name);
-  const expectedTag=directZip.replace(/\/releases\/download\/([^/]+)\/[^/]+\.zip$/,'/releases/tag/$1');
+  const split=splitProducts.find(p=>p.name===name);
+  let expectedTag;
+  if(split){
+    expectedTag='https://github.com/funtasiaaudio/'+split.repository+'/releases/tag/'+split.tag;
+    const assets=[split,...split.additionalAssets];
+    const expectedLinks=assets.map(p=>'https://github.com/funtasiaaudio/'+split.repository+'/releases/download/'+split.tag+'/'+p.asset);
+    const actualLinks=[...card.matchAll(/href="([^"]+\.zip\.\d{3})"/g)].map(m=>m[1]);
+    assert.deepEqual(actualLinks,expectedLinks,'Split archive links/order mismatch: '+name);
+    assert.ok(card.includes('href="'+expectedTag+'#download-all"'),'Missing split download-all link: '+name);
+  }else{
+    assert.ok(titleLink&&directZip,'Missing official title or ZIP link on '+name);
+    expectedTag=directZip.replace(/\/releases\/download\/([^/]+)\/[^/]+\.zip$/,'/releases/tag/$1');
+  }
   assert.equal(titleLink,expectedTag,'Product title points to an outdated/English legacy page: '+name);
   const intent=card.match(/class="mini-btn social-share-btn" href="([^"]+)"/)?.[1];
   const instagram=card.match(/class="mini-btn instagram-share-btn"[^>]*data-share-url="([^"]+)"/)?.[1];

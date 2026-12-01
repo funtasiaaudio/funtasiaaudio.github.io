@@ -45,6 +45,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Leonia Brass](https://funtasiaaudio.github.io/catalog/en/leonia-brass.html): Fantasia instrument library; requires Fantasia.
 - [Lumina Woodwinds](https://funtasiaaudio.github.io/catalog/en/lumina-woodwinds.html): Fantasia instrument library; requires Fantasia.
 - [Selene Strings](https://funtasiaaudio.github.io/catalog/en/selene-strings.html): Fantasia instrument library; requires Fantasia.
+- [Ernesta Choir](https://funtasiaaudio.github.io/catalog/en/ernesta-choir.html): Free choir library for Fantasia; female, male and mixed voices, up to 50 patches.
 - [Noela Orchestral Percussion](https://funtasiaaudio.github.io/catalog/en/noela-orchestral-percussion.html): Fantasia instrument library; requires Fantasia.
 - [Soleria Latin Percussion](https://funtasiaaudio.github.io/catalog/en/soleria-latin-percussion.html): Free Latin percussion library with 52 patches and 10 original MIDI rhythm demos; requires Fantasia v1.1.2 or later.
 - [Mireille Acoustic Bass](https://funtasiaaudio.github.io/catalog/en/mireille-acoustic-bass.html): Fantasia instrument library; requires Fantasia.

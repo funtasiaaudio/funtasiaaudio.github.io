@@ -5,6 +5,8 @@ on:
       - 'catalog/**'
       - 'world/**'
       - 'instruments/**'
+      - 'research/**'
+      - 'quality/**'
       - 'guides/**'
       - 'audio/about/**'
       - 'sitemap.xml'
@@ -17,6 +19,8 @@ on:
       - 'catalog/**'
       - 'world/**'
       - 'instruments/**'
+      - 'research/**'
+      - 'quality/**'
       - 'guides/**'
       - 'audio/about/**'
       - 'sitemap.xml'
@@ -37,4 +41,5 @@ jobs:
       - run: node scripts/check-arcana-profiles.mjs
       - run: node scripts/check-discovery-categories.mjs
       - run: node scripts/check-instrument-knowledge.mjs
+      - run: node scripts/check-research-lab.mjs
       - run: node scripts/seo-maintenance.mjs --check

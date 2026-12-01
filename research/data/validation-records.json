@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "title": "FUNtasia Audio published validation records",
+  "source": "https://funtasiaaudio.github.io/guides/en/validation-records.html",
+  "snapshot_date": "2026-12-02",
+  "provenance": "Developer-reported version-specific results transcribed from the published validation table. Not independent certification. Null means the date was not stated; other unspecified outcomes remain as reported. No new tests were performed for this dataset.",
+  "records": [
+    {
+      "product": "Fantasia v1.1.2",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fantasia.html",
+      "published_utc": "2026-11-29",
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · Extensive Tests",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/Fantasia/releases/tag/v1.1.2"
+    },
+    {
+      "product": "FUN DC Filter v1.1.1",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-dc-filter.html",
+      "published_utc": "2026-11-09",
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-DC-Filter/releases/tag/v1.1.1"
+    },
+    {
+      "product": "FUN Delay v1.0.0",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-delay.html",
+      "published_utc": "2026-11-25",
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Tested (outcome not stated)",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Delay/releases/tag/v1.0.0"
+    },
+    {
+      "product": "FUN OTT v1.0.0",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-ott.html",
+      "published_utc": "2026-11-08",
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Not stated",
+      "windows_testing": "Completed",
+      "release_url": "https://github.com/funtasiaaudio/fun-ott/releases/tag/v1.0.0"
+    },
+    {
+      "product": "FUN Time Align v1.1.0",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-time-align.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Utility-Pack/releases/tag/v1.1.0"
+    },
+    {
+      "product": "FUN Channel v1.1.0",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-channel.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Utility-Pack/releases/tag/v1.1.0"
+    },
+    {
+      "product": "FUN Tuner v1.1.2",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-tuner.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Analysis-Pack/releases/tag/v1.2.0"
+    },
+    {
+      "product": "FUN Clipper (Pack version v1.2.0)",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-clipper.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Clipper-Limiter-Pack/releases/tag/v1.2.0"
+    },
+    {
+      "product": "FUN Limiter (Pack version v1.2.0)",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-limiter.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Clipper-Limiter-Pack/releases/tag/v1.2.0"
+    },
+    {
+      "product": "FUN De-Esser v1.0.0",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-de-esser.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Dynamics-Pack/releases/tag/v1.3.0"
+    },
+    {
+      "product": "FUN HPF / FUN High Pass (Pack version v1.2.4)",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-hpf.html",
+      "published_utc": null,
+      "pluginval": "Passed (level not stated)",
+      "vst3_validator": "Passed (count not stated)",
+      "windows_testing": "Passed",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Basic-Filter-Pack/releases/tag/v1.2.4"
+    },
+    {
+      "product": "FUN LPF / FUN Low Pass (Pack version v1.2.4)",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-lpf.html",
+      "published_utc": null,
+      "pluginval": "Passed (level not stated)",
+      "vst3_validator": "Passed (count not stated)",
+      "windows_testing": "Passed",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Basic-Filter-Pack/releases/tag/v1.2.4"
+    },
+    {
+      "product": "FUN BPF / FUN Band Pass (Pack version v1.2.4)",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-bpf.html",
+      "published_utc": null,
+      "pluginval": "Passed (level not stated)",
+      "vst3_validator": "Passed (count not stated)",
+      "windows_testing": "Passed",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Basic-Filter-Pack/releases/tag/v1.2.4"
+    },
+    {
+      "product": "FUN Test EQ v1.0.0",
+      "product_url": "https://funtasiaaudio.github.io/catalog/en/fun-test-eq.html",
+      "published_utc": null,
+      "pluginval": "Strictness Level 10 — Passed",
+      "vst3_validator": "Passed · 537 passed / 0 failed",
+      "windows_testing": "Not stated",
+      "release_url": "https://github.com/funtasiaaudio/FUN-Developer-Pack/releases/tag/v1.0.0"
+    }
+  ]
+}

@@ -232,3 +232,10 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [What is a glass harp?](https://funtasiaaudio.github.io/instruments/en/glass-harp.html): A pitched instrument made from upright glasses, sounded by rubbing their rims or striking them. History, acoustics, composition and related Fantasia library; references included.
 - [What is a handpan?](https://funtasiaaudio.github.io/instruments/en/handpan.html): A hand-played pitched metal instrument with tuned note areas and a resonating shell. History, acoustics, composition and related Fantasia library; references included.
 - [What are bagpipes?](https://funtasiaaudio.github.io/instruments/en/bagpipes.html): A family of reed instruments supplied with air from a bag, often combining a melody pipe and sustained drones. History, acoustics, composition and related Fantasia library; references included.
+
+## FUNtasia Audio Research Lab
+
+- [Research Lab](https://funtasiaaudio.github.io/research/en/): Version-specific public validation evidence and DSP research resources.
+- [DSP measurement and validation methods](https://funtasiaaudio.github.io/research/en/measurement-methods.html): Reporting protocol, not measured product results.
+- [Published validation records — JSON](https://funtasiaaudio.github.io/research/data/validation-records.json): 14 records, 2026-12-02 snapshot, developer-reported.
+- [Published validation records — CSV](https://funtasiaaudio.github.io/research/data/validation-records.csv): Downloadable data from the same official validation table.

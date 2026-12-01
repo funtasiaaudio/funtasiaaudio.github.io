@@ -1,0 +1,1 @@
+.research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.research-grid article{border:1px solid #84958c55;border-radius:10px;padding:18px}.research-grid h3{margin-top:0}.research-grid p{line-height:1.7}.research section{margin-block:28px}.research-entry{margin-block:24px}

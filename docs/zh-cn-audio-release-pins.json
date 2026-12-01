@@ -114,6 +114,72 @@
       ]
     },
     {
+      "name": "Fiora Electric Guitar",
+      "repository": "Fiora-Electric-Guitar",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Fiora.Electric.Guitar.zip.001",
+      "bytes": 1992294400,
+      "sha256": "0caa2c02497741cef560968529908b50cf72584cd06c2c6b6dd8c0e33cc2fe6f",
+      "additionalAssets": [
+        {
+          "asset": "Fiora.Electric.Guitar.zip.002",
+          "bytes": 1992294400,
+          "sha256": "97cc0a93e0974fcfb08e036fcf1ab33554b47e5af4d1849a8c16bee190007625"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.003",
+          "bytes": 1992294400,
+          "sha256": "5fea9658d16705e5ece54593096488999c6ac19f72cb5cd4f3eadaa181746cb0"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.004",
+          "bytes": 1992294400,
+          "sha256": "f2c2b7901c5866e97eaef6e8d2e50ba452c82a210c9b9eabb9fde692df3a0231"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.005",
+          "bytes": 1992294400,
+          "sha256": "121b2f094fdbda47c46b9c653ace3b4926f8e6f68db70a226e5d6e9f309202a7"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.006",
+          "bytes": 1992294400,
+          "sha256": "153896b31e114d1515ce436e03d4c2b6ca6b0db8b29957656d67b1ecf0ef07f1"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.007",
+          "bytes": 1992294400,
+          "sha256": "edb9ebbc6ffeac8e847244fd157d55ac7b55ee3b2b5c6bf5e615c8734df77658"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.008",
+          "bytes": 1992294400,
+          "sha256": "90df1e89cbb9326b191ff18412423aa56a8a24bfa563abab14290f5cbdbd1315"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.009",
+          "bytes": 1992294400,
+          "sha256": "c15de34467529931b641303583d49a693516fc0cf171e68f829979d46ed7702d"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.010",
+          "bytes": 1992294400,
+          "sha256": "64bc5f62af2fae93322b26fc243d87cf3525cfe5043d39a5d3776f4c5d74a448"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.011",
+          "bytes": 1992294400,
+          "sha256": "7d562de3467112f1f87e9f6ad788e79e6df0469de6381a2e64389d9acde8d7ff"
+        },
+        {
+          "asset": "Fiora.Electric.Guitar.zip.012",
+          "bytes": 88863862,
+          "sha256": "00751081d557a83a68e738ab2b547f2b034c44f633ffa424344868e35c58cc84"
+        }
+      ]
+    },
+    {
       "name": "Noela Acoustic Drums",
       "repository": "Noela-Acoustic-Drums",
       "tag": "v1.0.0",

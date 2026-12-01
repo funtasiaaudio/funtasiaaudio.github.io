@@ -42,6 +42,24 @@ export function planSeo({read,exists}){
   const seen=new Set();for(const x of links.filter(x=>attr(x,'rel')==='alternate')){const lang=attr(x,'hreflang'),target=attr(x,'href');assert(!seen.has(lang),'Duplicate hreflang '+p+' '+lang);seen.add(lang);const tp=filePath(target);assert(exists(tp),'Missing alternate '+tp);if(exists(tp)&&lang!=='x-default'){const locale=p.split('/')[p.startsWith('audio/')?2:1],code=locale==='zh-cn'?'zh-CN':locale;assert(tags(get(tp)).some(y=>attr(y,'rel')==='alternate'&&attr(y,'hreflang')===code&&attr(y,'href')===url),'Nonreciprocal '+p+' -> '+tp);}}
   for(const l of [...L.map(x=>x==='zh-cn'?'zh-CN':x),'x-default'])assert(seen.has(l),'Missing hreflang '+l+' '+p);
  }catch(e){errors.push(p+': '+e.message);}}
+
+ // Keep the dedicated Fantasia hub in sync with all public catalog library cards.
+ if(L.some(l=>exists('catalog/'+l+'/fantasia-libraries.html'))){
+  for(const l of L){
+   const p='catalog/'+l+'/fantasia-libraries.html',idx='catalog/'+l+'/index.html';
+   if(!exists(p)||!exists(idx)){errors.push('Missing Fantasia library hub or catalog '+l);continue;}
+   try{
+    const productId=h=>h.match(/href="([^"/]+)\.html"/)?.[1];
+    const inventory=[...get(idx).matchAll(/<article\b[^>]*data-category="library"[^>]*>[\s\S]*?<\/article>/g)].map(m=>productId(m[0]));
+    const cards=[...get(p).matchAll(/<article class="library-hub-card">[\s\S]*?<\/article>/g)].map(m=>productId(m[0]));
+    const list=schema(get(p)).flatMap(x=>x['@graph']||[x]).find(x=>x['@type']==='CollectionPage')?.mainEntity;
+    assert(inventory.length>0&&inventory.every(Boolean)&&new Set(inventory).size===inventory.length,'Invalid library catalog inventory '+l);
+    assert(cards.length===inventory.length&&new Set(cards).size===cards.length&&inventory.every(id=>cards.includes(id)),'Incomplete Fantasia library hub '+l);
+    const entries=list?.itemListElement||[];
+    assert(list?.['@type']==='ItemList'&&list.numberOfItems===cards.length&&entries.length===cards.length&&entries.every((x,i)=>x.position===i+1&&x.url===HOST+'/catalog/'+l+'/'+cards[i]+'.html'),'Fantasia hub ItemList mismatch '+l);
+   }catch(e){errors.push(p+': '+e.message);}
+  }
+ }
  const byProduct=new Map();
  for(const [url,p] of files){const m=p.match(/^guides\/([^/]+)\/([^/]+)\.html$/);if(!m||['index','validation-records'].includes(m[2]))continue;
   const h=get(p),title=h.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]?.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"');if(!title)continue;

@@ -106,8 +106,12 @@ async function inspect(page, pathName, viewport, label) {
   if(pathName==='/studio/official/zh-cn/'){
     const alternatives=await page.locator('main img[alt]').evaluateAll(images=>
       images.map(img=>({alt:img.alt,src:img.getAttribute('src')})));
-    verify(alternatives.length===17,
-      label+' should expose nine themes and eight screenshot descriptions');
+    const expectedGallery=['studio-astral-170.webp','studio-arcana-170.webp','studio-dice-170.webp'];
+    const expectedFeatures=['feature-piano.webp','feature-automation.webp','feature-mixer.webp','feature-devices.webp','feature-samples.webp','feature-scales.webp','feature-voicings.webp','feature-harp.webp'];
+    const imageNames=alternatives.map(image=>image.src?.split('/').pop());
+    verify(alternatives.length===20&&new Set(imageNames).size===20&&
+      [...expectedGallery,...expectedFeatures].every(name=>imageNames.includes(name)),
+      label+' should expose nine themes, eight feature screenshots and three creative gallery screenshots');
     for(const image of alternatives){
       verify(/[\u3400-\u9fff]/u.test(image.alt),
         label+' missing Chinese image description: '+image.src);

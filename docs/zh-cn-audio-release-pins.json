@@ -224,6 +224,15 @@
       "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
     },
     {
+      "name": "Elysia Accordion",
+      "repository": "Elysia-Accordion",
+      "tag": "v1.0.0",
+      "asset": "Elysia.Accordion.zip",
+      "version": "v1.0.0",
+      "bytes": 959495212,
+      "sha256": "6e8fa1b683a5651f8fcbad6d2bbffbff13041649a194bbd8fce23b10d076b4ae"
+    },
+    {
       "name": "Ivel Bagpipes",
       "repository": "Ivel-Bagpipes",
       "tag": "v1.0.0",
@@ -600,15 +609,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Elysia Accordion",
-      "repository": "Elysia-Accordion",
-      "tag": "v1.0.0",
-      "asset": "Elysia.Accordion.zip",
-      "version": "v1.0.0",
-      "bytes": 959495212,
-      "sha256": "6e8fa1b683a5651f8fcbad6d2bbffbff13041649a194bbd8fce23b10d076b4ae"
     }
   ]
 }

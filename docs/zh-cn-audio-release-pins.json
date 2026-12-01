@@ -272,15 +272,6 @@
       "sha256": "af2550a4be7c50faf0d2b225a3d84ce83a87a336cfdfeb13635c1d752b2d80f4"
     },
     {
-      "name": "Laviera Epic Percussion",
-      "repository": "Laviera-Epic-Percussion",
-      "tag": "v1.0.0",
-      "version": "v1.0.0",
-      "asset": "Laviera.Epic.Percussion.zip",
-      "bytes": 459086191,
-      "sha256": "502a34cf04d5ffdeb36f7832523d0238291357ed80b58995eda71ea8218b4005"
-    },
-    {
       "name": "Orphina Hurdy Gurdy",
       "repository": "Orphina-Hurdy-Gurdy",
       "tag": "v1.0.0",
@@ -288,6 +279,15 @@
       "asset": "Orphina.Hurdy.Gurdy.zip",
       "bytes": 1195414238,
       "sha256": "2d2da4879e85d15c8178eba17f1052ec7de5d337ae5823c8005a7a524a924888"
+    },
+    {
+      "name": "Laviera Epic Percussion",
+      "repository": "Laviera-Epic-Percussion",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Laviera.Epic.Percussion.zip",
+      "bytes": 459086191,
+      "sha256": "502a34cf04d5ffdeb36f7832523d0238291357ed80b58995eda71ea8218b4005"
     },
     {
       "name": "Rizetta Dark Percussion",

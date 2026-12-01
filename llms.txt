@@ -27,6 +27,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Elysia Accordion](https://funtasiaaudio.github.io/catalog/en/elysia-accordion.html): Free accordion library; requires Fantasia.
 - [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.
 
 - [Adelina Lyre](https://funtasiaaudio.github.io/catalog/en/adelina-lyre.html): Free medieval lyre library; requires Fantasia.

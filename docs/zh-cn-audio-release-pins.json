@@ -1,8 +1,8 @@
 {
   "schema": "funtasia-audio-catalog-release-pins-v1",
-  "verifiedOn": "2026-12-01",
+  "verifiedOn": "2026-12-02",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -270,6 +270,15 @@
       "asset": "Miore.Glass.Harp.zip",
       "bytes": 1069735261,
       "sha256": "af2550a4be7c50faf0d2b225a3d84ce83a87a336cfdfeb13635c1d752b2d80f4"
+    },
+    {
+      "name": "Rizetta Dark Percussion",
+      "repository": "Rizetta-Dark-Percussion",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Rizetta.Dark.Percussion.zip",
+      "bytes": 540531336,
+      "sha256": "24ecdacc7c076987e33d415ec49c24d0ec39597ac24a977767cc5c6dfab8fe92"
     },
     {
       "name": "Amalie Handpan",

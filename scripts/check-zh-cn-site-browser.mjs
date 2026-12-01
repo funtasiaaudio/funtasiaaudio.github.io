@@ -311,7 +311,7 @@ try {
         }
       }
       if(key==='monofilter'){
-        verify((await page.locator('main > p').first().textContent()).includes('低频'),
+        verify((await page.locator('main .pp-lead').textContent()).includes('低频'),
           label+' Chinese intro was not translated');
       }
       if(key==='utilities'||key==='goods'){
@@ -345,14 +345,14 @@ try {
       await page.waitForFunction(()=>{const image=document.querySelector('img.pp-image');return image?.complete&&image.naturalWidth>0;},null,{timeout:8000});
       const snapshot=await page.evaluate(()=>{
         const image=document.querySelector('img.pp-image');
-        const href=document.querySelector('a.btn.primary')?.getAttribute('href');
+        const hrefs=[...document.querySelectorAll('main .pp-actions a[href$=".zip"]')].map(a=>a.getAttribute('href'));
         return {
           lang:document.documentElement.lang,
           title:document.title,
           width:document.documentElement.scrollWidth,
           viewport:innerWidth,
           imageLoaded:!!image&&image.complete&&image.naturalWidth>0,
-          href,footer:document.querySelector('footer')?.textContent||'',
+          hrefs,versions:[...document.querySelectorAll('.pp-facts dd')].map(el=>el.textContent.trim()),
           headings:document.querySelectorAll('h1').length
         };
       });
@@ -361,9 +361,9 @@ try {
       verify(snapshot.headings===1,id+' h1 missing or duplicate');
       verify(snapshot.width<=viewport.width+2,id+' page horizontal overflow');
       verify(snapshot.imageLoaded,id+' updated v1.1.0 image failed to load');
-      verify(snapshot.href==='https://github.com/funtasiaaudio/FUN-MonoFilter/releases/download/v1.1.0/FUN.MonoFilter.1.1.0.zip',
+      verify(snapshot.hrefs.length===2&&snapshot.hrefs.every(href=>href==='https://github.com/funtasiaaudio/FUN-MonoFilter/releases/download/v1.1.0/FUN.MonoFilter.1.1.0.zip'),
         id+' release ZIP mismatch');
-      verify(snapshot.footer.includes('v1.1.0'),id+' footer version mismatch');
+      verify(snapshot.versions.includes('v1.1.0'),id+' product version mismatch');
       verify(errors.length===0,id+' browser errors '+errors.join('; '));
       report.push({key:'monofilter-'+lang,viewport:viewport.width,...snapshot});
       await page.screenshot({path:path.join(dir,id+'.png'),fullPage:false,animations:'disabled'});

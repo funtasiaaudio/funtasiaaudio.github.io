@@ -17,7 +17,17 @@ assert.ok(rendered.includes('A &amp; B'));
 assert.equal(addGuideBlock(rendered,links,'Guides'),rendered);
 assert.equal(addGuideBlock(rendered,[],'Guides'),kept);
 const fixture={'sitemap.xml':'<urlset><url><loc>https://funtasiaaudio.github.io/</loc></url></urlset>','index.html':'<html></html>','scripts/pack-plugin-data.json':'{"packs":[],"items":[]}','catalog/en/index.html':'','llms.txt':''};
+// Provide a complete minimal catalog fixture for the new inventory parity guard.
+for(const l of ['ja','en','de','fr','ru','zh-cn']){
+ const url='https://funtasiaaudio.github.io/catalog/'+l+'/example.html';
+ fixture['catalog/'+l+'/index.html']='<article data-product-name="Example"><a class="mini-btn official-product-page" href="example.html">Details</a></article><script type="application/ld+json">'+JSON.stringify({'@type':'ItemList',numberOfItems:1,itemListElement:[{'@type':'ListItem',position:1,url}]})+'</script>';
+ fixture['catalog/'+l+'/example.html']='<html></html>';
+}
 const run=()=>planSeo({read:p=>fixture[p],exists:p=>Object.hasOwn(fixture,p)});
+const good=fixture['catalog/ja/index.html'];
+fixture['catalog/ja/index.html']=good.replace('"numberOfItems":1','"numberOfItems":0');
+assert.throws(run,/Catalog ItemList mismatch/);
+fixture['catalog/ja/index.html']=good;
 assert.equal(run().stats.sitemap,1);
 fixture['sitemap.xml']=fixture['sitemap.xml'].replace('</urlset>','<url><loc>https://funtasiaaudio.github.io/</loc></url></urlset>');
 assert.throws(run,/Duplicate sitemap/);

@@ -97,6 +97,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Free VST3 plugins](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Find free VST3 effects, virtual instruments and utilities from FUNtasia Audio.
 - [Virtual instruments and synthesizers](https://funtasiaaudio.github.io/catalog/en/guides/virtual-instruments.html): Compare electronic synthesis, drum instruments, physical modeling and sample-based instruments.
 - [Free orchestral instrument libraries](https://funtasiaaudio.github.io/catalog/en/guides/orchestral-instruments.html): Explore free orchestral strings, woodwinds, brass, percussion and harp for Fantasia.
+- [Free folk and world instrument libraries](https://funtasiaaudio.github.io/catalog/en/guides/folk-world-instruments.html): Free hurdy-gurdy, bagpipes, tin whistle, pan flute, lyre, accordion, hammered dulcimer and handpan libraries for Fantasia.
+- [Free cinematic percussion libraries](https://funtasiaaudio.github.io/catalog/en/guides/cinematic-percussion.html): Free epic drums, dark metallic percussion, orchestral percussion, bells and Latin percussion for Fantasia.
 - [Mixing and mastering plugins](https://funtasiaaudio.github.io/catalog/en/guides/mixing-mastering.html): Explore equalization, dynamics, peak control, low-frequency stereo management, metering and dithering.
 - [Reverb and delay plugins](https://funtasiaaudio.github.io/catalog/en/guides/reverb-delay.html): Choose between FDN reverb, plate reverb, digital delay and stereo spatial processing.
 - [Sound design tools](https://funtasiaaudio.github.io/catalog/en/guides/sound-design.html): Explore distortion, harmonics, waveshaping, volume modulation, stereo movement, Lo-Fi and retro sounds.
@@ -192,3 +194,48 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [FUNtasia Audio on GitHub](https://github.com/funtasiaaudio): Official repositories, releases, and project information.
 - [Sitemap](https://funtasiaaudio.github.io/sitemap.xml): Site page index.
+
+## ARCANA REVELIA and instrument libraries
+
+- [ARCANA REVELIA — The Forgotten Cathedral](https://funtasiaaudio.github.io/world/): Official fictional world, Major Arcana character archive, creative resources and usage terms.
+- [Instruments inspired by ARCANA REVELIA](https://funtasiaaudio.github.io/world/#instruments): Connections between the fictional characters and the playable Fantasia instrument libraries.
+- [Fantasia Libraries](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Official free instrument library catalog, with actual product specifications and download requirements. The fictional world and its assets have separate usage terms.
+
+### Official ARCANA REVELIA card profiles (English)
+
+- [Lumina — 0 The Fool](https://funtasiaaudio.github.io/world/characters/en/00-lumina.html): Free spirit, beginnings, curiosity.
+- [Arcia — I The Magician](https://funtasiaaudio.github.io/world/characters/en/01-arcia.html): Will, creation, skill.
+- [Mireille — II The High Priestess](https://funtasiaaudio.github.io/world/characters/en/02-mireille.html): Intuition, silence, wisdom.
+- [Fiora — III The Empress](https://funtasiaaudio.github.io/world/characters/en/03-fiora.html): Abundance, life, compassion.
+- [Adelina — IV The Emperor](https://funtasiaaudio.github.io/world/characters/en/04-adelina.html): Order, responsibility, protection.
+- [Ernesta — V The Hierophant](https://funtasiaaudio.github.io/world/characters/en/05-ernesta.html): Tradition, prayer, teaching.
+- [Elysia — VI The Lovers](https://funtasiaaudio.github.io/world/characters/en/06-elysia.html): Love, choice, harmony.
+- [Valeria — VII The Chariot](https://funtasiaaudio.github.io/world/characters/en/07-valeria.html): Progress, control, victory.
+- [Noela — VIII Strength](https://funtasiaaudio.github.io/world/characters/en/08-noela.html): Courage, kindness, inner strength.
+- [Ivelle — IX The Hermit](https://funtasiaaudio.github.io/world/characters/en/09-ivelle.html): Reflection, inquiry, guidance.
+- [Orphina — X Wheel of Fortune](https://funtasiaaudio.github.io/world/characters/en/10-orphina.html): Cycles, turning points, change.
+- [Teresia — XI Justice](https://funtasiaaudio.github.io/world/characters/en/11-teresia.html): Fairness, balance, truth.
+- [Miore — XII The Hanged Man](https://funtasiaaudio.github.io/world/characters/en/12-miore.html): Acceptance, pause, perspective.
+- [Neveria — XIII Death](https://funtasiaaudio.github.io/world/characters/en/13-neveria.html): Endings, transformation, renewal.
+- [Amalie — XIV Temperance](https://funtasiaaudio.github.io/world/characters/en/14-amalie.html): Harmony, moderation, circulation.
+- [Lisetta — XV The Devil](https://funtasiaaudio.github.io/world/characters/en/15-lisetta.html): Temptation, attachment, freedom of choice.
+- [Laviera — XVI The Tower](https://funtasiaaudio.github.io/world/characters/en/16-laviera.html): Shock, collapse, awakening.
+- [Luciela — XVII The Star](https://funtasiaaudio.github.io/world/characters/en/17-luciela.html): Hope, guidance, creation.
+- [Selene — XVIII The Moon](https://funtasiaaudio.github.io/world/characters/en/18-selene.html): Dreams, mystery, the unconscious.
+- [Soleria — XIX The Sun](https://funtasiaaudio.github.io/world/characters/en/19-soleria.html): Joy, vitality, success.
+- [Leonia — XX Judgement](https://funtasiaaudio.github.io/world/characters/en/20-leonia.html): Awakening, renewal, calling.
+- [The Eternal Ensemble — XXI The World](https://funtasiaaudio.github.io/world/characters/en/21-the-eternal-ensemble.html): Collective card featuring five characters.
+
+## Instrument knowledge (English)
+
+- [What is a hurdy-gurdy?](https://funtasiaaudio.github.io/instruments/en/hurdy-gurdy.html): A wheel-bowed string instrument that combines a keyed melody with sustained drones. History, acoustics, composition and related Fantasia library; references included.
+- [What is a glass harp?](https://funtasiaaudio.github.io/instruments/en/glass-harp.html): A pitched instrument made from upright glasses, sounded by rubbing their rims or striking them. History, acoustics, composition and related Fantasia library; references included.
+- [What is a handpan?](https://funtasiaaudio.github.io/instruments/en/handpan.html): A hand-played pitched metal instrument with tuned note areas and a resonating shell. History, acoustics, composition and related Fantasia library; references included.
+- [What are bagpipes?](https://funtasiaaudio.github.io/instruments/en/bagpipes.html): A family of reed instruments supplied with air from a bag, often combining a melody pipe and sustained drones. History, acoustics, composition and related Fantasia library; references included.
+
+## FUNtasia Audio Research Lab
+
+- [Research Lab](https://funtasiaaudio.github.io/research/en/): Version-specific public validation evidence and DSP research resources.
+- [DSP measurement and validation methods](https://funtasiaaudio.github.io/research/en/measurement-methods.html): Reporting protocol, not measured product results.
+- [Published validation records — JSON](https://funtasiaaudio.github.io/research/data/validation-records.json): 14 records, 2026-12-02 snapshot, developer-reported.
+- [Published validation records — CSV](https://funtasiaaudio.github.io/research/data/validation-records.csv): Downloadable data from the same official validation table.

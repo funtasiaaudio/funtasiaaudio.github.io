@@ -3,6 +3,10 @@ on:
   pull_request:
     paths:
       - 'catalog/**'
+      - 'world/**'
+      - 'instruments/**'
+      - 'research/**'
+      - 'quality/**'
       - 'guides/**'
       - 'audio/about/**'
       - 'sitemap.xml'
@@ -13,6 +17,10 @@ on:
     branches: [main]
     paths:
       - 'catalog/**'
+      - 'world/**'
+      - 'instruments/**'
+      - 'research/**'
+      - 'quality/**'
       - 'guides/**'
       - 'audio/about/**'
       - 'sitemap.xml'
@@ -30,4 +38,8 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/test-seo-maintenance.mjs
+      - run: node scripts/check-arcana-profiles.mjs
+      - run: node scripts/check-discovery-categories.mjs
+      - run: node scripts/check-instrument-knowledge.mjs
+      - run: node scripts/check-research-lab.mjs
       - run: node scripts/seo-maintenance.mjs --check

@@ -216,7 +216,7 @@ renderGenres();filter();openLinkedLibrary();
 if (localeFilter === 'zh-CN') {
   document.addEventListener('click', (event) => {
     const anchor = event.target.closest?.('a.mini-btn[href]');
-    if (!anchor || !/\/releases\/download\/|\.zip(?:[?#]|$)/i.test(anchor.href)) return;
+    if (!anchor || anchor.classList.contains('image-download-btn') || !/\.zip(?:\.\d+)?(?:[?#]|$)/i.test(anchor.href)) return;
     const product = anchor.closest('[data-product-name]');
     if (!product) return;
     window.dataLayer = window.dataLayer || [];

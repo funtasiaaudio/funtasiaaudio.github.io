@@ -192,3 +192,9 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [FUNtasia Audio on GitHub](https://github.com/funtasiaaudio): Official repositories, releases, and project information.
 - [Sitemap](https://funtasiaaudio.github.io/sitemap.xml): Site page index.
+
+## ARCANA REVELIA and instrument libraries
+
+- [ARCANA REVELIA — The Forgotten Cathedral](https://funtasiaaudio.github.io/world/): Official fictional world, Major Arcana character archive, creative resources and usage terms.
+- [Instruments inspired by ARCANA REVELIA](https://funtasiaaudio.github.io/world/#instruments): Connections between the fictional characters and the playable Fantasia instrument libraries.
+- [Fantasia Libraries](https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html): Official free instrument library catalog, with actual product specifications and download requirements. The fictional world and its assets have separate usage terms.

@@ -28,6 +28,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 ## Official Audio product pages (English)
 
 - [Rizetta Dark Percussion](https://funtasiaaudio.github.io/catalog/en/rizetta-dark-percussion.html): Free dark percussion library with 39 patches, 9 kits and 10 original creative patches; requires Fantasia v1.1.2 or later.
+- [Laviera Epic Percussion](https://funtasiaaudio.github.io/catalog/en/laviera-epic-percussion.html): Free cinematic percussion library with 55 patches, 6 kits and 11 original creative patches; requires Fantasia v1.1.2 or later.
 
 - [Amalie Handpan](https://funtasiaaudio.github.io/catalog/en/amalie-handpan.html): Free handpan library with 18 natural, chromatic and atmospheric patches; requires Fantasia v1.1.2 or later.
 

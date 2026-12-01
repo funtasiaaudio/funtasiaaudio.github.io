@@ -97,6 +97,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Free VST3 plugins](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Find free VST3 effects, virtual instruments and utilities from FUNtasia Audio.
 - [Virtual instruments and synthesizers](https://funtasiaaudio.github.io/catalog/en/guides/virtual-instruments.html): Compare electronic synthesis, drum instruments, physical modeling and sample-based instruments.
 - [Free orchestral instrument libraries](https://funtasiaaudio.github.io/catalog/en/guides/orchestral-instruments.html): Explore free orchestral strings, woodwinds, brass, percussion and harp for Fantasia.
+- [Free folk and world instrument libraries](https://funtasiaaudio.github.io/catalog/en/guides/folk-world-instruments.html): Free hurdy-gurdy, bagpipes, tin whistle, pan flute, lyre, accordion, hammered dulcimer and handpan libraries for Fantasia.
+- [Free cinematic percussion libraries](https://funtasiaaudio.github.io/catalog/en/guides/cinematic-percussion.html): Free epic drums, dark metallic percussion, orchestral percussion, bells and Latin percussion for Fantasia.
 - [Mixing and mastering plugins](https://funtasiaaudio.github.io/catalog/en/guides/mixing-mastering.html): Explore equalization, dynamics, peak control, low-frequency stereo management, metering and dithering.
 - [Reverb and delay plugins](https://funtasiaaudio.github.io/catalog/en/guides/reverb-delay.html): Choose between FDN reverb, plate reverb, digital delay and stereo spatial processing.
 - [Sound design tools](https://funtasiaaudio.github.io/catalog/en/guides/sound-design.html): Explore distortion, harmonics, waveshaping, volume modulation, stereo movement, Lo-Fi and retro sounds.

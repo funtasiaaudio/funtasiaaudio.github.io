@@ -33,4 +33,5 @@ jobs:
           node-version: '22'
       - run: node scripts/test-seo-maintenance.mjs
       - run: node scripts/check-arcana-profiles.mjs
+      - run: node scripts/check-discovery-categories.mjs
       - run: node scripts/seo-maintenance.mjs --check

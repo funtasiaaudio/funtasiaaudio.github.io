@@ -50,6 +50,15 @@
       "sha256": "685fd83c47b818dc81d2a3c8e13c8e54a952e214a31f3341a9f57a37499db024"
     },
     {
+      "name": "Soleria Latin Percussion",
+      "repository": "Soleria-Latin-Percussion",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Soleria.Latin.Percussion.zip",
+      "bytes": 703865928,
+      "sha256": "c6d3344bf1cd8bb87107a9560eeda54ee61bd0545ba38d11ce3b964bc8d3aff1"
+    },
+    {
       "name": "Mireille Acoustic Bass",
       "repository": "Mireille-Acoustic-Bass",
       "tag": "v1.0.0",

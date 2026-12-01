@@ -225,3 +225,10 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Soleria — XIX The Sun](https://funtasiaaudio.github.io/world/characters/en/19-soleria.html): Joy, vitality, success.
 - [Leonia — XX Judgement](https://funtasiaaudio.github.io/world/characters/en/20-leonia.html): Awakening, renewal, calling.
 - [The Eternal Ensemble — XXI The World](https://funtasiaaudio.github.io/world/characters/en/21-the-eternal-ensemble.html): Collective card featuring five characters.
+
+## Instrument knowledge (English)
+
+- [What is a hurdy-gurdy?](https://funtasiaaudio.github.io/instruments/en/hurdy-gurdy.html): A wheel-bowed string instrument that combines a keyed melody with sustained drones. History, acoustics, composition and related Fantasia library; references included.
+- [What is a glass harp?](https://funtasiaaudio.github.io/instruments/en/glass-harp.html): A pitched instrument made from upright glasses, sounded by rubbing their rims or striking them. History, acoustics, composition and related Fantasia library; references included.
+- [What is a handpan?](https://funtasiaaudio.github.io/instruments/en/handpan.html): A hand-played pitched metal instrument with tuned note areas and a resonating shell. History, acoustics, composition and related Fantasia library; references included.
+- [What are bagpipes?](https://funtasiaaudio.github.io/instruments/en/bagpipes.html): A family of reed instruments supplied with air from a bag, often combining a melody pipe and sustained drones. History, acoustics, composition and related Fantasia library; references included.

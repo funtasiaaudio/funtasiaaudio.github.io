@@ -4,6 +4,7 @@ on:
     paths:
       - 'catalog/**'
       - 'world/**'
+      - 'instruments/**'
       - 'guides/**'
       - 'audio/about/**'
       - 'sitemap.xml'
@@ -15,6 +16,7 @@ on:
     paths:
       - 'catalog/**'
       - 'world/**'
+      - 'instruments/**'
       - 'guides/**'
       - 'audio/about/**'
       - 'sitemap.xml'
@@ -34,4 +36,5 @@ jobs:
       - run: node scripts/test-seo-maintenance.mjs
       - run: node scripts/check-arcana-profiles.mjs
       - run: node scripts/check-discovery-categories.mjs
+      - run: node scripts/check-instrument-knowledge.mjs
       - run: node scripts/seo-maintenance.mjs --check

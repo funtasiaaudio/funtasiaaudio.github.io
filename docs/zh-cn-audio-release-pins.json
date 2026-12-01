@@ -1,8 +1,8 @@
 {
   "schema": "funtasia-audio-catalog-release-pins-v1",
-  "verifiedOn": "2026-11-30",
+  "verifiedOn": "2026-12-01",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -105,6 +105,37 @@
       ]
     },
     {
+      "name": "Noela Acoustic Drums",
+      "repository": "Noela-Acoustic-Drums",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Noela.Acoustic.Drums.zip.001",
+      "bytes": 1992294400,
+      "sha256": "6e828f0836821d6c1e5313e72090c5c347dd325c77e70cc7abf8fe2bfe7c398e",
+      "additionalAssets": [
+        {
+          "asset": "Noela.Acoustic.Drums.zip.002",
+          "bytes": 1992294400,
+          "sha256": "3a292c6ed4ce798bb63f6ae3453a532fcd3d4d6c1456dff846f97750d82da495"
+        },
+        {
+          "asset": "Noela.Acoustic.Drums.zip.003",
+          "bytes": 1992294400,
+          "sha256": "2e5f48e8abca133a27a0c737a6242137c53c3a75f08e13bc8ed848c5e749a184"
+        },
+        {
+          "asset": "Noela.Acoustic.Drums.zip.004",
+          "bytes": 1992294400,
+          "sha256": "2b8babf7533626b3bc97ea9ab6cdcc3629f3aeacab97c77e642c168725091d7c"
+        },
+        {
+          "asset": "Noela.Acoustic.Drums.zip.005",
+          "bytes": 217912028,
+          "sha256": "9f0cfb35c2ed038fcca2830931acdbdd772558cc7acf1e1a0037d27a23bfc54d"
+        }
+      ]
+    },
+    {
       "name": "Fiora Acoustic Guitar",
       "repository": "Fiora-Acoustic-Guitar",
       "tag": "v1.0.0",
@@ -157,6 +188,15 @@
       "sha256": "388d1890e72f72319e090ae4831b045a0ae2351ea82eddee3d40e4343bff8be2"
     },
     {
+      "name": "Miore Glass Harp",
+      "repository": "Miore-Glass-Harp",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Miore.Glass.Harp.zip",
+      "bytes": 1069735261,
+      "sha256": "af2550a4be7c50faf0d2b225a3d84ce83a87a336cfdfeb13635c1d752b2d80f4"
+    },
+    {
       "name": "FUNtasia Free Collection",
       "repository": "FUNtasia-Free-Collection",
       "tag": "v1.1.4",
@@ -186,11 +226,11 @@
     {
       "name": "Fantasia",
       "repository": "Fantasia",
-      "tag": "v1.1.2",
-      "asset": "Fantasia.1.1.2.zip",
-      "version": "v1.1.2",
-      "bytes": 12098906,
-      "sha256": "c68c05e2d1e54d06700466717b617b1295009590c1083882dad7ba7f1144b38c"
+      "tag": "v1.1.3",
+      "asset": "Fantasia.1.1.3.zip",
+      "version": "v1.1.3",
+      "bytes": 12099934,
+      "sha256": "6cb776ab0e5963cafc312c1ba3d510d3eb6a828f156add33784ef1396fcfb6dd"
     },
     {
       "name": "Nyan 8bit",

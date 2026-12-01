@@ -224,6 +224,15 @@
       "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
     },
     {
+      "name": "Adelina Lyre",
+      "repository": "Adelina-Lyre",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Adelina.Lyre.zip",
+      "bytes": 1052172909,
+      "sha256": "52937d990a1fa8bc9fe2c020b72c0dda7f8183b813b202ef17d4efa58f915c96"
+    },
+    {
       "name": "Arcia Celtic Winds",
       "repository": "Arcia-Celtic-Winds",
       "tag": "v1.0.0",

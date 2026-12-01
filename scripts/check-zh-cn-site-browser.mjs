@@ -6,6 +6,8 @@ import path from 'node:path';
 import http from 'node:http';
 import { once } from 'node:events';
 import { chromium } from 'playwright';
+import {catalogInventory} from './catalog-browser-inventory.mjs';
+const inventory=catalogInventory();
 
 const root = process.cwd();
 const dir = path.join(root, 'artifacts', 'zh-cn-site-browser');
@@ -181,12 +183,12 @@ try {
           label+' English PDF language not disclosed: '+enManualLabels.join(' | '));
         // Browser DOM: a direct asset ZIP link must say "download", not "release notes".
         const zipAnchors=page.locator('article.card a.mini-btn[href*="/releases/download/"][href$=".zip"]');
-        verify(await zipAnchors.count()===35,
-          label+' expected 34 official ZIP downloads plus Dither bundled PDF link');
+        verify(await zipAnchors.count()===inventory.zipCount,
+          label+' ZIP link count differs from static inventory');
         const zipLabels=await zipAnchors.allTextContents();
-        verify(zipLabels.filter(text=>text.trim()==='下载').length===34,
+        verify(zipLabels.filter(text=>text.trim()==='下载').length===inventory.downloadCount,
           label+' a ZIP download is incorrectly labelled as release notes: '+zipLabels.join(' | '));
-        verify(zipLabels.filter(text=>text.trim()==='PDF 手册（包含在 ZIP 中）').length===1,
+        verify(zipLabels.filter(text=>text.trim()==='PDF 手册（包含在 ZIP 中）').length===inventory.manualCount,
           label+' the Dither manual-in-ZIP label is inaccurate');
         const monoCard=page.locator('article.card[data-product-key="fun-monofilter"]');
         const monoZip=monoCard.locator('a.mini-btn[href$="FUN.MonoFilter.1.1.0.zip"]');
@@ -196,21 +198,25 @@ try {
           .includes('/FUN-MonoFilter/releases/tag/v1.1.0'),
           label+' MonoFilter official release page became inaccessible');
         const cards=page.locator('[data-product-name]');
-        verify(await cards.count()===34,label+' expected 34 catalog products');
+        verify(await cards.count()===inventory.total,label+' catalog product count differs from inventory');
         const count=await page.locator('#product-count').textContent();
-        verify(count.includes('34'),label+' total product counter: '+count);
+        verify(Number.parseInt(count,10)===inventory.defaultCount,label+' total product counter: '+count);
+        verify(await page.locator('[data-product-name]:not([hidden])').count()===inventory.defaultCount,label+' initial visible inventory');
+        await page.locator('[data-filter="library"]').click();
+        verify(await page.locator('[data-product-name]:not([hidden])').count()===inventory.libraryCount,label+' library filter inventory');
+        verify(Number.parseInt(await page.locator('#product-count').textContent(),10)===inventory.libraryCount,label+' library counter');
         await page.locator('[data-filter="effect"]').click();
         const effectCount=await page.locator('[data-product-name]:not([hidden])').count();
-        verify(effectCount>0&&effectCount<34,label+' effects filter '+effectCount);
+        verify(effectCount>0&&effectCount<inventory.defaultCount,label+' effects filter '+effectCount);
         await page.locator('[data-filter="all"]').click();
         await page.locator('#product-search').fill('FUN Plate');
         const matched=await page.locator('[data-product-name]:not([hidden])').count();
-        verify(matched>=1&&matched<34,label+' search results '+matched);
+        verify(matched>=1&&matched<inventory.defaultCount,label+' search results '+matched);
         await page.locator('#product-search').fill('ChineseQaUnlikelyNoMatch98765');
         verify(await page.locator('[data-product-name]:not([hidden])').count()===0,label+' search no-results');
         verify(await page.locator('#empty-state').isVisible(),label+' no-results state');
         await page.locator('#product-search').fill('');
-        const dialogButton=page.locator('button.detail-btn').first();
+        const dialogButton=page.locator('article:not([hidden]) button.detail-btn').first();
         verify(await dialogButton.count()>0,label+' detail dialog button generated');
         if(await dialogButton.count()){
           await dialogButton.click();
@@ -334,8 +340,11 @@ try {
       const errors=[];
       page.on('pageerror',e=>errors.push(e.message));
       await page.goto(origin+'/catalog/'+lang+'/fun-monofilter.html',{waitUntil:'load'});
+      const artwork=page.locator('img.pp-image');
+      await artwork.scrollIntoViewIfNeeded();
+      await page.waitForFunction(()=>{const image=document.querySelector('img.pp-image');return image?.complete&&image.naturalWidth>0;},null,{timeout:8000});
       const snapshot=await page.evaluate(()=>{
-        const image=document.querySelector('img.shot');
+        const image=document.querySelector('img.pp-image');
         const href=document.querySelector('a.btn.primary')?.getAttribute('href');
         return {
           lang:document.documentElement.lang,
@@ -446,7 +455,7 @@ try {
   verify(await analyticsPage.evaluate(()=>
     (window.dataLayer||[]).filter(x=>x && x.event==='gtm.js').length)===1,
     'Chinese Audio catalog should initialize GTM dataLayer once');
-  const downloadLinks=analyticsPage.locator('article[data-product-name] a.mini-btn[href*="/releases/download/"]');
+  const downloadLinks=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href*="/releases/download/"][href$=".zip"]:not(.image-download-btn)').filter({hasText:/^下载$/});
   verify(await downloadLinks.count()>=2,'Expected at least 2 direct public ZIP links for analytics QA');
   const firstProduct=await downloadLinks.first().evaluate(el=>({
     product_name:el.closest('[data-product-name]')?.dataset.productName||'',
@@ -468,12 +477,15 @@ try {
     ['download_url','event','product_key','product_name','site_language'].sort().join(','),
     'GTM event unexpectedly adds personal data or changes contract');
 
-  const manual=analyticsPage.locator('article[data-product-name] a.mini-btn[href$=".pdf"]').first();
+  const artworkLink=analyticsPage.locator('article[data-product-name]:not([hidden]) a.image-download-btn').first();
+  if(await artworkLink.count())await artworkLink.click();
+  verify((await customEvents()).length===1,'Artwork download must not count as product ZIP download');
+  const manual=analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href$=".pdf"]').first();
   verify(await manual.count()>0,'Expected a public PDF manual link');
   if(await manual.count())await manual.click();
   verify((await customEvents()).length===1,
     'Manual PDF click must not be counted as a product ZIP download');
-  const detailsButton=analyticsPage.locator('button.detail-btn').first();
+  const detailsButton=analyticsPage.locator('article:not([hidden]) button.detail-btn').first();
   if(await detailsButton.count()){
     await detailsButton.click();
     verify((await customEvents()).length===1,'Opening product details must not count as download');
@@ -495,7 +507,7 @@ try {
       if(event.target.closest?.('a[href]'))event.preventDefault();
     },true);
   });
-  await analyticsPage.locator('article[data-product-name] a.mini-btn[href*="/releases/download/"]').first().click();
+  await analyticsPage.locator('article[data-product-name]:not([hidden]) a.mini-btn[href*="/releases/download/"][href$=".zip"]:not(.image-download-btn)').first().click();
   verify((await customEvents()).length===0,
     'English catalog must not emit zh-CN-only custom analytics events');
   await analyticsContext.close();
@@ -570,7 +582,7 @@ try {
   }
   // Keyboard-only opening and dismissal of the product detail dialog.
   await aliasPage.goto(origin+'/catalog/zh-cn/',{waitUntil:'load'});
-  const firstDetails=aliasPage.locator('button.detail-btn').first();
+  const firstDetails=aliasPage.locator('article:not([hidden]) button.detail-btn').first();
   await firstDetails.focus();
   verify(await firstDetails.evaluate(el=>document.activeElement===el),
     'product details control cannot be focused');
@@ -588,7 +600,7 @@ try {
   verify(legacyAlts.length===0,'Chinese catalog has untranslated image descriptions: '+legacyAlts.join('; '));
   const cardAlts=await aliasPage.locator('article.card img.shot').evaluateAll(images=>
     images.map(img=>img.getAttribute('alt')||''));
-  verify(cardAlts.length===34,'Expected all 34 Audio card image descriptions');
+  verify(cardAlts.length===inventory.total,'Expected all Audio card image descriptions');
   verify(cardAlts.every(alt=>/[\u3400-\u9fff]/u.test(alt)),
     'Some Chinese catalog artwork descriptions are still entirely English: '+
     cardAlts.filter(alt=>!/[\u3400-\u9fff]/u.test(alt)).join(' | '));

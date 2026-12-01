@@ -43,6 +43,23 @@ export function planSeo({read,exists}){
   for(const l of [...L.map(x=>x==='zh-cn'?'zh-CN':x),'x-default'])assert(seen.has(l),'Missing hreflang '+l+' '+p);
  }catch(e){errors.push(p+': '+e.message);}}
 
+ // Check catalog ItemList against actual product cards in every language.
+ if(L.some(l=>exists('catalog/'+l+'/index.html'))){
+  let reference=null;
+  for(const l of L){
+   const p='catalog/'+l+'/index.html';if(!exists(p)){errors.push('Missing catalog '+p);continue;}
+   try{
+    const h=get(p),cards=[...h.matchAll(/<article\b[^>]*data-product-name="[^"]+"[^>]*>[\s\S]*?<\/article>/g)].map(m=>m[0]);
+    const ids=cards.map(c=>c.match(/<a class="mini-btn official-product-page" href="([^"]+)"/)?.[1]);
+    const list=schema(h).find(x=>x['@type']==='ItemList');
+    assert(ids.length>0&&ids.every(Boolean)&&new Set(ids).size===ids.length,'Invalid catalog inventory '+l);
+    assert(list?.numberOfItems===ids.length&&list?.itemListElement?.length===ids.length&&list.itemListElement.every((x,i)=>x.position===i+1&&x.url===HOST+'/catalog/'+l+'/'+ids[i]),'Catalog ItemList mismatch '+l);
+    assert(ids.every(id=>exists('catalog/'+l+'/'+id)),'Missing catalog detail '+l);
+    const sorted=ids.slice().sort().join('|');if(reference===null)reference=sorted;else assert(reference===sorted,'Cross-language catalog inventory mismatch '+l);
+   }catch(e){errors.push(p+': '+e.message);}
+  }
+ }
+
  // Keep the dedicated Fantasia hub in sync with all public catalog library cards.
  if(L.some(l=>exists('catalog/'+l+'/fantasia-libraries.html'))){
   for(const l of L){

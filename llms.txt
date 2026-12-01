@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Arcia Celtic Winds](https://funtasiaaudio.github.io/catalog/en/arcia-celtic-winds.html): Free Celtic wind instrument library; requires Fantasia.
+
 - [Teresia Church Organ](https://funtasiaaudio.github.io/catalog/en/teresia-church-organ.html): Free pipe organ library; requires Fantasia.
 
 - [Leonia Brass](https://funtasiaaudio.github.io/catalog/en/leonia-brass.html): Fantasia instrument library; requires Fantasia.

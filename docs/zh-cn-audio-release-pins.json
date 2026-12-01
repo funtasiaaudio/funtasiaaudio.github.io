@@ -5,6 +5,15 @@
   "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01.",
   "products": [
     {
+      "name": "Arcia Celtic Winds",
+      "repository": "Arcia-Celtic-Winds",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Arcia.Celtic.Winds.zip",
+      "bytes": 106449211,
+      "sha256": "931c93c8e0cab00d0a83911c051abd51f0495e3ea8f69de5252e7e0d184e031c"
+    },
+    {
       "name": "Leonia Brass",
       "repository": "Leonia-Brass",
       "tag": "v1.1.0",

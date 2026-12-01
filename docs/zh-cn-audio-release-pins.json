@@ -206,6 +206,15 @@
       "sha256": "d3b494ff8495d34acc2bf04ccfac4316ef864359ad99e4cbfb47c6e7b38da642"
     },
     {
+      "name": "Neveria Bells",
+      "repository": "Neveria-Bells",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Neveria.Bells.zip",
+      "bytes": 1063663522,
+      "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
+    },
+    {
       "name": "FUNtasia Free Collection",
       "repository": "FUNtasia-Free-Collection",
       "tag": "v1.1.4",

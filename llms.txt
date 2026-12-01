@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Amalie Handpan](https://funtasiaaudio.github.io/catalog/en/amalie-handpan.html): Free handpan library with 18 natural, chromatic and atmospheric patches; requires Fantasia v1.1.2 or later.
+
 - [Elysia Accordion](https://funtasiaaudio.github.io/catalog/en/elysia-accordion.html): Free accordion library; requires Fantasia.
 - [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.
 

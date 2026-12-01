@@ -197,6 +197,15 @@
       "sha256": "af2550a4be7c50faf0d2b225a3d84ce83a87a336cfdfeb13635c1d752b2d80f4"
     },
     {
+      "name": "Voleria War Horn",
+      "repository": "Voleria-War-Horn",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Voleria.War.Horn.zip",
+      "bytes": 145268084,
+      "sha256": "d3b494ff8495d34acc2bf04ccfac4316ef864359ad99e4cbfb47c6e7b38da642"
+    },
+    {
       "name": "FUNtasia Free Collection",
       "repository": "FUNtasia-Free-Collection",
       "tag": "v1.1.4",

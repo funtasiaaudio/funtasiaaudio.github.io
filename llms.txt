@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.
+
 - [Adelina Lyre](https://funtasiaaudio.github.io/catalog/en/adelina-lyre.html): Free medieval lyre library; requires Fantasia.
 
 - [Arcia Celtic Winds](https://funtasiaaudio.github.io/catalog/en/arcia-celtic-winds.html): Free Celtic wind instrument library; requires Fantasia.

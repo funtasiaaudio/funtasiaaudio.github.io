@@ -224,6 +224,15 @@
       "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
     },
     {
+      "name": "Ivel Bagpipes",
+      "repository": "Ivel-Bagpipes",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Ivel.Bagpipes.zip",
+      "bytes": 1656795859,
+      "sha256": "013483ef08bfaead16d5d34075d69ce2435f95578e430e5638280b65849cc88d"
+    },
+    {
       "name": "Adelina Lyre",
       "repository": "Adelina-Lyre",
       "tag": "v1.0.0",

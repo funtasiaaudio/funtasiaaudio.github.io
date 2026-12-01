@@ -224,6 +224,15 @@
       "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
     },
     {
+      "name": "Teresia Church Organ",
+      "repository": "Teresia-Church-Organ",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Teresia.Church.Organ.zip",
+      "bytes": 507279960,
+      "sha256": "075d7f486b4055d8a3a419dbf160f19bab33a08a3307e08ce7a262070700cf5e"
+    },
+    {
       "name": "FUNtasia Free Collection",
       "repository": "FUNtasia-Free-Collection",
       "tag": "v1.1.4",

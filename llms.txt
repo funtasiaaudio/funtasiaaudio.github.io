@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Teresia Church Organ](https://funtasiaaudio.github.io/catalog/en/teresia-church-organ.html): Free pipe organ library; requires Fantasia.
+
 - [Leonia Brass](https://funtasiaaudio.github.io/catalog/en/leonia-brass.html): Fantasia instrument library; requires Fantasia.
 - [Lumina Woodwinds](https://funtasiaaudio.github.io/catalog/en/lumina-woodwinds.html): Fantasia instrument library; requires Fantasia.
 - [Selene Strings](https://funtasiaaudio.github.io/catalog/en/selene-strings.html): Fantasia instrument library; requires Fantasia.

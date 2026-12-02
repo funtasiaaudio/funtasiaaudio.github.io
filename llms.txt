@@ -35,6 +35,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [Elysia Accordion](https://funtasiaaudio.github.io/catalog/en/elysia-accordion.html): Free accordion library; requires Fantasia.
 - [Elysia Music Box](https://funtasiaaudio.github.io/catalog/en/elysia-music-box.html): Free music box library with 12 patches, 44 recorded samples and 161 sample zones; requires Fantasia v1.1.2 or later.
+- [Voleria Nordic Strings](https://funtasiaaudio.github.io/catalog/en/voleria-nordic-strings.html): Free Nordic string library with 15 patches, 1,291 sample zones, recorded bass tagelharpa articulations and jouhikko recordings; requires Fantasia v1.1.2 or later.
 - [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.
 - [Ivel Celtic Percussion](https://funtasiaaudio.github.io/catalog/en/ivel-celtic-percussion.html): Free Celtic percussion library with 35 patches, 704 sample zones and five original MIDI demos; requires Fantasia v1.1.2 or later.
 

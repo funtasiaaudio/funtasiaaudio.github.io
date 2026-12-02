@@ -352,6 +352,15 @@
       "sha256": "d3b494ff8495d34acc2bf04ccfac4316ef864359ad99e4cbfb47c6e7b38da642"
     },
     {
+      "name": "Voleria Nordic Strings",
+      "repository": "Voleria-Nordic-Strings",
+      "tag": "v1.0.0",
+      "asset": "Voleria.Nordic.Strings.zip",
+      "version": "v1.0.0",
+      "bytes": 518613479,
+      "sha256": "47936dabbc8dc5426241a35cb977114612785ff896979a723e09ca394245b44e"
+    },
+    {
       "name": "Neveria Bells",
       "repository": "Neveria-Bells",
       "tag": "v1.0.0",
@@ -764,15 +773,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Voleria Nordic Strings",
-      "repository": "Voleria-Nordic-Strings",
-      "tag": "v1.0.0",
-      "asset": "Voleria.Nordic.Strings.zip",
-      "version": "v1.0.0",
-      "bytes": 518613479,
-      "sha256": "47936dabbc8dc5426241a35cb977114612785ff896979a723e09ca394245b44e"
     }
   ]
 }

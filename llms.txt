@@ -35,6 +35,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [Elysia Accordion](https://funtasiaaudio.github.io/catalog/en/elysia-accordion.html): Free accordion library; requires Fantasia.
 - [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.
+- [Ivel Celtic Percussion](https://funtasiaaudio.github.io/catalog/en/ivel-celtic-percussion.html): Free Celtic percussion library with 35 patches, 704 sample zones and five original MIDI demos; requires Fantasia v1.1.2 or later.
 
 - [Adelina Lyre](https://funtasiaaudio.github.io/catalog/en/adelina-lyre.html): Free medieval lyre library; requires Fantasia.
 

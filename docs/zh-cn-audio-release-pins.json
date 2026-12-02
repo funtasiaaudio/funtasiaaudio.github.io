@@ -2,7 +2,7 @@
   "schema": "funtasia-audio-catalog-release-pins-v1",
   "verifiedOn": "2026-12-02",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -377,6 +377,15 @@
       "asset": "Ivel.Bagpipes.zip",
       "bytes": 1656795859,
       "sha256": "013483ef08bfaead16d5d34075d69ce2435f95578e430e5638280b65849cc88d"
+    },
+    {
+      "name": "Ivel Celtic Percussion",
+      "repository": "Ivel-Celtic-Percussion",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Ivel_Celtic_Percussion_v1.0.0_Library.zip",
+      "bytes": 333183964,
+      "sha256": "ebf21399bd81f9e244e0d46f361fda89224392a750e23886d10de72a7642b767"
     },
     {
       "name": "Adelina Lyre",

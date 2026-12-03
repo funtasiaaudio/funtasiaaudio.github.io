@@ -60,6 +60,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Ernesta Sacred Winds](https://funtasiaaudio.github.io/catalog/en/ernesta-sacred-winds.html): Free recorder and ocarina library for Fantasia, with early music consorts and sacred creative sounds; four archive parts.
 - [Noela Orchestral Percussion](https://funtasiaaudio.github.io/catalog/en/noela-orchestral-percussion.html): Fantasia instrument library; requires Fantasia.
 - [Soleria Latin Percussion](https://funtasiaaudio.github.io/catalog/en/soleria-latin-percussion.html): Free Latin percussion library with 52 patches and 10 original MIDI rhythm demos; requires Fantasia v1.1.2 or later.
+- [Soleria Balafon](https://funtasiaaudio.github.io/catalog/en/soleria-balafon.html): Free West African balafon library with 406 recorded samples and 20 patches; requires Fantasia v1.1.2 or later.
 - [Mireille Acoustic Bass](https://funtasiaaudio.github.io/catalog/en/mireille-acoustic-bass.html): Fantasia instrument library; requires Fantasia.
 - [Fiora Acoustic Guitar](https://funtasiaaudio.github.io/catalog/en/fiora-acoustic-guitar.html): Fantasia instrument library; requires Fantasia.
 - [Selene Piano](https://funtasiaaudio.github.io/catalog/en/selene-piano.html): Fantasia instrument library; requires Fantasia.

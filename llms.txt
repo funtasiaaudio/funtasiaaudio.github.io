@@ -36,6 +36,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Lumina Native Flutes](https://funtasiaaudio.github.io/catalog/en/lumina-native-flutes.html): Free traditional flute library with five instruments, 88 recordings by Tchin and 28 patches including recorded phrases and eight creative sounds; requires Fantasia.
 - [Orphina Gamelan](https://funtasiaaudio.github.io/catalog/en/orphina-gamelan.html): Free Javanese gamelan library, 281 recordings, up to 69 patches, original Pelog and Slendro tunings and chromatic instruments; requires Fantasia v1.1.2 or later.
 - [Orphina Hurdy Gurdy](https://funtasiaaudio.github.io/catalog/en/orphina-hurdy-gurdy.html): Free hurdy-gurdy library with 20 patches based on recordings of a historic 1733 instrument; requires Fantasia v1.1.2 or later.
+- [Orphina Tabla](https://funtasiaaudio.github.io/catalog/en/orphina-tabla.html): Free Indian tabla library with recorded bols and stroke classes, up to six velocity layers and 16 round robins, and 12 MIDI grooves; requires Fantasia v1.1.2 or later.
 
 - [Amalie Handpan](https://funtasiaaudio.github.io/catalog/en/amalie-handpan.html): Free handpan library with 18 natural, chromatic and atmospheric patches; requires Fantasia v1.1.2 or later.
 

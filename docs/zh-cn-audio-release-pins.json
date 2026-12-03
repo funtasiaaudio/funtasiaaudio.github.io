@@ -861,6 +861,77 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
+    },
+    {
+      "name": "Luciela Grand",
+      "repository": "Luciela-Grand",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Luciela.Grand.zip.001",
+      "bytes": 1992294400,
+      "sha256": "f151d4dc749f6ae24b189d5cfc75428fba36fc348b3c748d6064bc3064d62e22",
+      "additionalAssets": [
+        {
+          "asset": "Luciela.Grand.zip.002",
+          "bytes": 1992294400,
+          "sha256": "ac39996ad9959d6fab7368bc9e3e4e3b2fb5b43b4f8361edf36d709cbc3012b5"
+        },
+        {
+          "asset": "Luciela.Grand.zip.003",
+          "bytes": 1992294400,
+          "sha256": "66ef84c47c71d1c5f6e8f50c02f1514c3a9bde4d1fb06205ae6ced8c1c462c23"
+        },
+        {
+          "asset": "Luciela.Grand.zip.004",
+          "bytes": 1992294400,
+          "sha256": "95053e14d11299ab57f1a5d09fe1bc80a7d886fc11221fda81902db9a2bcb3df"
+        },
+        {
+          "asset": "Luciela.Grand.zip.005",
+          "bytes": 1992294400,
+          "sha256": "723a8c6545b4835a2cdc0a42ab0bd372268ffde72f1c05391a4d64cbd3877d48"
+        },
+        {
+          "asset": "Luciela.Grand.zip.006",
+          "bytes": 1992294400,
+          "sha256": "fb55a1bb0ec190183c6a18ed2f821329abff46aa9fec5b85db0586ac6cea2135"
+        },
+        {
+          "asset": "Luciela.Grand.zip.007",
+          "bytes": 1992294400,
+          "sha256": "1ae15b8f4fc6efd65a3d9780a1361b055a2c29ff96d11e483790acfe11c23570"
+        },
+        {
+          "asset": "Luciela.Grand.zip.008",
+          "bytes": 1992294400,
+          "sha256": "d61c6ee8adcd2ddf434db54d86e756df14e823f845beeb51d8a93a86618ddd9a"
+        },
+        {
+          "asset": "Luciela.Grand.zip.009",
+          "bytes": 1992294400,
+          "sha256": "93d6b18dfbc2917f4b6ca261332cf6566293efd576d47291534f8eba96feabc7"
+        },
+        {
+          "asset": "Luciela.Grand.zip.010",
+          "bytes": 1992294400,
+          "sha256": "28584cd91e9b66442c821e8e1c1c7f8e69be8d3322aa1e46fd3692e13fdfacb7"
+        },
+        {
+          "asset": "Luciela.Grand.zip.011",
+          "bytes": 1992294400,
+          "sha256": "0efa15305df9380a73481b4fe86fc94dac99d6f8f5b13aa69306040c7f6a53dc"
+        },
+        {
+          "asset": "Luciela.Grand.zip.012",
+          "bytes": 1992294400,
+          "sha256": "0479c6c7079632c6b54a9e65b956b51be4f1b112a4e7891d400328476cd5f196"
+        },
+        {
+          "asset": "Luciela.Grand.zip.013",
+          "bytes": 343510555,
+          "sha256": "7d23278819e49256b0011f5e5fe3017370865b0e4fba9b6ab97d8d4e33c56308"
+        }
+      ]
     }
   ]
 }

@@ -43,6 +43,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.
 - [Ivel Celtic Percussion](https://funtasiaaudio.github.io/catalog/en/ivel-celtic-percussion.html): Free Celtic percussion library with 35 patches, 704 sample zones and five original MIDI demos; requires Fantasia v1.1.2 or later.
 - [Ivel Zither](https://funtasiaaudio.github.io/catalog/en/ivel-zither.html): Free Hungarian zither library with 8 patches, 210 recorded samples and 690 sample zones; requires Fantasia v1.1.2 or later.
+- [Ivel Persian Tar](https://funtasiaaudio.github.io/catalog/en/ivel-persian-tar.html): Free Persian tar library with 15 patches, 60 source recordings and 104 sample zones; requires Fantasia.
 - [Luciela Kantele](https://funtasiaaudio.github.io/catalog/en/luciela-kantele.html): Free Finnish concert kantele library with three microphone perspectives and eight patches; requires Fantasia v1.1.2 or later.
 
 - [Adelina Lyre](https://funtasiaaudio.github.io/catalog/en/adelina-lyre.html): Free medieval lyre library; requires Fantasia.

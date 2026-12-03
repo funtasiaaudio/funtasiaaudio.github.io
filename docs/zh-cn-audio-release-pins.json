@@ -2,7 +2,7 @@
   "schema": "funtasia-audio-catalog-release-pins-v1",
   "verifiedOn": "2026-12-04",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02. Added Elysia Music Box v1.0.0 from official release asset metadata on 2026-12-02. Added Voleria Nordic Strings v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Miore Psaltery v1.0.0 from official release metadata on 2026-12-02. Added Ivel Zither v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Luciela Kantele v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Ivel Persian Tar v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Lumina Native Flutes v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Orphina Tabla v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Arcia Nyckelharpa v1.0.0 from official GitHub release asset metadata on 2026-12-04.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02. Added Elysia Music Box v1.0.0 from official release asset metadata on 2026-12-02. Added Voleria Nordic Strings v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Miore Psaltery v1.0.0 from official release metadata on 2026-12-02. Added Ivel Zither v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Luciela Kantele v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Ivel Persian Tar v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Lumina Native Flutes v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Orphina Tabla v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Arcia Nyckelharpa v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria Bhangra Beats v1.0.0 from official GitHub release asset metadata on 2026-12-04.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -57,6 +57,15 @@
       "asset": "Orphina_Tabla_v1.0.0_Fantasia_Library.zip",
       "bytes": 1243320405,
       "sha256": "521c1826073411c46d4c596cb64da5ca305039f150eaf1aca4d6b693bb242c70"
+    },
+    {
+      "name": "Soleria Bhangra Beats",
+      "repository": "Soleria-Bhangra-Beats",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Soleria_Bhangra_Beats_v1.0.0_Release.zip",
+      "bytes": 253676907,
+      "sha256": "a1a8b95635f130acefa5a7de77fcb32693dc4fbf6ff3eea00d300b512169cdf9"
     },
     {
       "name": "Arcia Nyckelharpa",

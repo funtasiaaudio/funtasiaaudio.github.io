@@ -449,6 +449,15 @@
       "sha256": "0ea6017f77ecd87842224c1a533acd0c9db514b183d96f74f477dc9757fd18fe"
     },
     {
+      "name": "Ivel Persian Tar",
+      "repository": "Ivel-Persian-Tar",
+      "tag": "v1.0.0",
+      "asset": "Ivel.Persian.Tar.zip",
+      "version": "v1.0.0",
+      "bytes": 225234432,
+      "sha256": "0008cd4ff04613412357582a861055427449378e33d76783a4513f5d19ddbbf1"
+    },
+    {
       "name": "Luciela Kantele",
       "repository": "Luciela-Kantele",
       "tag": "v1.0.0",
@@ -834,15 +843,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Ivel Persian Tar",
-      "repository": "Ivel-Persian-Tar",
-      "tag": "v1.0.0",
-      "asset": "Ivel.Persian.Tar.zip",
-      "version": "v1.0.0",
-      "bytes": 225234432,
-      "sha256": "0008cd4ff04613412357582a861055427449378e33d76783a4513f5d19ddbbf1"
     }
   ]
 }

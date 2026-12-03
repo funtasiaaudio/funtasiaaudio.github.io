@@ -405,6 +405,15 @@
       "sha256": "8ef03c262ad6affa16a458f414f1f8486b9834321fa03e1a95f97e33089a3697"
     },
     {
+      "name": "Fiora Mandolin",
+      "repository": "Fiora-Mandolin",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Fiora.Mandolin.zip",
+      "bytes": 189664416,
+      "sha256": "b0ede653cca2955cf2eced597747b4f7fa51d2a6a89bfd123e77796cc2482f17"
+    },
+    {
       "name": "Lumina Native Flutes",
       "repository": "Lumina-Native-Flutes",
       "tag": "v1.0.0",

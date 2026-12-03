@@ -41,6 +41,15 @@
       "sha256": "305870cd6d88edbe50e938f22f99ca1f81e9944d01cee4f2ead0f560152d5a59"
     },
     {
+      "name": "Selene Erhu",
+      "repository": "Selene-Erhu",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Selene_Erhu_v1.0.0.zip",
+      "bytes": 305334040,
+      "sha256": "b50bad3a2724701e3e61e02b28dc41e0dc88a4760273e45516e827ed950b9e25"
+    },
+    {
       "name": "Ernesta Choir",
       "repository": "Ernesta-Choir",
       "tag": "v1.0.0",

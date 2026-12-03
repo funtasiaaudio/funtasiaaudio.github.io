@@ -61,6 +61,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Selene Strings](https://funtasiaaudio.github.io/catalog/en/selene-strings.html): Fantasia instrument library; requires Fantasia.
 - [Selene Erhu](https://funtasiaaudio.github.io/catalog/en/selene-erhu.html): Free Chinese erhu library with 27 patches and 103 zones; requires Fantasia v1.1.2 or later.
 - [Ernesta Choir](https://funtasiaaudio.github.io/catalog/en/ernesta-choir.html): Free choir library for Fantasia; female, male and mixed voices, up to 50 patches.
+- [Luciela Celtic Harp](https://funtasiaaudio.github.io/catalog/en/luciela-celtic-harp.html): Fantasia instrument library; requires Fantasia.
 - [Luciela Grand](https://funtasiaaudio.github.io/catalog/en/luciela-grand.html): Free concert grand piano library for Fantasia; 88 keys, 16 recorded velocity layers, nine microphone positions, 15 patches; 13 archive parts (24.25 GB).
 - [Ernesta Sacred Winds](https://funtasiaaudio.github.io/catalog/en/ernesta-sacred-winds.html): Free recorder and ocarina library for Fantasia, with early music consorts and sacred creative sounds; four archive parts.
 - [Noela Orchestral Percussion](https://funtasiaaudio.github.io/catalog/en/noela-orchestral-percussion.html): Fantasia instrument library; requires Fantasia.

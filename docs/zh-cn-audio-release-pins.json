@@ -968,6 +968,37 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
+    },
+    {
+      "name": "Luciela Celtic Harp",
+      "repository": "Luciela-Celtic-Harp",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Luciela.Celtic.Harp.v0.5.0.Part01of05.zip",
+      "bytes": 759873017,
+      "sha256": "f2f2b54f8bfe3289337a4acc514259130307030d464fcc1a24d35fb20b990766",
+      "additionalAssets": [
+        {
+          "asset": "Luciela.Celtic.Harp.v0.5.0.Part02of05.zip",
+          "bytes": 1414513326,
+          "sha256": "b31a4998f5ec0b09553e8b0e980675209aaf741ed93f86114a5c79d51b6f754c"
+        },
+        {
+          "asset": "Luciela.Celtic.Harp.v0.5.0.Part03of05.zip",
+          "bytes": 1611674231,
+          "sha256": "3522c977c18c8a9143f130bd3085e54d39041261d0c9e995e7e44b8ed6555404"
+        },
+        {
+          "asset": "Luciela.Celtic.Harp.v0.5.0.Part04of05.zip",
+          "bytes": 1727440836,
+          "sha256": "44052726db71843054296d8e1315a68fad859cf414c8d975eb1b0d875894a6ba"
+        },
+        {
+          "asset": "Luciela.Celtic.Harp.v0.5.0.Part05of05.zip",
+          "bytes": 310166573,
+          "sha256": "a460941a3feec4a54a6b2ae7432dff53aa7c7050c1abbbca3b27a2d5450165a9"
+        }
+      ]
     }
   ]
 }

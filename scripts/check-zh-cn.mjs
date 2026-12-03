@@ -27,6 +27,7 @@ const inventory=JSON.parse(read('docs/zh-cn-audio-release-pins.json')).products;
 const expectedCount=inventory.length;
 const splitProducts=inventory.filter(p=>p.additionalAssets?.length);
 const singleCount=expectedCount-splitProducts.length;
+const independentZipParts=new Set(splitProducts.flatMap(p=>[p,...p.additionalAssets].filter(a=>a.asset.endsWith('.zip')).map(a=>'https://github.com/funtasiaaudio/'+p.repository+'/releases/download/'+p.tag+'/'+a.asset)));
 const zhCardProducts=[...zh.matchAll(/<article\b[^>]*\bclass="card"[^>]*\bdata-product-name="[^"]+"/g)];
 assert.equal(zhCardProducts.length,expectedCount,'Expected pinned product inventory');
 assert.deepEqual(releaseLinks(zh), releaseLinks(en),
@@ -216,7 +217,7 @@ console.log('zh-CN Audio product social sharing: PASS (16 Chinese-localized X/In
 // "release notes". Keep the documented FUN Dither manual-in-ZIP link
 // distinct from the 35 primary product downloads.
 const zipButtons=[...zhShareHtml.matchAll(/<a\b[^>]*href="([^"]+\/releases\/download\/[^"]+\.zip)"[^>]*>([^<]+)<\/a>/g)]
-  .map(match=>({href:match[1],label:match[2].trim()}));
+  .map(match=>({href:match[1],label:match[2].trim()})).filter(button=>!independentZipParts.has(button.href));
 assert.equal(zipButtons.length,singleCount+1,'Expected pinned ZIP CTAs plus one Dither manual-in-ZIP link');
 const primaryDownloads=zipButtons.filter(button=>button.label!=='PDF 手册（包含在 ZIP 中）');
 assert.equal(primaryDownloads.length,singleCount,'All pinned product ZIP CTAs must be present');
@@ -250,7 +251,7 @@ for(const [,attrs,card] of shareCards){
     expectedTag='https://github.com/funtasiaaudio/'+split.repository+'/releases/tag/'+split.tag;
     const assets=[split,...split.additionalAssets];
     const expectedLinks=assets.map(p=>'https://github.com/funtasiaaudio/'+split.repository+'/releases/download/'+split.tag+'/'+p.asset);
-    const actualLinks=[...card.matchAll(/href="([^"]+\.zip\.\d{3})"/g)].map(m=>m[1]);
+    const actualLinks=[...card.matchAll(/href="([^"]+\.zip(?:\.\d{3})?)"/g)].map(m=>m[1]);
     assert.deepEqual(actualLinks,expectedLinks,'Split archive links/order mismatch: '+name);
     assert.ok(card.includes('href="'+expectedTag+'#download-all"'),'Missing split download-all link: '+name);
   }else{

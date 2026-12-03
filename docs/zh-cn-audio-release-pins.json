@@ -307,6 +307,15 @@
       "sha256": "af2550a4be7c50faf0d2b225a3d84ce83a87a336cfdfeb13635c1d752b2d80f4"
     },
     {
+      "name": "Lumina Quena",
+      "repository": "Lumina-Quena",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Lumina.Quena.zip",
+      "bytes": 169082073,
+      "sha256": "8ef03c262ad6affa16a458f414f1f8486b9834321fa03e1a95f97e33089a3697"
+    },
+    {
       "name": "Orphina Hurdy Gurdy",
       "repository": "Orphina-Hurdy-Gurdy",
       "tag": "v1.0.0",

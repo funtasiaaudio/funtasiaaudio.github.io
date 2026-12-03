@@ -94,6 +94,15 @@
       "sha256": "c6d3344bf1cd8bb87107a9560eeda54ee61bd0545ba38d11ce3b964bc8d3aff1"
     },
     {
+      "name": "Soleria Balafon",
+      "repository": "Soleria-Balafon",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Soleria.Balafon.zip",
+      "bytes": 2145367514,
+      "sha256": "5ce85e5bfe2c5006884eec8e2d2626b3b223f4baaa5c4c5447219d12c37c46f4"
+    },
+    {
       "name": "Mireille Acoustic Bass",
       "repository": "Mireille-Acoustic-Bass",
       "tag": "v1.0.0",

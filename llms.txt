@@ -37,6 +37,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Orphina Gamelan](https://funtasiaaudio.github.io/catalog/en/orphina-gamelan.html): Free Javanese gamelan library, 281 recordings, up to 69 patches, original Pelog and Slendro tunings and chromatic instruments; requires Fantasia v1.1.2 or later.
 - [Orphina Hurdy Gurdy](https://funtasiaaudio.github.io/catalog/en/orphina-hurdy-gurdy.html): Free hurdy-gurdy library with 20 patches based on recordings of a historic 1733 instrument; requires Fantasia v1.1.2 or later.
 - [Orphina Tabla](https://funtasiaaudio.github.io/catalog/en/orphina-tabla.html): Free Indian tabla library with recorded bols and stroke classes, up to six velocity layers and 16 round robins, and 12 MIDI grooves; requires Fantasia v1.1.2 or later.
+- [Arcia Nyckelharpa](https://funtasiaaudio.github.io/catalog/en/arcia-nyckelharpa.html): Free Swedish nyckelharpa library with six historical instruments, 12 patches and 186 sample zones; requires Fantasia v1.1.2 or later.
 
 - [Amalie Handpan](https://funtasiaaudio.github.io/catalog/en/amalie-handpan.html): Free handpan library with 18 natural, chromatic and atmospheric patches; requires Fantasia v1.1.2 or later.
 

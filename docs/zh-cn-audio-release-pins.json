@@ -316,6 +316,22 @@
       "sha256": "8ef03c262ad6affa16a458f414f1f8486b9834321fa03e1a95f97e33089a3697"
     },
     {
+      "name": "Orphina Gamelan",
+      "repository": "Orphina-Gamelan",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Orphina.Gamelan.zip.001",
+      "bytes": 1992294400,
+      "sha256": "17c608843420c6b7ffde1ae1d5a502dd38ddd69b5eeb37be2cb9cb9dd20fb80d",
+      "additionalAssets": [
+        {
+          "asset": "Orphina.Gamelan.zip.002",
+          "bytes": 595949467,
+          "sha256": "0eac04e68b93109ffc4a0e3d4f97a2292ba81181272a1c5a69d528052fe8a600"
+        }
+      ]
+    },
+    {
       "name": "Orphina Hurdy Gurdy",
       "repository": "Orphina-Hurdy-Gurdy",
       "tag": "v1.0.0",
@@ -467,6 +483,15 @@
       "asset": "Teresia.Church.Organ.zip",
       "bytes": 507279960,
       "sha256": "075d7f486b4055d8a3a419dbf160f19bab33a08a3307e08ce7a262070700cf5e"
+    },
+    {
+      "name": "Amalie Đàn Tranh",
+      "repository": "Amalie-Dan-Tranh",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Amalie.Dan.Tranh.zip",
+      "bytes": 1293521285,
+      "sha256": "89af1a9c5ea8580deaed0c19c746604128418107223d69f85bf677d6a9c49b51"
     },
     {
       "name": "FUNtasia Free Collection",

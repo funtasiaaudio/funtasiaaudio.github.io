@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const base='https://funtasiaaudio.github.io',locales=['en','ja','de','fr','ru','zh-cn'];
 const read=p=>fs.readFileSync(p,'utf8'),sitemap=read('sitemap.xml'),llms=read('llms.txt');
-const categories={"folk-world-instruments":["orphina-hurdy-gurdy","ivel-bagpipes","ivel-zither","luciela-kantele","arcia-celtic-winds","lumina-pan-flute","adelina-lyre","elysia-accordion","luciela-hammered-dulcimer","amalie-handpan"],"cinematic-percussion":["laviera-epic-percussion","rizetta-dark-percussion","noela-orchestral-percussion","neveria-bells","soleria-latin-percussion"]};
+const categories={"folk-world-instruments":["orphina-hurdy-gurdy","ivel-bagpipes","ivel-zither","luciela-kantele","arcia-celtic-winds","lumina-pan-flute","adelina-lyre","elysia-accordion","luciela-hammered-dulcimer","amalie-handpan","orphina-gamelan","lumina-quena","amalie-dan-tranh","soleria-bhangra-beats"],"cinematic-percussion":["laviera-epic-percussion","rizetta-dark-percussion","noela-orchestral-percussion","neveria-bells","soleria-latin-percussion"]};
 for(const l of locales){const catalog=read('catalog/'+l+'/index.html'),hub=read('catalog/'+l+'/fantasia-libraries.html');
  for(const [id,products] of Object.entries(categories)){const path='/catalog/'+l+'/guides/'+id+'.html',url=base+path,h=read(path.slice(1));
  assert.ok(h.includes('<link rel="canonical" href="'+url+'">'));
@@ -13,4 +13,4 @@ for(const l of locales){const catalog=read('catalog/'+l+'/index.html'),hub=read(
  const html=h.split('<ul class="discovery-list">')[1].split('</ul>')[0];
  for(const p of products){const t='/catalog/'+l+'/'+p+'.html';assert.ok(html.includes('href="'+t+'"'));assert.ok(fs.existsSync(t.slice(1)));}
  }}
-console.log('Discovery: 12 localized pages and 90 product entries verified');
+console.log('Discovery: '+(locales.length*Object.keys(categories).length)+' localized pages and '+(locales.length*Object.values(categories).reduce((sum, products)=>sum+products.length,0))+' product entries verified');

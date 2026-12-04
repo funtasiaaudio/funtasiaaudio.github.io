@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
-import {replaceSection,preserveTutorialLinks,addGuideBlock,planSeo} from './seo-maintenance.mjs';
+import {replaceSection,preserveTutorialLinks,addGuideBlock,syncLibraryCount,planSeo} from './seo-maintenance.mjs';
+assert.equal(syncLibraryCount('<strong data-fantasia-library-count>48</strong>',49),'<strong data-fantasia-library-count>49</strong>');
+assert.throws(()=>syncLibraryCount('<strong>48</strong>',49),/Missing or duplicate/);
 const old='## A\n\nold\n\n## B\n\nkeep B\n\n## FUNtasia Studio\nkeep Studio\n';
 const next=replaceSection(old,'## A','new');
 assert.equal(next,'## A\n\nnew\n\n## B\n\nkeep B\n\n## FUNtasia Studio\nkeep Studio\n');

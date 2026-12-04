@@ -30,7 +30,12 @@ export function addGuideBlock(html,links,label){
  const block='<!-- SEO-GUIDE-LINKS:BEGIN -->\n<section class="seo-guide-links"><h2>'+esc(label)+'</h2><ul class="pp-related">'+unique.map(x=>'<li><a href="'+esc(x.href)+'">'+esc(x.title)+'</a></li>').join('')+'</ul></section>\n<!-- SEO-GUIDE-LINKS:END -->\n';
  return clean.replace('</main>',block+'</main>');
 }
-export function planSeo({read,exists}){
+export function syncLibraryCount(html,count){
+ const pattern=/(<strong data-fantasia-library-count>)(\d+)(<\/strong>)/g;
+ if([...html.matchAll(pattern)].length!==1)throw Error('Missing or duplicate visible library count');
+ return html.replace(pattern,(_,open,_old,close)=>open+count+close);
+}
+export function planSeo({read,exists,checkVisibleCounts=true}){
  const errors=[],changes={},cache=new Map(),get=p=>{if(!cache.has(p))cache.set(p,read(p));return cache.get(p);};
  const assert=(ok,msg)=>{if(!ok)errors.push(msg);};
  const sitemap=[...get('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]),urlSet=new Set(sitemap),files=new Map();
@@ -72,6 +77,9 @@ export function planSeo({read,exists}){
     const list=schema(get(p)).flatMap(x=>x['@graph']||[x]).find(x=>x['@type']==='CollectionPage')?.mainEntity;
     assert(inventory.length>0&&inventory.every(Boolean)&&new Set(inventory).size===inventory.length,'Invalid library catalog inventory '+l);
     assert(cards.length===inventory.length&&new Set(cards).size===cards.length&&inventory.every(id=>cards.includes(id)),'Incomplete Fantasia library hub '+l);
+    const synced=syncLibraryCount(get(p),cards.length);
+    if(checkVisibleCounts)assert(synced===get(p),'Stale visible Fantasia library count '+l+'; run node scripts/seo-maintenance.mjs --write');
+    else if(synced!==get(p))changes[p]=synced;
     const entries=list?.itemListElement||[];
     assert(list?.['@type']==='ItemList'&&list.numberOfItems===cards.length&&entries.length===cards.length&&entries.every((x,i)=>x.position===i+1&&x.url===HOST+'/catalog/'+l+'/'+cards[i]+'.html'),'Fantasia hub ItemList mismatch '+l);
    }catch(e){errors.push(p+': '+e.message);}
@@ -85,7 +93,7 @@ export function planSeo({read,exists}){
    const a=byProduct.get(fp)||[];a.push({href:new URL(url).pathname,title});byProduct.set(fp,a);
   }
  }
- for(const [url,p] of scope){const m=p.match(/^catalog\/([^/]+)\/[^/]+\.html$/);if(!m)continue;const h=get(p),next=addGuideBlock(h,byProduct.get(p)||[],LABEL[L.indexOf(m[1])]);if(h!==next)changes[p]=next;}
+ for(const [url,p] of scope){const m=p.match(/^catalog\/([^/]+)\/[^/]+\.html$/);if(!m)continue;const h=changes[p]??get(p),next=addGuideBlock(h,byProduct.get(p)||[],LABEL[L.indexOf(m[1])]);if(h!==next)changes[p]=next;}
  const pack=JSON.parse(get('scripts/pack-plugin-data.json')),catalog=get('catalog/en/index.html');
  for(const [id,name,repo,version,zip] of pack.packs){const release='https://github.com/funtasiaaudio/'+repo+'/releases/tag/'+version,download='https://github.com/funtasiaaudio/'+repo+'/releases/download/'+version+'/'+zip;assert(catalog.includes(release)&&catalog.includes(download),'Review changed pack release: '+id);}
  for(const [id,name,pi,ver,qa] of pack.items){const [pid,pname,repo,pver,zip]=pack.packs[pi],release='https://github.com/funtasiaaudio/'+repo+'/releases/tag/'+pver,download='https://github.com/funtasiaaudio/'+repo+'/releases/download/'+pver+'/'+zip;
@@ -96,11 +104,11 @@ export function planSeo({read,exists}){
  if(errors.length)throw Error(errors.join('\n'));
  return {changes,stats:{sitemap:sitemap.length,localizedPages:scope.length,linkedProducts:byProduct.size,updatedBacklinks:Object.keys(changes).length,packPlugins:pack.items.length}};
 }
-export function applySeoPlan(overlay={}){
- return planSeo({read:p=>Object.hasOwn(overlay,p)?overlay[p]:fs.readFileSync(p,'utf8'),exists:p=>Object.hasOwn(overlay,p)||fs.existsSync(p)});
+export function applySeoPlan(overlay={},checkVisibleCounts=true){
+ return planSeo({read:p=>Object.hasOwn(overlay,p)?overlay[p]:fs.readFileSync(p,'utf8'),exists:p=>Object.hasOwn(overlay,p)||fs.existsSync(p),checkVisibleCounts});
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
- const write=process.argv.includes('--write'),result=applySeoPlan();
+ const write=process.argv.includes('--write'),result=applySeoPlan({},!write);
  if(write)for(const [p,h] of Object.entries(result.changes))fs.writeFileSync(p,h);
  console.log(JSON.stringify({...result.stats,mode:write?'write':'check'},null,2));
 }

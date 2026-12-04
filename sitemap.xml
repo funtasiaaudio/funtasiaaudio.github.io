@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://funtasiaaudio.github.io/</loc></url>
   <url><loc>https://funtasiaaudio.github.io/about/</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/de/</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/de/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/de/fun-monofilter.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/en/</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/en/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/en/fun-monofilter.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/fr/</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/fr/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/fr/fun-monofilter.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/ja/</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/ja/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ja/fun-monofilter.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/ru/</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/ru/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ru/fun-monofilter.html</loc></url>
   <url><loc>https://funtasiaaudio.github.io/goods/</loc></url>
   <url><loc>https://funtasiaaudio.github.io/records/</loc></url>
@@ -342,12 +342,12 @@
   <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/fun-sampler.html</loc></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/the-resonant-forge.html</loc></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/basic-filter-pack.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/ja/fantasia-libraries.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/de/fantasia-libraries.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/fr/fantasia-libraries.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/ru/fantasia-libraries.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/fantasia-libraries.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/ja/fantasia-libraries.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/en/fantasia-libraries.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/de/fantasia-libraries.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/fr/fantasia-libraries.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/ru/fantasia-libraries.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/fantasia-libraries.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ja/guides/free-vst3.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ja/guides/virtual-instruments.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ja/guides/orchestral-instruments.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -860,17 +860,17 @@
   <url><loc>https://funtasiaaudio.github.io/world/characters/en/20-leonia.html</loc></url>
   <url><loc>https://funtasiaaudio.github.io/world/characters/ja/21-the-eternal-ensemble.html</loc></url>
   <url><loc>https://funtasiaaudio.github.io/world/characters/en/21-the-eternal-ensemble.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/en/guides/folk-world-instruments.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/en/guides/folk-world-instruments.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/en/guides/cinematic-percussion.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/ja/guides/folk-world-instruments.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/ja/guides/folk-world-instruments.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ja/guides/cinematic-percussion.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/de/guides/folk-world-instruments.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/de/guides/folk-world-instruments.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/de/guides/cinematic-percussion.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/fr/guides/folk-world-instruments.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/fr/guides/folk-world-instruments.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/fr/guides/cinematic-percussion.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/ru/guides/folk-world-instruments.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/ru/guides/folk-world-instruments.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/ru/guides/cinematic-percussion.html</loc></url>
-  <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/guides/folk-world-instruments.html</loc></url>
+  <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/guides/folk-world-instruments.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/catalog/zh-cn/guides/cinematic-percussion.html</loc></url>
   <url><loc>https://funtasiaaudio.github.io/instruments/en/hurdy-gurdy.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://funtasiaaudio.github.io/instruments/en/glass-harp.html</loc><lastmod>2026-12-02</lastmod></url>

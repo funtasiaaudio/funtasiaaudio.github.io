@@ -560,6 +560,15 @@
       "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
     },
     {
+      "name": "Neveria Duduk",
+      "repository": "Neveria-Duduk",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Neveria_Duduk_v1.0.0.zip",
+      "bytes": 367714391,
+      "sha256": "8808e02b1bbe0617a1a958ad8c34400cf61b106cc10fd64b393d752d41bd4afe"
+    },
+    {
       "name": "Miore Psaltery",
       "repository": "Miore-Psaltery",
       "tag": "v1.0.0",

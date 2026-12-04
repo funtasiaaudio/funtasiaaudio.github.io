@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Luciela Celesta](https://funtasiaaudio.github.io/catalog/en/luciela-celesta.html): Free celesta library with 20 patches, 630 sample zones, recorded key-release mechanics and 12 creative sounds; requires Fantasia v1.1.2 or later.
+
 - [Neveria Duduk](https://funtasiaaudio.github.io/catalog/en/neveria-duduk.html): Free Armenian duduk library with 20 patches, 289 sample zones, three recordings and creative sounds; requires Fantasia v1.1.2 or later.
 
 - [Amalie Đàn Tranh](https://funtasiaaudio.github.io/catalog/en/amalie-dan-tranh.html): Free Vietnamese zither library with 115 recordings and 16 patches; requires Fantasia.

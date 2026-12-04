@@ -194,20 +194,6 @@ for(const input of priceBar.querySelectorAll('input'))input.addEventListener('ch
  for(const other of priceBar.querySelectorAll('input'))other.checked=other.value===activePrice;
  filter();
 });
-for(const b of document.querySelectorAll('.instagram-share-btn'))b.addEventListener('click',async()=>{
- const url=b.dataset.shareUrl,title=b.dataset.shareTitle;
- const message='FUNtasia Audio - '+title+' '+url;
- // Instagram does not offer a standard web URL intent for feed posts.
- // Native sharing is offered where available; desktop fallback copies the product link.
- if(navigator.share){
-  try{await navigator.share({title:'FUNtasia Audio - '+title,text:'FUNtasia Audio - '+title,url});return;}
-  catch(error){if(error?.name==='AbortError')return;}
- }
- try{
-  await navigator.clipboard.writeText(message);
-  window.alert(({ja:'製品名とURLをコピーしました。Instagramで貼り付けてください。',en:'Product name and URL copied. Paste them into Instagram.',de:'Produktname und URL kopiert. In Instagram einfügen.',fr:'Nom et URL du produit copiés. Collez-les dans Instagram.',ru:'Название и ссылка скопированы. Вставьте их в Instagram.','zh-CN':'产品名称和链接已复制，请粘贴到 Instagram。'})[localeFilter]||'Product URL copied.');
- }catch{window.prompt(localeFilter==='zh-CN'?'复制产品链接':'Copy product link for Instagram',message);}
-});
 renderGenres();filter();openLinkedLibrary();
 
 /* GA4 measurement bridge: configure a GTM Custom Event tag for

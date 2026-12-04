@@ -605,6 +605,15 @@
       "sha256": "8808e02b1bbe0617a1a958ad8c34400cf61b106cc10fd64b393d752d41bd4afe"
     },
     {
+      "name": "Neveria Haegeum",
+      "repository": "Neveria-Haegeum",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Neveria_Haegeum_v1.0.0.zip",
+      "bytes": 362679772,
+      "sha256": "3716ab2304d302319b6a8b29c8795071e13f5050871f64ffea5d43b859c2c8b7"
+    },
+    {
       "name": "Luciela Celesta",
       "repository": "Luciela-Celesta",
       "tag": "v1.0.0",

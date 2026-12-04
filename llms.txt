@@ -52,6 +52,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Elysia Harmonica](https://funtasiaaudio.github.io/catalog/en/elysia-harmonica.html): Free harmonica library; requires Fantasia.
 - [Miore Glass Armonica](https://funtasiaaudio.github.io/catalog/en/miore-glass-armonica.html): Free historic glass armonica library with 7 patches and 39 recorded notes; requires Fantasia v1.1.2 or later.
 - [Luciela Gayageum](https://funtasiaaudio.github.io/catalog/en/luciela-gayageum.html): Free Korean Sanjo and 25-string gayageum library with 111 recorded single notes, three velocity layers, eight patches and 444 zones; requires Fantasia v1.1.2 or later.
+- [Lumina Daegeum](https://funtasiaaudio.github.io/catalog/en/lumina-daegeum.html): Free Korean Jeongak and Sanjo daegeum library with 19 patches and 315 sample zones; requires Fantasia v1.1.2 or later.
 - [Elysia Music Box](https://funtasiaaudio.github.io/catalog/en/elysia-music-box.html): Free music box library with 12 patches, 44 recorded samples and 161 sample zones; requires Fantasia v1.1.2 or later.
 - [Voleria Nordic Strings](https://funtasiaaudio.github.io/catalog/en/voleria-nordic-strings.html): Free Nordic string library with 15 patches, 1,291 sample zones, recorded bass tagelharpa articulations and jouhikko recordings; requires Fantasia v1.1.2 or later.
 - [Ivel Bagpipes](https://funtasiaaudio.github.io/catalog/en/ivel-bagpipes.html): Free bagpipe library; requires Fantasia.

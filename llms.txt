@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Elysia Concertina](https://funtasiaaudio.github.io/catalog/en/elysia-concertina.html): Free Anglo concertina library with 41 recorded root notes, 5 patches, 205 sample zones and 48 playable keys; requires Fantasia v1.0.0 or later.
+
 - [Luciela Celesta](https://funtasiaaudio.github.io/catalog/en/luciela-celesta.html): Free celesta library with 20 patches, 630 sample zones, recorded key-release mechanics and 12 creative sounds; requires Fantasia v1.1.2 or later.
 
 - [Neveria Duduk](https://funtasiaaudio.github.io/catalog/en/neveria-duduk.html): Free Armenian duduk library with 20 patches, 289 sample zones, three recordings and creative sounds; requires Fantasia v1.1.2 or later.

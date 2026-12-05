@@ -146,6 +146,8 @@ try {
         const utilityLabel=await page.locator('[data-filter="utility"]').textContent();
         verify(utilityLabel.trim()==='实用工具',label+' utility category wrongly says English-only');
         // Actual DOM verification at all 3 viewport widths, before filters hide cards.
+        verify(await page.locator('article .instagram-share-btn, article .social-share-btn').count()===0,
+          label+' removed product share controls should be absent');
         for(const id of [
           'nyan-buildup','the-hollow-winds','fun-pair',
           'fun-dynamics-pack','the-resonant-forge','basic-filter-pack',
@@ -153,13 +155,6 @@ try {
           'fun-ott','the-deep-roots','fun-clip-distortion','fun-waveshaper','fun-meq'
         ]){
           const card=page.locator('article#'+id);
-          const expected='https://funtasiaaudio.github.io/catalog/zh-cn/#'+id;
-          const nativeCopy=await card.locator('.instagram-share-btn').getAttribute('data-share-url');
-          verify(nativeCopy===expected,label+' '+id+' Instagram share should return to zh-CN');
-          const rawIntent=await card.locator('.social-share-btn').getAttribute('href');
-          const intent=new URL(rawIntent);
-          verify(intent.searchParams.get('url')===expected,
-            label+' '+id+' X share should return to zh-CN');
           verify((await card.locator('a[href*="/releases/tag/"]').first().getAttribute('href'))?.includes('/releases/tag/'),
             label+' '+id+' product title/notes link should lead to its official published release');
         }
@@ -168,12 +163,9 @@ try {
           ['FUN Volume Shaper','v1.1.0']
         ]){
           const product=page.locator('article.card[data-product-name="'+name+'"]');
-          const share=await product.locator('.social-share-btn').getAttribute('href');
           const release=(await product.locator('a[href*="/releases/tag/"]').first().getAttribute('href'));
-          verify(new URL(share).searchParams.get('url')===release&&release.endsWith('/'+expectedTag),
-            label+' '+name+' X shares an outdated release instead of '+expectedTag);
-          verify((await product.locator('.instagram-share-btn').getAttribute('data-share-url'))===release,
-            label+' '+name+' Instagram and X share destinations disagree');
+          verify(release?.endsWith('/'+expectedTag),
+            label+' '+name+' links to an outdated release instead of '+expectedTag);
         }
 
         const enManualLinks=page.locator('article.card a[href$="_EN.pdf"]');

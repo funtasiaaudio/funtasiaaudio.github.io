@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Ernesta Pyeongyeong](https://funtasiaaudio.github.io/catalog/en/ernesta-pyeongyeong.html): Free Korean stone chime library for Fantasia with 15 patches, 624 sample zones and 48 recorded strikes; requires Fantasia.
+
 - [Adelina Taepyeongso](https://funtasiaaudio.github.io/catalog/en/adelina-taepyeongso.html): Fantasia instrument library; requires Fantasia.
 
 - [Elysia Concertina](https://funtasiaaudio.github.io/catalog/en/elysia-concertina.html): Free Anglo concertina library with 41 recorded root notes, 5 patches, 205 sample zones and 48 playable keys; requires Fantasia v1.0.0 or later.

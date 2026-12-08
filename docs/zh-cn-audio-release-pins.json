@@ -490,6 +490,15 @@
       "sha256": "b02c90de3cfb9724d0aedbba9ab5dda5fb5b8682db72d49177d83ed7b1c15f72"
     },
     {
+      "name": "Ivelle Geomungo",
+      "repository": "Ivelle-Geomungo",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Ivelle.Geomungo.zip",
+      "bytes": 1020411913,
+      "sha256": "a3ef65f45af347ce45c1827134d1533611473eee8b9752342b03b12e603b330d"
+    },
+    {
       "name": "Lumina Quena",
       "repository": "Lumina-Quena",
       "tag": "v1.0.0",

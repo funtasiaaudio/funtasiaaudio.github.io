@@ -274,3 +274,5 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [DSP measurement and validation methods](https://funtasiaaudio.github.io/research/en/measurement-methods.html): Reporting protocol, not measured product results.
 - [Published validation records — JSON](https://funtasiaaudio.github.io/research/data/validation-records.json): 14 records, 2026-12-02 snapshot, developer-reported.
 - [Published validation records — CSV](https://funtasiaaudio.github.io/research/data/validation-records.csv): Downloadable data from the same official validation table.
+
+- [Lumina Danso](https://funtasiaaudio.github.io/catalog/en/lumina-danso.html): Free Korean bamboo flute library for Fantasia; 14 patches, 85 sample zones, six creative sounds.

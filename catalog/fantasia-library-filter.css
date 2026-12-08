@@ -1,0 +1,14 @@
+/* Scoped Fantasia catalog controls. */
+.fantasia-filter{margin:1rem 0 1.5rem;padding:1rem;border:1px solid currentColor;border-color:rgba(128,128,128,.35);border-radius:12px}
+.fantasia-filter-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:.8rem;align-items:end}
+.fantasia-filter-controls label{display:flex;flex-direction:column;gap:.3rem;font-size:.9rem;min-width:0}
+.fantasia-filter-controls input,.fantasia-filter-controls select,.fantasia-filter-controls button{box-sizing:border-box;min-width:0;width:100%;min-height:42px;padding:.45rem .6rem;font:inherit;color:inherit;background:transparent;border:1px solid rgba(128,128,128,.65);border-radius:6px}
+.fantasia-filter-controls select option{color:CanvasText;background:Canvas}
+.fantasia-filter-controls :focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.fantasia-filter-controls button{cursor:pointer}
+.fantasia-filter-status{margin:.75rem 0 0;font-size:.9rem}
+.library-hub-grid .library-hub-card[hidden]{display:none!important}
+.library-hub-grid.fantasia-list{grid-template-columns:minmax(0,1fr)}
+.fantasia-list .library-hub-card>a:first-child{display:flex;align-items:center;gap:1rem}
+.fantasia-list .library-hub-card>a:first-child img{width:96px;height:96px;object-fit:cover;flex:none}
+@media(max-width:420px){.fantasia-list .library-hub-card>a:first-child img{width:64px;height:64px}}

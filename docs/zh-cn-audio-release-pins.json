@@ -1,8 +1,8 @@
 {
   "schema": "funtasia-audio-catalog-release-pins-v1",
-  "verifiedOn": "2026-12-04",
+  "verifiedOn": "2026-12-08",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02. Added Elysia Music Box v1.0.0 from official release asset metadata on 2026-12-02. Added Voleria Nordic Strings v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Miore Psaltery v1.0.0 from official release metadata on 2026-12-02. Added Ivel Zither v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Luciela Kantele v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Ivel Persian Tar v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Lumina Native Flutes v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Orphina Tabla v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Arcia Nyckelharpa v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria Bhangra Beats v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Celesta v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Concertina v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Harmonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Miore Glass Armonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria African Percussion v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Gayageum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Lumina Daegeum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Yanggeum v1.0.0 using official release metadata on 2026-12-08; unchanged pins retained.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02. Added Elysia Music Box v1.0.0 from official release asset metadata on 2026-12-02. Added Voleria Nordic Strings v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Miore Psaltery v1.0.0 from official release metadata on 2026-12-02. Added Ivel Zither v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Luciela Kantele v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Ivel Persian Tar v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Lumina Native Flutes v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Orphina Tabla v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Arcia Nyckelharpa v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria Bhangra Beats v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Celesta v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Concertina v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Harmonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Miore Glass Armonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria African Percussion v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Gayageum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Lumina Daegeum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Yanggeum v1.0.0 using official release metadata on 2026-12-08; unchanged pins retained. Added Teresia Regal v1.0.0 three split assets from official GitHub release metadata on 2026-12-08.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -765,6 +765,27 @@
       "asset": "Teresia.Church.Organ.zip",
       "bytes": 507279960,
       "sha256": "075d7f486b4055d8a3a419dbf160f19bab33a08a3307e08ce7a262070700cf5e"
+    },
+    {
+      "name": "Teresia Regal",
+      "repository": "Teresia-Regal",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Teresia.Regal.zip.001",
+      "bytes": 1992294400,
+      "sha256": "9050e53ce0b395c258ba755ec1e7b7edb202b33b384ccdc22a3feeace5a8b620",
+      "additionalAssets": [
+        {
+          "asset": "Teresia.Regal.zip.002",
+          "bytes": 1992294400,
+          "sha256": "ceada2295cec7cb70889aac3e1678a30fd61e1521ed62097e94d546855e813cb"
+        },
+        {
+          "asset": "Teresia.Regal.zip.003",
+          "bytes": 785121950,
+          "sha256": "2648732ae7f418f1ef82fd68adcb523f193ca22652fefb1fec6a2f1b4d656f6e"
+        }
+      ]
     },
     {
       "name": "Amalie Đàn Tranh",

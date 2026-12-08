@@ -664,7 +664,7 @@ $('academyLanguage').addEventListener('change',uxLabLocale);uxLabLocale();
  $('studyZoom').addEventListener('change',()=>{for(const z of zooms)if(z)z.value=$('studyZoom').value;});
  const quick=$('uxQuickReading');
  const filter=$('uxStudyFilters').querySelector('select');
- const update=()=>{quick.hidden=filter.value!=='all'||$('studySearch').value.trim()!=='';};
+ const update=()=>{quick.hidden=filter.value!=='all';};
  filter.addEventListener('change',update);$('studySearch').addEventListener('input',update);
  new MutationObserver(update).observe($('studyLinks'),{childList:true});update();
 }

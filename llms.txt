@@ -276,3 +276,5 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Published validation records — CSV](https://funtasiaaudio.github.io/research/data/validation-records.csv): Downloadable data from the same official validation table.
 
 - [Lumina Danso](https://funtasiaaudio.github.io/catalog/en/lumina-danso.html): Free Korean bamboo flute library for Fantasia; 14 patches, 85 sample zones, six creative sounds.
+
+- [Lumina Sogeum](https://funtasiaaudio.github.io/catalog/en/lumina-sogeum.html): Free Korean bamboo flute library for Fantasia; 18 patches, 205 sample zones, six creative sounds.

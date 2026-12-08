@@ -614,6 +614,15 @@
       "sha256": "3716ab2304d302319b6a8b29c8795071e13f5050871f64ffea5d43b859c2c8b7"
     },
     {
+      "name": "Lisetta Ajaeng",
+      "repository": "Lisetta-Ajaeng",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Lisetta.Ajaeng.v1.0.0.zip",
+      "bytes": 333401291,
+      "sha256": "70bcf145b2cf9d3da8f3fcb1be2b7d6ca862d7e2debec63cbd1580fa8ee77dc2"
+    },
+    {
       "name": "Luciela Celesta",
       "repository": "Luciela-Celesta",
       "tag": "v1.0.0",

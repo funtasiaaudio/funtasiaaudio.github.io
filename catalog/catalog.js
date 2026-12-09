@@ -161,14 +161,16 @@ categoryBar?.after(genreBar,priceBar);
 let active='all',activeGenre='all',activePrice='all';
 function renderGenres(){
  genreBar.replaceChildren();
- const keys=active==='effect'?effectGenres:active==='instrument'?instrumentGenres:[];
+ const lib=window.FUN_LIBRARY_FAMILIES;
+ const keys=active==='effect'?effectGenres:active==='instrument'?instrumentGenres:active==='library'&&lib?lib.keys:[];
+ genreBar.setAttribute('aria-label',active==='library'&&lib?lib.title:tr.genre);
  genreBar.hidden=keys.length===0;
  if(!keys.length)return;
  for(const [i,key] of ['all',...keys].entries()){
   const button=document.createElement('button');button.type='button';button.className='filter-btn';button.dataset.genreFilter=key;
-  button.textContent=i===0?tr.all:(active==='effect'?tr.effects:tr.instruments)[i-1];
+  button.textContent=active==='library'&&lib?lib.labels[i]:i===0?tr.all:(active==='effect'?tr.effects:tr.instruments)[i-1];
   button.setAttribute('aria-pressed',String(key===activeGenre));
-  button.addEventListener('click',()=>{activeGenre=key;renderGenres();filter();});
+  button.addEventListener('click',()=>{activeGenre=key;for(const b of genreBar.children)b.setAttribute('aria-pressed',String(b===button));filter();});
   genreBar.append(button);
  }
 }
@@ -177,7 +179,7 @@ function filter(){
  for(const c of cards){
   const visible=c.dataset.productName.toLocaleLowerCase().includes(q)
    &&(active==='all'?c.dataset.category!=='library':c.dataset.category===active)
-   &&(activeGenre==='all'||c.dataset.genre===activeGenre)
+   &&(activeGenre==='all'||(active==='library'?window.FUN_LIBRARY_FAMILIES?.matches(c.dataset.productKey||c.id,activeGenre):c.dataset.genre===activeGenre))
    &&(activePrice==='all'||c.dataset.pricing===activePrice);
   c.hidden=!visible;if(visible)n++;
  }

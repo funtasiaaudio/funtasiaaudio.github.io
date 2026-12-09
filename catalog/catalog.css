@@ -145,3 +145,7 @@ html{scroll-behavior:smooth}
 .catalog-community-link:hover{background:#4752c4;border-color:#4752c4;color:#fff}
 .catalog-community-actions span{font-size:.8rem;color:var(--muted)}
 @media(max-width:680px){.catalog-community{padding:10px 12px}.catalog-community-link{min-height:44px}}
+
+/* Fantasia instrument family controls; existing catalog theme and button styling. */
+.genre-filters[hidden],.library-hub-card[hidden],.library-family-empty[hidden]{display:none!important}
+.library-family-controls{margin:1rem 0 1.5rem}.library-family-controls .filters{margin:.75rem 0}.library-family-search{width:min(100%,420px);box-sizing:border-box;padding:.7rem .85rem;border:1px solid var(--line);border-radius:2px;background:var(--panel);color:var(--ivory);font:inherit}.library-family-count,.library-family-empty{color:var(--muted);font-size:.9rem}.library-family-controls button:focus-visible,.library-family-search:focus-visible{outline:2px solid var(--light);outline-offset:3px}

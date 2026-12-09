@@ -1,0 +1,5 @@
+import assert from "node:assert/strict";
+import {validateTurns,templateTurns} from "./core.mjs";
+import {founderDraft,founderPost} from "./founder.mjs";
+const id="founder-00000000-0000-4000-8000-000000000001",date="2026-12-09T00:00:00Z",x={text:{ja:"今日は作曲した。",en:"I composed today."},memoryAllowed:false,replyProvider:"template",replies:templateTurns("daily","haruka")};
+const d=founderDraft(x,id,date,validateTurns),p=founderPost(d,date,validateTurns);assert.equal(p.kind,"human");assert.equal(p.author,"founder");assert.deepEqual(p.text,x.text);assert.equal(p.replies.length,2);assert.equal(p.memoryAllowed,false);assert.throws(()=>founderDraft({...x,memoryAllowed:"true"},id,date,validateTurns));assert.throws(()=>founderDraft({...x,replies:x.replies.slice().reverse()},id,date,validateTurns));assert.throws(()=>founderDraft({...x,replyProvider:"none"},id,date,validateTurns));assert.equal(founderDraft({...x,replyProvider:"none",replies:[]},id,date,validateTurns).turns.length,0);console.log("Founder checks passed");

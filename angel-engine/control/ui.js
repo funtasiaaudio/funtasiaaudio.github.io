@@ -10,6 +10,7 @@ async function api(path,data){
 function status(s){$("status").textContent=s}
 function buttons(){
  for(const id of controls)$(id).disabled=busy||!ready;
+ $("reload").disabled=busy;
  $("generate").disabled=busy||!ready||!!active||($("provider").value==="gemini"&&!geminiReady);
  $("memory").disabled=busy||!ready||$("provider").value!=="gemini"||!geminiReady;
  $("save").disabled=busy||!active||!dirty;$("approve").disabled=busy||!active||dirty;$("discard").disabled=busy||!active;

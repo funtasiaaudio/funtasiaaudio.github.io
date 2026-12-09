@@ -1,4 +1,4 @@
-# Angel Engine v0.9.0 Release Candidate — operator-side CLI
+# Angel Engine v1.0.0 Release Candidate 1 — operator-side CLI
 Node.js 20+; standard library only. Run from local checkout. Never put API keys or pending drafts in this public repository. No automated scheduling or publication yet. The default safe test mode is template, no API calls.
 
 ```powershell
@@ -86,3 +86,14 @@ The file private-draft-workflow.example.yml is an INSTALLATION TEMPLATE, not an 
 ### RC tests
 
 The read-only Angel Channel QA workflow checks syntax, existing fixture tests, RSS consistency and the publication queue. No real API calls, publishing or secrets in QA. A live Pages deployment, private runner configuration, Gemini request and Windows/browser integration still require acceptance.
+
+## Release acceptance v1.0.0 RC1
+The public timeline, local operator tools and optional cloud workflows are separate. The release candidate retains the v0.9.0 feed, RSS and queue formats. Public-site deployment does not enable paid services, background generation or publication. Do not label the release final until the current PR checks pass and the deployed page is verified. The browser QA uses isolated copies, fixture news responses and no Gemini credentials. It does not prove live release API availability or provider billing status.
+
+### First launch
+1. Obtain the reviewed source branch locally. Install a supported Node.js LTS (Node 24 recommended; no runtime npm package required).
+2. Run `node angel-engine/control/server.mjs` and open the URL printed in the terminal. Generate in TEMPLATE mode, review, edit and approve locally. Regenerate RSS and review the git diff before any public commit.
+3. Optional cloud generation: create the private repository and set its variables and secrets as described above. Leave both cloud opt-ins OFF until free allowances are verified. Never send credentials in chat or commit them.
+4. Before enabling publication, verify Pages source/build behavior, scoped token, branch rules, and a harmless approved test entry. Keep the emergency stop available. No private repository, token or API key has been configured by this PR.
+
+The only existing-site content correction in this release step is three Chinese artwork alt attributes. No product links, prices, files or catalog descriptions changed.

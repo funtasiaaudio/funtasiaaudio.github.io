@@ -13,6 +13,7 @@ function buildMemory(feed,now){
    const seen=new Set([p.id]);for(const r of Array.isArray(p.replies)?p.replies.slice(0,3):[]){if(!r||!validId(r.id)||seen.has(r.id)||!angel(r.author)||!clean(r.text))continue;seen.add(r.id);events.push({id:r.id,postId:p.id,author:r.author,category:p.category,published:p.published,text:{ja:r.text.ja,en:r.text.en}})}
   }else if(p.kind==="human"&&p.author==="founder"&&p.memoryAllowed===true&&p.category==="daily"){
    events.push({id:p.id,postId:p.id,author:"founder",category:p.category,published:p.published,text:{ja:p.text.ja,en:p.text.en}});
+   const seen=new Set([p.id]);for(const r of Array.isArray(p.replies)?p.replies.slice(0,3):[]){if(!r||!validId(r.id)||seen.has(r.id)||!angel(r.author)||!clean(r.text))continue;seen.add(r.id);events.push({id:r.id,postId:p.id,author:r.author,category:p.category,published:p.published,text:{ja:r.text.ja,en:r.text.en}})}
   }
  }
  events.sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)||a.postId.localeCompare(b.postId)||a.id.localeCompare(b.id));

@@ -1,0 +1,45 @@
+name: Angel Channel approved publication
+on:
+  schedule:
+    - cron: '7 23,3,13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: angel-approved-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'funtasiaaudio/funtasiaaudio.github.io' && github.ref == 'refs/heads/main' && vars.ANGEL_CLOUD_PUBLISH_ENABLED == 'YES'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Prepare one approved post
+        env:
+          ANGEL_CLOUD_PUBLISH_ENABLED: 'YES'
+        run: |
+          set -eu
+          node angel-engine/publish-test.mjs
+          node angel-engine/publish.mjs run
+          node angel-engine/build-rss.mjs --check
+          node angel-engine/publish.mjs check
+      - name: Commit and publish only approved data
+        env:
+          ANGEL_PUBLISH_TOKEN: ${{ secrets.ANGEL_PUBLISH_TOKEN }}
+        run: |
+          set -eu
+          if git diff --quiet; then exit 0; fi
+          test -n "$ANGEL_PUBLISH_TOKEN" || { echo "Publishing token not configured"; exit 1; }
+          git add -- angel-engine/approved-queue.json angel-channel/posts.json angel-channel/rss-ja.xml angel-channel/rss-en.xml
+          git diff --quiet || { echo "Unexpected changes"; exit 1; }
+          test -z "$(git ls-files --others --exclude-standard)" || { echo "Unexpected files"; exit 1; }
+          git config user.name "FUNtasia Angel Publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish approved Angel Channel post"
+          auth="$(printf 'x-access-token:%s' "$ANGEL_PUBLISH_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/main

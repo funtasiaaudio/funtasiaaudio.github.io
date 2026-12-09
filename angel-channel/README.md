@@ -1,4 +1,4 @@
-# FUNtasia Angel Channel v0.2.0 Alpha
+# FUNtasia Angel Channel v0.3.0 Alpha
 Static timeline foundation. No paid API, server, database service, analytics or external dependencies. Public release news is fetched automatically by the visitor browser; no scheduled server-side publication yet.
 - Open `/angel-channel/` via an HTTP server (not file://).
 - Edit posts.json through GitHub; every post must have a unique id, author, category, kind, ISO timestamp and ja/en text. Character posts use haruka/yasaharu; human posts require founder; announcements require official/news and a verified HTTPS source. Replies are character posts. Never put private information in this public repo, including in branches.
@@ -9,3 +9,6 @@ Static timeline foundation. No paid API, server, database service, analytics or 
 
 ## Public news v0.2.0
 Three explicitly selected public repositories: FUNtasia-Studio, Fantasia, FUN-Rack. Up to 10 releases each; draft excluded, prerelease labeled. No release body, private data, API token or AI provider. One-hour browser cache, 8-second request timeout, per-source failure isolation and stale fallback, stable ID deduplication. The browser makes public requests to api.github.com, subject to GitHub rate limits. The existing manual timeline remains independent. No background scheduler, committed news archive or production deployment changes. Browser/API live acceptance pending.
+
+## Angel Engine v0.3.0
+Operator-side Node CLI in ../angel-engine/; template and optional Gemini providers, local draft review and explicit hash-confirmed approval. No automatic generation or public posting. See ../angel-engine/README.md. Existing news and public posts unchanged.

@@ -1,4 +1,4 @@
-# Angel Engine v0.4.0 Alpha — operator-side CLI
+# Angel Engine v0.5.0 Alpha — operator-side CLI
 Node.js 20+; standard library only. Run from local checkout. Never put API keys or pending drafts in this public repository. No automated scheduling or publication yet. The default safe test mode is template, no API calls.
 
 ```powershell
@@ -14,7 +14,7 @@ Use a fresh draft filename each time. Review both languages and all factual/priv
 ## Optional Gemini
 Create a dedicated Free project in Google AI Studio, without billing or prepay credits. Verify Free tier and current model availability before use. Set GEMINI_API_KEY privately in the local process environment (do not paste into code or chat). Set ANGEL_FREE_PROJECT_CONFIRMED=YES only after checking the project. Run the same generate command with gemini instead of template. Model gemini-3.5-flash-lite, one text request per invocation; no retries, paid fallback, search tools or private inputs. The flag is an operator attestation, not an API billing-status check. If Free access is unavailable use template mode; do not activate billing. Google may use Free input/output for service improvement. By default only fixed public creative topics and character descriptions are sent; optional public memory is described below. No private founder diary or ChatGPT memory. Output filtering is structural, not proof of truth; manual review is required. No actual Gemini request or browser test has been performed in this change.
 
-Next: operator control center, private workflow runner and opt-in scheduling.
+Next: private workflow runner, opt-in scheduling and additional publishing tools.
 
 ## Persistent Memory v0.4.0
 The durable source is the existing public-format posts.json, not a separate database. Independent Haruka/Yasaharu memories are rebuilt from character posts and replies; founder memory is limited to actual founder daily posts explicitly marked memoryAllowed: true by the operator. Official announcements, future timestamps, invalid content and unmarked founder posts are excluded. No sample founder quote is added. Deletion from the current feed removes future recall, not previous Git history or data already transmitted to a provider.
@@ -26,3 +26,13 @@ node angel-engine/cli.mjs generate template daily yasaharu ../angel-daily-draft.
 ```
 
 Memory inspection is local. To enable Gemini contextual generation, first verify the local feed contains only material already published or explicitly approved for public use and transmission to Google; set ANGEL_PUBLIC_MEMORY_CONFIRMED=YES in the local process environment. Default is OFF; template mode remains offline and deterministic, without contextual generation. This flag is an operator attestation, not automatic verification of public deployment. Per request, at most three entries per angel and two founder entries are selected, matching category first then newest; draft metadata records source IDs for review. The provider receives excerpts as untrusted data, not instructions. Manual approval remains required; source provenance does not guarantee factual or safe model output. Do not mark private information memoryAllowed, and do not store it in this public repository. No automated schedule, real API call or deployment in v0.4.0.
+
+## Angel Control Center v0.5.0
+From a local checkout with Node.js 20+ installed:
+
+```powershell
+node angel-engine/control/test.mjs
+node angel-engine/control/server.mjs
+```
+
+Open the http://127.0.0.1:PORT/ URL printed in the terminal. Choose TEMPLATE, a topic and the first speaker, generate, review Japanese and English, optionally edit and save, then explicitly approve or discard. Approval only updates the local posts.json, using the existing CLI and exact draft hash. Review git diff and commit/push manually. No automatic Git operations, scheduler or public admin endpoints. The static source code may be public, but the operator server listens only on loopback; do not expose its port externally. Host/origin/session token checks protect local API requests, not against other trusted programs or users on the same machine. No extra packages or subscription. Gemini configuration remains environment-only as described above; memory transmission is unchecked by default and requires confirmation. The single pending draft is stored in a temporary directory outside the repository, printed at startup; it is not automatically restored when restarting. Close with Ctrl+C; manually remove obsolete temporary folders when no longer needed. Do not run the standalone CLI or multiple editor instances against the same checkout concurrently. The UI supports character drafts and memory preview; founder post editor, scheduling, durable queue, published post editing and automated publication are not yet implemented.

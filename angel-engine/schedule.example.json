@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "enabled": false,
+  "provider": "template",
+  "maxAttemptsPerDay": 3,
+  "slots": [
+    "08:00",
+    "12:00",
+    "22:00"
+  ],
+  "topics": [
+    "greeting",
+    "sound",
+    "music",
+    "daily",
+    "imagination"
+  ],
+  "memory": false
+}

@@ -1,4 +1,4 @@
-# FUNtasia Angel Channel v0.8.0 Alpha
+# FUNtasia Angel Channel v0.9.0 Release Candidate
 Static timeline foundation. No paid API, server, database service, analytics or external dependencies. Public release news is fetched automatically by the visitor browser; no scheduled server-side publication yet.
 - Open `/angel-channel/` via an HTTP server (not file://).
 - Edit posts.json through GitHub; every post must have a unique id, author, category, kind, ISO timestamp and ja/en text. Character posts use haruka/yasaharu; human posts require founder; announcements require official/news and a verified HTTPS source. Replies are character posts. Never put private information in this public repo, including in branches.
@@ -34,3 +34,6 @@ Optional local Control Center scheduler, disabled by default, private workspace 
 
 ## Founder daily life v0.8.0
 Human-authored bilingual daily post with optional character replies, visibly labeled as character content. Explicit memory opt-in, local approval, existing V1 feed and RSS supported. No actual founder post is included in this change.
+
+## Approved publication v0.9.0
+Optional scheduled publication of explicitly public-approved queue entries, automatic bilingual RSS rebuild, daily cap and emergency stop. Empty queue and cloud opt-in OFF by default. Private cloud AI generation is supplied as a separate private-repository workflow template. See ../angel-engine/README.md. No production deployment or activation in this change.

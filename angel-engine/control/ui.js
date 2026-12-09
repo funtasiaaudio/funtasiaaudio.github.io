@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id),token=document.querySelector('meta[name="angel-token"]').content;
 let active=null,dirty=false,busy=false,ready=false,geminiReady=false,publicPreview=null;
-const controls=["generate","inspect","save","approve","discard","reload","provider","topic","lead","memory","founder-ja","founder-en","founder-reply","founder-memory","founder-create","stage","release-at","public-preview","publish"];
+const controls=["generate","inspect","save","approve","discard","reload","provider","topic","lead","memory","founder-ja","founder-en","founder-reply","founder-memory","founder-create","stage","release-at","public-preview","publish","cloud-file","cloud-import"];
 async function api(path,data){
  const options={headers:{"x-angel-token":token},cache:"no-store"};
  if(data!==undefined){options.method="POST";options.headers["Content-Type"]="application/json";options.body=JSON.stringify(data)}
@@ -15,6 +15,7 @@ function buttons(){
  $("memory").disabled=busy||!ready||$("provider").value!=="gemini"||!geminiReady;
  $("save").disabled=busy||!active||!dirty;$("approve").disabled=busy||!active||dirty;$("discard").disabled=busy||!active;
  $("founder-create").disabled=busy||!ready||!!active||($("founder-reply").value==="gemini"&&!geminiReady);
+ $("cloud-file").disabled=busy||!ready||!!active;$("cloud-import").disabled=busy||!ready||!!active||!$("cloud-file").files.length;
  $("stage").disabled=busy||!active||dirty;$("publish").disabled=busy||!publicPreview;
  $("editor").querySelectorAll("textarea,input").forEach(x=>x.disabled=busy);
 }
@@ -41,6 +42,8 @@ function edited(){return [...$("editor").querySelectorAll(".angel-turn")].map(ro
 async function task(fn){if(busy)return;busy=true;buttons();status("処理中…");try{await fn()}catch(e){status("エラー: "+e.message)}finally{busy=false;buttons()}}
 async function load(){const x=await api("state");geminiReady=x.geminiReady;const old=$("topic").value;$("topic").replaceChildren();for(const [key,t] of Object.entries(x.topics)){const option=document.createElement("option");option.value=key;option.textContent=t.ja;$("topic").append(option)}if(Object.hasOwn(x.topics,old))$("topic").value=old;
  $("provider-status").textContent=geminiReady?"Gemini設定あり（無料契約は管理者確認済みの前提）":"Gemini未設定。TEMPLATEはすぐ使えます。";$("count").textContent="ローカル投稿数："+x.count;ready=true;renderDraft(x.current);status("準備完了")}
+$("cloud-file").addEventListener("change",buttons);
+$("cloud-import").addEventListener("click",()=>{const file=$("cloud-file").files[0];if(!file||active)return;task(async()=>{if(file.size>16000)throw Error("JSONファイルが大きすぎます");const x=await api("import-cloud",{raw:await file.text()});$("cloud-file").value="";renderDraft(x.current);status("クラウド投稿候補を取り込みました。内容を確認・編集してください。")})});
 $("founder-reply").addEventListener("change",buttons);
 $("founder-create").addEventListener("click",()=>{const replyProvider=$("founder-reply").value,confirmSend=replyProvider==="gemini";if(confirmSend&&!confirm("この公開用日記の日本語・英語をGoogle Geminiへ送信しますか？ 無料枠ではサービス改善に利用される場合があります。"))return;task(async()=>{const x=await api("founder",{text:{ja:$("founder-ja").value,en:$("founder-en").value},memoryAllowed:$("founder-memory").checked,replyProvider,confirmSend});renderDraft(x.current);$("founder-ja").value="";$("founder-en").value="";$("founder-memory").checked=false;status("本人投稿候補を作成しました。確認・編集してください。")})});
 $("provider").addEventListener("change",()=>{$("memory").checked=false;buttons()});

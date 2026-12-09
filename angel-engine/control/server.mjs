@@ -6,7 +6,7 @@ import {fileURLToPath} from "node:url";
 import {randomBytes,randomUUID,createHash} from "node:crypto";
 import {execFile} from "node:child_process";
 import {promisify} from "node:util";
-import {topics,validateTurns,makePost,appendPost,templateTurns} from "../core.mjs";
+import {topics,validateTurns,makePost,appendPost,templateTurns,buildDraft} from "../core.mjs";
 import {founderText,founderDraft,founderPost} from "../founder.mjs";
 import {buildMemory,selectMemory} from "../memory.mjs";
 import {checkRequest,checkedOptions,checkEdit} from "./guard.mjs";
@@ -102,7 +102,7 @@ const server=createServer(async(req,res)=>{
   if(!checkRequest(method,host,origin,req.headers["x-angel-token"],expectedHost,token)){send(res,403,{error:"Access denied"});return}
   if(method==="GET"&&path==="/api/scheduler"){send(res,200,scheduler);return}
   if(method==="GET"&&path==="/api/state"){send(res,200,{topics,geminiReady:!!process.env.GEMINI_API_KEY&&process.env.ANGEL_FREE_PROJECT_CONFIRMED==="YES",current:await current(),count:(await readFeed()).posts.length});return}
-  if(method!=="POST"||!["/api/generate","/api/edit","/api/approve","/api/discard","/api/memory","/api/founder","/api/stage","/api/publication-preview","/api/publish"].includes(path)){send(res,404,{error:"Not found"});return}
+  if(method!=="POST"||!["/api/generate","/api/edit","/api/approve","/api/discard","/api/memory","/api/founder","/api/stage","/api/publication-preview","/api/publish","/api/import-cloud"].includes(path)){send(res,404,{error:"Not found"});return}
   if(busy){send(res,409,{error:"Another operation is running"});return}
   busy=true;
   try{
@@ -112,6 +112,17 @@ const server=createServer(async(req,res)=>{
    }else if(path==="/api/publish"){
     if(x.confirm!==true||typeof x.hash!=="string"||!(/^[a-f0-9]{64}$/.test(x.hash)))throw Error("Explicit reviewed publication required");
     send(res,200,await publish(repo,x.hash));
+   }else if(path==="/api/import-cloud"){
+    if(await current())throw Error("Review or discard the existing draft first");
+    if(!x||typeof x.raw!=="string"||Buffer.byteLength(x.raw,"utf8")>16000)throw Error("Invalid or oversized draft file");
+    const incoming=JSON.parse(x.raw);
+    if(!incoming||Object.keys(incoming).sort().join(",")!=="created,id,lead,provider,status,topic,turns,version"||incoming.version!==1||incoming.status!=="pending-review"||!/^angel-[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(incoming.id)||typeof incoming.created!=="string"||Date.parse(incoming.created)>Date.now()+300000)throw Error("Invalid cloud draft metadata");
+    const draft=buildDraft(incoming.turns,incoming.topic,incoming.lead,incoming.id,incoming.created,incoming.provider);
+    const queue=JSON.parse(await readFile(resolve(repo,"angel-engine/approved-queue.json"),"utf8"));
+    if(!Array.isArray(queue.entries))throw Error("Invalid reservation queue");
+    if((await readFeed()).posts.some(p=>p.id===draft.id)||queue.entries.some(e=>e.post.id===draft.id))throw Error("Draft already approved or reserved");
+    await writeFile(draftPath,JSON.stringify(draft,null,2)+"\n",{flag:"wx",mode:0o600});
+    send(res,200,{current:await current()});
    }else if(path==="/api/generate"){
     if(await current())throw Error("Review or discard the existing draft first");
     const opt=checkedOptions(x,topics);

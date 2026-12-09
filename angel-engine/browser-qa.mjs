@@ -43,5 +43,11 @@ try{
  await page.locator("#edit-founder-memory").check();await page.locator("#save").click();await page.locator("#approve:enabled").waitFor();await page.locator("#approve").click();await page.locator("#founder-create:enabled").waitFor();
  const feed=JSON.parse(await readFile(resolve(copy,"angel-channel/posts.json"),"utf8"));assert.equal(feed.posts[0].author,"founder");assert.equal(feed.posts[0].memoryAllowed,true);assert.equal(feed.posts[0].replies.length,2);
  await page.locator("#inspect").click();await page.locator("#memory-panel").waitFor();assert.ok((await page.locator("#memory-view").innerText()).includes("Test diary"));
- assert.deepEqual(errors,[]);await page.close();console.log("Control Center browser generate/edit/discard/founder/approve/memory PASS");
+ const draft={version:1,status:"pending-review",provider:"template",created:new Date().toISOString(),topic:"music",id:"angel-12345678-1234-4234-8234-123456789abc",lead:"haruka",turns:[{author:"haruka",ja:"クラウド試験",en:"Cloud test"},{author:"yasaharu",ja:"ばぶ〜",en:"Babu"}]};
+ await page.locator("#cloud-file").setInputFiles({name:"angel-draft.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(draft))});
+ await page.locator("#cloud-import").click();await page.locator(".angel-turn textarea").first().waitFor();
+ assert.equal(await page.locator(".angel-turn textarea").first().inputValue(),"クラウド試験");
+ assert.equal(await page.locator("#cloud-import").isDisabled(),true);
+ await page.locator("#discard").click();await page.locator("#generate:enabled").waitFor();
+ assert.deepEqual(errors,[]);await page.close();console.log("Control Center browser generate/edit/discard/founder/approve/memory/cloud import PASS");
 }finally{if(browser)await browser.close();if(child&&child.exitCode===null){const done=once(child,"exit");child.kill("SIGTERM");await Promise.race([done,new Promise(r=>setTimeout(r,3000))]);if(child.exitCode===null&&child.signalCode===null)child.kill("SIGKILL")}server.close();await rm(temp,{recursive:true,force:true})}

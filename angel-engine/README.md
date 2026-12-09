@@ -1,4 +1,4 @@
-# Angel Engine v0.5.0 Alpha — operator-side CLI
+# Angel Engine v0.6.0 Alpha — operator-side CLI
 Node.js 20+; standard library only. Run from local checkout. Never put API keys or pending drafts in this public repository. No automated scheduling or publication yet. The default safe test mode is template, no API calls.
 
 ```powershell
@@ -36,3 +36,6 @@ node angel-engine/control/server.mjs
 ```
 
 Open the http://127.0.0.1:PORT/ URL printed in the terminal. Choose TEMPLATE, a topic and the first speaker, generate, review Japanese and English, optionally edit and save, then explicitly approve or discard. Approval only updates the local posts.json, using the existing CLI and exact draft hash. Review git diff and commit/push manually. No automatic Git operations, scheduler or public admin endpoints. The static source code may be public, but the operator server listens only on loopback; do not expose its port externally. Host/origin/session token checks protect local API requests, not against other trusted programs or users on the same machine. No extra packages or subscription. Gemini configuration remains environment-only as described above; memory transmission is unchecked by default and requires confirmation. The single pending draft is stored in a temporary directory outside the repository, printed at startup; it is not automatically restored when restarting. Close with Ctrl+C; manually remove obsolete temporary folders when no longer needed. Do not run the standalone CLI or multiple editor instances against the same checkout concurrently. The UI supports character drafts and memory preview; founder post editor, scheduling, durable queue, published post editing and automated publication are not yet implemented.
+
+## RSS v0.6.0
+Run node angel-engine/rss-test.mjs for the RSS test fixture. After local approval, regenerate both feeds using node angel-engine/build-rss.mjs and check using node angel-engine/build-rss.mjs --check before manually committing posts.json and rss-ja.xml/rss-en.xml together. No automatic deployment, no external feed service, no new API quota. The generator only reads the static approved-format feed; it does not fetch the visitor-side news. Do not run multiple editors/generators concurrently.

@@ -1,8 +1,8 @@
 {
   "schema": "funtasia-audio-catalog-release-pins-v1",
-  "verifiedOn": "2026-12-08",
+  "verifiedOn": "2026-12-09",
   "source": "Official GitHub Releases REST API asset metadata",
-  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02. Added Elysia Music Box v1.0.0 from official release asset metadata on 2026-12-02. Added Voleria Nordic Strings v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Miore Psaltery v1.0.0 from official release metadata on 2026-12-02. Added Ivel Zither v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Luciela Kantele v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Ivel Persian Tar v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Lumina Native Flutes v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Orphina Tabla v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Arcia Nyckelharpa v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria Bhangra Beats v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Celesta v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Concertina v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Harmonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Miore Glass Armonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria African Percussion v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Gayageum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Lumina Daegeum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Yanggeum v1.0.0 using official release metadata on 2026-12-08; unchanged pins retained. Added Teresia Regal v1.0.0 three split assets from official GitHub release metadata on 2026-12-08. Added Lumina Danso, Lumina Sogeum, Valeria Tungso and Arcia Hun v1.0.0; official ZIP bytes measured and SHA-256 digests independently matched on 2026-12-08.",
+  "notes": "Pins match the staged site's published release links; not necessarily each repository's latest release. FUN Room official tag is v1,1,8 (URL-encoded v1%2C1%2C8). Updated 12 new/changed asset metadata records against official GitHub Releases on 2026-11-29; unchanged pins retained. Added eight Mireille Electric Bass split assets from official release metadata on 2026-11-30. Added Miore Glass Harp and previously unpinned Noela Acoustic Drums assets from official release metadata on 2026-12-01. Synchronized the existing Fantasia v1.1.3 card with its official release metadata on 2026-12-01. Added Elysia Accordion v1.0.0 from official release metadata on 2026-12-01. Added Amalie Handpan v1.0.0 from official release asset metadata on 2026-12-01. Added Rizetta Dark Percussion v1.0.0 from official release asset metadata on 2026-12-02. Added Laviera Epic Percussion v1.0.0 using official GitHub asset metadata. Added Orphina Hurdy Gurdy v1.0.0 from official release asset metadata on 2026-12-02. Added Ernesta Choir v1.0.0 from official release metadata on 2026-12-02. Added Ernesta Sacred Winds v1.0.0 four split assets from official release metadata on 2026-12-02. Added Ivel Celtic Percussion v1.0.0 from official release metadata on 2026-12-02. Added Elysia Music Box v1.0.0 from official release asset metadata on 2026-12-02. Added Voleria Nordic Strings v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Miore Psaltery v1.0.0 from official release metadata on 2026-12-02. Added Ivel Zither v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Luciela Kantele v1.0.0 from official GitHub release asset metadata on 2026-12-02. Added Ivel Persian Tar v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Lumina Native Flutes v1.0.0 from official GitHub release asset metadata on 2026-12-03. Added Orphina Tabla v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Arcia Nyckelharpa v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria Bhangra Beats v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Celesta v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Concertina v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Elysia Harmonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Miore Glass Armonica v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Soleria African Percussion v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Gayageum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Lumina Daegeum v1.0.0 from official GitHub release asset metadata on 2026-12-04. Added Luciela Yanggeum v1.0.0 using official release metadata on 2026-12-08; unchanged pins retained. Added Teresia Regal v1.0.0 three split assets from official GitHub release metadata on 2026-12-08. Added Lumina Danso, Lumina Sogeum, Valeria Tungso and Arcia Hun v1.0.0; official ZIP bytes measured and SHA-256 digests independently matched on 2026-12-08. Added Noela Janggu, Adelina Taepyeongso, Neveria Pyeonjong, Noela Samulnori and Ernesta Pyeongyeong v1.0.0; measured ZIP bytes and independently matched official SHA-256 digests on 2026-12-09.",
   "products": [
     {
       "name": "Leonia Brass",
@@ -48,6 +48,51 @@
       "asset": "Lumina.Sogeum.zip",
       "bytes": 213459117,
       "sha256": "3585d971ba5ec494405f0ecc7ca6f99d806dc93cf7eb0b1d97d9b6da6506d9ed"
+    },
+    {
+      "name": "Noela Janggu",
+      "repository": "Noela-Janggu",
+      "tag": "v1.0.0",
+      "asset": "Noela.Janggu.zip",
+      "version": "v1.0.0",
+      "bytes": 180224185,
+      "sha256": "6168efdc2c9c8f7288f0da7768278ea9ea8b9bfee88580e81c14af103841f10a"
+    },
+    {
+      "name": "Adelina Taepyeongso",
+      "repository": "Adelina-Taepyeongso",
+      "tag": "v1.0.0",
+      "asset": "Adelina.Taepyeongso.zip",
+      "version": "v1.0.0",
+      "bytes": 252251116,
+      "sha256": "bb25effa1cb7ff613cfdae9bc2fac8648a653a7856b65164b7fe062f6f5c78ba"
+    },
+    {
+      "name": "Neveria Pyeonjong",
+      "repository": "Neveria-Pyeonjong",
+      "tag": "v1.0.0",
+      "asset": "Neveria_Pyeonjong.zip",
+      "version": "v1.0.0",
+      "bytes": 480856628,
+      "sha256": "629604fe63e8b69013bffc941166f22a7ad011bcfa8d784e120d7ec847388f35"
+    },
+    {
+      "name": "Noela Samulnori",
+      "repository": "Noela-Samulnori",
+      "tag": "v1.0.0",
+      "asset": "Noela_Samulnori.zip",
+      "version": "v1.0.0",
+      "bytes": 673265552,
+      "sha256": "8578972bba1698782af16143c2c634e6e2ca94506c5d647941ede0993898a6ff"
+    },
+    {
+      "name": "Ernesta Pyeongyeong",
+      "repository": "Ernesta-Pyeongyeong",
+      "tag": "v1.0.0",
+      "asset": "Ernesta.Pyeongyeong.zip",
+      "version": "v1.0.0",
+      "bytes": 707164982,
+      "sha256": "33ea0d84fe3d47ac2c368aacbf5278903ea32778e8ec380e0200eb9cc8502b0b"
     },
     {
       "name": "Valeria Tungso",

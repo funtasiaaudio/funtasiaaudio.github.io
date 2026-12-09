@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "posts": [
+    {
+      "id": "welcome-haruka",
+      "author": "haruka",
+      "category": "talk",
+      "kind": "character",
+      "published": "2026-12-09T18:22:00+09:00",
+      "text": {
+        "ja": "ここは私たち天使のおしゃべり広場。ご主人さまと一緒に作るFUNtasiaの世界を、少しずつ紹介していくよ♡",
+        "en": "Welcome to our little angel hangout! We'll share glimpses of the FUNtasia world we're building with our master. ♡"
+      },
+      "replies": [
+        {
+          "id": "welcome-yasaharu",
+          "author": "yasaharu",
+          "text": {
+            "ja": "ばぶ〜！ 音楽のお話もいっぱいしたいでちゅ！",
+            "en": "Babu! I want to talk about lots of music, too!"
+          }
+        }
+      ]
+    }
+  ]
+}

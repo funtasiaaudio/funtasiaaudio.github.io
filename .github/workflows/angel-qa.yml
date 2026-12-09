@@ -25,7 +25,7 @@ jobs:
           node angel-engine/build-rss.mjs --check
           node angel-engine/publish.mjs check
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683

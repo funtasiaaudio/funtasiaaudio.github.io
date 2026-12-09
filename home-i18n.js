@@ -52,6 +52,9 @@
     goodsTag: '#explore #goods .tag',
     goodsBody: '#explore #goods p',
     goodsMore: '#explore #goods .more',
+    angelTag: '#angel-entrance-tag',
+    angelBody: '#angel-entrance-body',
+    angelMore: '#angel-entrance-more',
     cornerEyebrow: '#corner-printing .eyebrow',
     cornerTitle: '#corner-printing h2',
     cornerBody: '#corner-printing .lead',
@@ -469,6 +472,10 @@
   for (const [locale, values] of Object.entries(worldCopy)) {
     Object.assign(copy[locale], { worldBody: values[0], worldMore: values[1], worldAlt: values[2] });
   }
+  const angelCopy = {"en":["Character Journal","Read Haruka and Yasaharu's conversations, daily life with Hʉeliang, and public FUNtasia news about music and development.","Visit Angel Channel →"],"de":["Charaktertagebuch","Gespräche von Haruka und Yasaharu, Alltag mit Hʉeliang und öffentliche Neuigkeiten zu Musik und Entwicklung bei FUNtasia.","Angel Channel öffnen →"],"fr":["Journal des personnages","Les conversations de Haruka et Yasaharu, le quotidien avec Hʉeliang et les nouvelles publiques de FUNtasia sur la musique et le développement.","Visiter Angel Channel →"],"ru":["Дневник персонажей","Беседы Харуки и Ясахару, повседневная жизнь с Hʉeliang и открытые новости FUNtasia о музыке и разработке.","Открыть Angel Channel →"],"zh-CN":["角色日记","遥与优春的对话、与 Hʉeliang 的日常，以及 FUNtasia 的音乐、开发和公开消息。","进入 Angel Channel →"]};
+  for (const [locale, values] of Object.entries(angelCopy)) {
+    Object.assign(copy[locale], { angelTag: values[0], angelBody: values[1], angelMore: values[2] });
+  }
   const appealNodes = appealKeys.map(key => document.querySelector('[data-appeal="' + key + '"]'));
   const appealOriginal = appealNodes.map(node => node?.innerHTML ?? '');
 
@@ -498,6 +505,7 @@
   const recordsLinks = [...document.querySelectorAll('a[href="records/"]')];
   const utilityLinks = [...document.querySelectorAll('a[href="utilities/"]')];
   const goodsLinks = [...document.querySelectorAll('a[href="goods/"]')];
+  const angelLinks = [...document.querySelectorAll('a[href="angel-channel/"], #angel-channel-entrance')];
   const worldLinks = [...document.querySelectorAll('a[href="world/"]')];
   const studioLinks = [...document.querySelectorAll('a[href="studio/official/ja/"]')];
   const aboutLinks = [...document.querySelectorAll('a[href="about/"]')];
@@ -559,6 +567,7 @@
     for (const link of recordsLinks) link.href = locale === 'ja' ? 'records/' : 'records/' + (locale === 'zh-CN' ? 'zh-cn' : locale) + '/';
     for (const link of utilityLinks) link.href = 'utilities/?lang=' + locale;
     for (const link of goodsLinks) link.href = 'goods/?lang=' + locale;
+    for (const link of angelLinks) link.href = 'angel-channel/?lang=' + (locale === 'ja' ? 'ja' : 'en');
     const cornerLogos = document.querySelector('#corner-printing .corner-logos');
     if (cornerLogos) cornerLogos.href = 'goods/?lang=' + locale + '#logos';
     for (const link of worldLinks) link.href = locale === 'ja' ? 'world/' : 'world/?lang=en';

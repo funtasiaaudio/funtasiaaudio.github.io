@@ -74,6 +74,22 @@ try{
  assert.equal((await read("angel-engine/approved-queue.json")).entries.length,1);
  assert.equal((await api("state")).data.current,null);
  assert.equal((await api("publish",{confirm:false,hash:"0".repeat(64)})).status,400);
+ const importPath=resolve(work,"cloud-draft.json");
+ await cmd("angel-engine/cli.mjs","generate","template","greeting","yasaharu",importPath);
+ const importRaw=await readFile(importPath,"utf8");
+ assert.equal((await api("import-cloud",{raw:"bad"})).status,400);
+ assert.equal((await api("import-cloud",{raw:"x".repeat(16001)})).status,400);
+ assert.equal((await api("import-cloud",{raw:JSON.stringify({...JSON.parse(importRaw),status:"approved"})})).status,400);
+ assert.equal((await api("import-cloud",{raw:JSON.stringify({...JSON.parse(importRaw),extra:"private"})})).status,400);
+ assert.equal((await api("import-cloud",{raw})).status,400); // previously approved
+ assert.equal((await api("import-cloud",{raw:JSON.stringify(reserved.data.current.draft)})).status,400); // reserved
+ const imported=await api("import-cloud",{raw:importRaw});
+ assert.equal(imported.status,200);assert.equal(imported.data.current.draft.id,JSON.parse(importRaw).id);
+ assert.equal((await api("import-cloud",{raw:importRaw})).status,400); // pending draft protected
+ assert.equal((await read("angel-channel/posts.json")).posts.length,3);
+ assert.equal((await api("approve",{hash:imported.data.current.hash,confirm:true})).status,200);
+ assert.equal((await api("import-cloud",{raw:importRaw})).status,400); // re-import rejected
+ console.log("Cloud draft import HTTP guards and approval PASS");
  assert.equal((await api("scheduler")).status,200);
  await cmd("angel-engine/build-rss.mjs");await cmd("angel-engine/build-rss.mjs","--check");
  console.log("Angel Engine isolated CLI, publisher, loopback HTTP, founder, memory and RSS integration passed");

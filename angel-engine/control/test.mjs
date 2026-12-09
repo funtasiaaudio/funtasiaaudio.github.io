@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import {checkRequest,checkedOptions,checkEdit} from "./guard.mjs";
+const host="127.0.0.1:4321",token="token",topics={music:{}};
+assert.ok(checkRequest("GET",host,null,token,host,token));
+assert.ok(checkRequest("POST",host,"http://"+host,token,host,token));
+for(const [method,h,origin,t] of [["POST",host,"https://evil.example",token],["POST",host,null,token],["GET","evil.example",null,token],["GET",host,null,"bad"],["PUT",host,"http://"+host,token]])assert.equal(checkRequest(method,h,origin,t,host,token),false);
+assert.equal(checkedOptions({provider:"template",topic:"music",lead:"haruka",memory:false},topics).topic,"music");
+for(const x of [{provider:"template",topic:"music",lead:"haruka",memory:true},{provider:"paid",topic:"music",lead:"haruka",memory:false},{provider:"template",topic:"../x",lead:"haruka",memory:false},{provider:"gemini",topic:"music",lead:"founder",memory:false}])assert.throws(()=>checkedOptions(x,topics));
+assert.throws(()=>checkEdit({hash:"old",turns:[]},"new"));assert.deepEqual(checkEdit({hash:"new",turns:[]},"new"),[]);
+console.log("Control Center guard checks passed");

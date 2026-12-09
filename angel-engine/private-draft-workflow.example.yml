@@ -1,0 +1,51 @@
+# Copy ONLY to a dedicated PRIVATE repository's .github/workflows/angel-draft.yml.
+name: Private Angel draft generation
+on:
+  schedule:
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: angel-private-draft
+  cancel-in-progress: false
+jobs:
+  draft:
+    if: github.event.repository.private == true && vars.ANGEL_PRIVATE_GENERATION_ENABLED == 'YES' && vars.ANGEL_FREE_BUDGET_CONFIRMED == 'YES'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify source pin
+        env:
+          SOURCE_SHA: ${{ vars.ANGEL_SOURCE_SHA }}
+        run: |
+          set -eu
+          [[ "$SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]]
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: funtasiaaudio/funtasiaaudio.github.io
+          ref: ${{ vars.ANGEL_SOURCE_SHA }}
+          persist-credentials: false
+          path: source
+      - name: Generate one private draft
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANGEL_FREE_PROJECT_CONFIRMED: ${{ vars.ANGEL_FREE_PROJECT_CONFIRMED }}
+          ANGEL_PUBLIC_MEMORY_CONFIRMED: 'NO'
+          PROVIDER: ${{ vars.ANGEL_PROVIDER }}
+        run: |
+          set -eu
+          provider="${PROVIDER:-template}"
+          case "$provider" in template|gemini) ;; *) exit 1 ;; esac
+          topics=(greeting sound music daily imagination)
+          day="$(TZ=Asia/Tokyo date +%j)"
+          n=$((10#$day))
+          topic="${topics[$((n % 5))]}"
+          if (( n % 2 == 0 )); then lead=haruka; else lead=yasaharu; fi
+          node source/angel-engine/cli.mjs generate "$provider" "$topic" "$lead" "$RUNNER_TEMP/angel-draft.json"
+      - uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        with:
+          name: angel-private-draft
+          path: ${{ runner.temp }}/angel-draft.json
+          if-no-files-found: error
+          retention-days: 1

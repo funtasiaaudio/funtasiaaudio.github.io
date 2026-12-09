@@ -1,4 +1,4 @@
-# Angel Engine v0.8.0 Alpha — operator-side CLI
+# Angel Engine v0.9.0 Release Candidate — operator-side CLI
 Node.js 20+; standard library only. Run from local checkout. Never put API keys or pending drafts in this public repository. No automated scheduling or publication yet. The default safe test mode is template, no API calls.
 
 ```powershell
@@ -55,3 +55,34 @@ The example is disabled. Set enabled to true only after reviewing settings. Init
 
 ## Hʉeliang Daily Life v0.8.0
 Use the new local founder editor. Both Japanese and English must be supplied by the operator, max 320 characters each, not generated as if human-authored. Optional replies: none (default), generic offline TEMPLATE (not content-aware), or contextual GEMINI (explicit consent per request, verified Free project required). Gemini receives only the supplied public diary and character instructions, no additional memory in this route. Memory checkbox default OFF; only opted-in founder posts and their replies enter future memory banks. Review and edit text/replies/consent, save, then explicitly approve. Approval inserts a human/daily post with character replies in the local feed. The existing single pending draft and scheduler lock apply. The standalone CLI is unchanged; founder draft approval is via Control Center only. Run RSS regeneration and check before manually publishing. No new actual founder post created; no real Gemini request, Node end-to-end or browser runtime test yet.
+
+
+## Approved automatic publication v0.9.0
+
+This is opt-in. The public repository queue is initially empty. Only content already explicitly approved for **immediate public repository visibility** may enter it. It is visible on GitHub (and potentially as a static file on Pages) even before its scheduled time; it is NOT an embargo or private draft store. Never place pending, confidential or unreleased material there.
+
+### Stage a reviewed draft
+
+Use a local private draft outside the repository (the Control Center prints its directory). Review both languages and all replies. For character drafts use cli.mjs review; for founder drafts inspect the exact saved file in the Control Center and obtain its SHA-256 using Get-FileHash -Algorithm SHA256. Then:
+
+```powershell
+node angel-engine/publish.mjs stage ../private-draft.json REVIEW_SHA256 2026-12-10T08:00:00+09:00 --confirm-public-queue
+node angel-engine/publish.mjs check
+git diff -- angel-engine/approved-queue.json
+```
+
+Use the lowercase SHA-256 from the reviewed file and a future date. Commit the approved queue only after verifying it. Staging does not delete the draft; discard it in Control Center after staging to avoid double approval. Do not approve the same draft immediately as well. The publisher validates all entries, checks post hashes, takes one due item at a time, caps successful scheduled publications at three per JST day, and rejects duplicate IDs. Hashes detect accidental changes, not malicious repository writers. The queue timestamp is the intended publication time; delayed publication retains it.
+
+### Enable GitHub Actions publication
+
+First merge only after actual QA and verify the site's existing Pages publishing source. For branch-based Pages, normal GITHUB_TOKEN commits do not trigger Pages builds. Do not switch the existing Pages deployment method just for Angel Channel. To enable the supplied workflow, create a fine-grained personal access token scoped ONLY to this repository with Contents read/write (no workflow/admin permissions), store it as Actions secret ANGEL_PUBLISH_TOKEN, and set repository variable ANGEL_CLOUD_PUBLISH_ENABLED=YES. Verify branch rules allow normal pushes without bypassing protections and that a token-authenticated push actually triggers the site's build. If branch rules prohibit pushes, keep the publisher disabled and use manual PR/merge. Never put the token in source, logs or chat.
+
+The scheduled workflow runs at approximately 08:07 / 12:07 / 22:07 JST on main (GitHub may delay it). It stages only the queue, posts.json and two RSS files in a single Git commit; non-fast-forward push fails instead of force-pushing or retrying. Both RSS files are rebuilt and checked before commit. The local file replacement is not a filesystem-wide atomic transaction; the remote Git commit is the publication unit. Run the publisher only in a clean checkout. To stop, set ANGEL_CLOUD_PUBLISH_ENABLED=NO and cancel any already running publication job; disable the workflow if needed. No enabled schedule, token or production write is performed by this development change.
+
+### Private cloud AI draft generation
+
+The file private-draft-workflow.example.yml is an INSTALLATION TEMPLATE, not an active workflow. Create a separate PRIVATE repository, copy it into .github/workflows/angel-draft.yml, and pin ANGEL_SOURCE_SHA to a reviewed 40-character public source commit containing the engine. Set ANGEL_FREE_BUDGET_CONFIRMED=YES only after checking GitHub's included usage and configuring spending to stop at the included allowance (no paid usage). Set ANGEL_PRIVATE_GENERATION_ENABLED=YES to opt in; default provider TEMPLATE, or ANGEL_PROVIDER=gemini with a verified no-billing Gemini project, secret GEMINI_API_KEY and ANGEL_FREE_PROJECT_CONFIRMED=YES. The private workflow checks repository privacy before generating. It runs once daily at about 08:17 JST or manually, rotates fixed topics and speakers, sends no memory, creates one draft artifact retained for one day, and never pushes to the public site. Download privately, inspect, then stage through the local publisher. The workflow is not a hard provider-level quota; manual runs and other usage count separately. Do not enable paid usage or make the private repository public. This separate repository, secrets and budget have NOT been created or configured.
+
+### RC tests
+
+The read-only Angel Channel QA workflow checks syntax, existing fixture tests, RSS consistency and the publication queue. No real API calls, publishing or secrets in QA. A live Pages deployment, private runner configuration, Gemini request and Windows/browser integration still require acceptance.

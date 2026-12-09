@@ -1,0 +1,40 @@
+"use strict";
+const $=id=>document.getElementById(id),token=document.querySelector('meta[name="angel-token"]').content;
+let active=null,dirty=false,busy=false,ready=false,geminiReady=false;
+const controls=["generate","inspect","save","approve","discard","reload","provider","topic","lead","memory"];
+async function api(path,data){
+ const options={headers:{"x-angel-token":token},cache:"no-store"};
+ if(data!==undefined){options.method="POST";options.headers["Content-Type"]="application/json";options.body=JSON.stringify(data)}
+ const r=await fetch("/api/"+path,options),x=await r.json();if(!r.ok)throw Error(x.error||"Request failed");return x;
+}
+function status(s){$("status").textContent=s}
+function buttons(){
+ for(const id of controls)$(id).disabled=busy||!ready;
+ $("generate").disabled=busy||!ready||!!active||($("provider").value==="gemini"&&!geminiReady);
+ $("memory").disabled=busy||!ready||$("provider").value!=="gemini"||!geminiReady;
+ $("save").disabled=busy||!active||!dirty;$("approve").disabled=busy||!active||dirty;$("discard").disabled=busy||!active;
+ $("editor").querySelectorAll("textarea").forEach(x=>x.disabled=busy);
+}
+function renderDraft(next){
+ active=next;dirty=false;$("editor").replaceChildren();$("draft-info").textContent=next?next.draft.provider+" · "+next.draft.topic+" · "+next.draft.created:"候補なし";
+ if(next)for(const t of next.draft.turns){
+  const row=document.createElement("div");row.className="turn";const title=document.createElement("h3");title.textContent=t.author==="haruka"?"遥 👼👿":"優春 👼🍼";row.append(title);
+  const fields=document.createElement("div");fields.className="langs";
+  for(const lang of ["ja","en"]){const label=document.createElement("label");label.textContent=lang==="ja"?"日本語":"English";const box=document.createElement("textarea");box.maxLength=320;box.value=t[lang];box.dataset.lang=lang;box.dataset.author=t.author;box.addEventListener("input",()=>{dirty=true;buttons()});label.append(box);fields.append(label)}
+  row.append(fields);$("editor").append(row)
+ }
+ buttons()
+}
+function edited(){return [...$("editor").querySelectorAll(".turn")].map(row=>{const ja=row.querySelector('[data-lang="ja"]'),en=row.querySelector('[data-lang="en"]');return {author:ja.dataset.author,ja:ja.value,en:en.value}})}
+async function task(fn){if(busy)return;busy=true;buttons();status("処理中…");try{await fn()}catch(e){status("エラー: "+e.message)}finally{busy=false;buttons()}}
+async function load(){const x=await api("state");geminiReady=x.geminiReady;const old=$("topic").value;$("topic").replaceChildren();for(const [key,t] of Object.entries(x.topics)){const option=document.createElement("option");option.value=key;option.textContent=t.ja;$("topic").append(option)}if(Object.hasOwn(x.topics,old))$("topic").value=old;
+ $("provider-status").textContent=geminiReady?"Gemini設定あり（無料契約は管理者確認済みの前提）":"Gemini未設定。TEMPLATEはすぐ使えます。";$("count").textContent="ローカル投稿数："+x.count;ready=true;renderDraft(x.current);status("準備完了")}
+$("provider").addEventListener("change",()=>{$("memory").checked=false;buttons()});
+$("generate").addEventListener("click",()=>{const memory=$("memory").checked&&!$("memory").disabled;if(memory&&!confirm("公開・外部送信承認済みの記憶だけを送信しますか？"))return;task(async()=>{const x=await api("generate",{provider:$("provider").value,topic:$("topic").value,lead:$("lead").value,memory,confirmMemory:memory});renderDraft(x.current);status("候補生成完了。確認・編集してください。")})});
+$("inspect").addEventListener("click",()=>task(async()=>{const x=await api("memory",{topic:$("topic").value});$("memory-view").textContent=JSON.stringify(x.memory,null,2);$("memory-panel").hidden=false;status("ローカル記憶を表示しました。")}));
+$("save").addEventListener("click",()=>task(async()=>{const x=await api("edit",{hash:active.hash,turns:edited()});renderDraft(x.current);status("編集保存済み。再確認してください。")}));
+$("approve").addEventListener("click",()=>{if(dirty||!active||!confirm("両言語を確認し、公開用ローカル投稿に追加しますか？ 実際の公開は手動です。"))return;task(async()=>{const x=await api("approve",{hash:active.hash,confirm:true});renderDraft(x.current);$("count").textContent="ローカル投稿数："+x.count;status(x.cleanup?"承認済み。git diffを確認して手動で公開してください。":"承認済み。ただし候補ファイルの削除に失敗しました。重複承認しないでください。")})});
+$("discard").addEventListener("click",()=>{if(!active||!confirm("候補を破棄しますか？"))return;task(async()=>{const x=await api("discard",{hash:active.hash,confirm:true});renderDraft(x.current);status("候補を破棄しました。")})});
+$("reload").addEventListener("click",()=>{if(dirty&&!confirm("未保存の編集を破棄しますか？"))return;task(load)});
+window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+task(load);

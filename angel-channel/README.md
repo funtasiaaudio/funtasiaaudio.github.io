@@ -1,4 +1,4 @@
-# FUNtasia Angel Channel v0.4.0 Alpha
+# FUNtasia Angel Channel v0.5.0 Alpha
 Static timeline foundation. No paid API, server, database service, analytics or external dependencies. Public release news is fetched automatically by the visitor browser; no scheduled server-side publication yet.
 - Open `/angel-channel/` via an HTTP server (not file://).
 - Edit posts.json through GitHub; every post must have a unique id, author, category, kind, ISO timestamp and ja/en text. Character posts use haruka/yasaharu; human posts require founder; announcements require official/news and a verified HTTPS source. Replies are character posts. Never put private information in this public repo, including in branches.
@@ -15,3 +15,6 @@ Operator-side Node CLI in ../angel-engine/; template and optional Gemini provide
 
 ## Persistent Memory v0.4.0
 Public-format posts remain V1 and are the memory source. Independent character histories, explicit founder daily-memory consent, bounded topic-relevant retrieval, local preview and optional Gemini context are implemented in ../angel-engine/. External context transmission defaults OFF. No published posts added or changed.
+
+## Angel Control Center v0.5.0
+Local-only browser operator GUI: start `node angel-engine/control/server.mjs` and use the printed loopback URL. No operator API exposed on GitHub Pages. Generate, edit, approve locally, discard and preview memory. See ../angel-engine/README.md. Existing public timeline remains unchanged except version label.

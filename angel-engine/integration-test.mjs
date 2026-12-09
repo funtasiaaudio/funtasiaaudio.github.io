@@ -67,6 +67,13 @@ try{
  const p=(await read("angel-channel/posts.json")).posts[0];assert.equal(p.author,"founder");assert.equal(p.replies.length,2);assert.equal(p.text.en,"Edited test diary");
  const g=await api("generate",{provider:"template",topic:"daily",lead:"yasaharu",memory:false,confirmMemory:false});assert.equal(g.status,200);
  assert.equal((await api("discard",{hash:g.data.current.hash,confirm:true})).status,200);
+ const reserved=await api("generate",{provider:"template",topic:"music",lead:"haruka",memory:false,confirmMemory:false});assert.equal(reserved.status,200);
+ const due=new Date(Date.now()+9*3600000+3600000).toISOString().slice(0,16)+"+09:00";
+ assert.equal((await api("stage",{hash:reserved.data.current.hash,releaseAt:due,confirm:false})).status,400);
+ assert.equal((await api("stage",{hash:reserved.data.current.hash,releaseAt:due,confirm:true})).status,200);
+ assert.equal((await read("angel-engine/approved-queue.json")).entries.length,1);
+ assert.equal((await api("state")).data.current,null);
+ assert.equal((await api("publish",{confirm:false,hash:"0".repeat(64)})).status,400);
  assert.equal((await api("scheduler")).status,200);
  await cmd("angel-engine/build-rss.mjs");await cmd("angel-engine/build-rss.mjs","--check");
  console.log("Angel Engine isolated CLI, publisher, loopback HTTP, founder, memory and RSS integration passed");

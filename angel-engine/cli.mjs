@@ -3,6 +3,7 @@ import {randomUUID,createHash} from "node:crypto";
 import {resolve,dirname,relative,isAbsolute} from "node:path";
 import {fileURLToPath} from "node:url";
 import {topics,validateTurns,buildDraft,makePost,appendPost,templateTurns} from "./core.mjs";
+import {buildMemory,selectMemory,memoryRefs,memoryPrompt} from "./memory.mjs";
 const repo=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const feedPath=resolve(repo,"angel-channel/posts.json");
 const hash=s=>createHash("sha256").update(s).digest("hex");
@@ -14,9 +15,13 @@ async function draftPath(path){
  if(!rel||(!rel.startsWith("..")&&!isAbsolute(rel))||rel.startsWith("..")&&!rel.startsWith("../")&&!rel.startsWith("..\\")||!file.endsWith(".json"))throw Error("Draft must be a JSON file outside the public repository");
  return file;
 }
-async function gemini(topic,lead){
+async function getMemory(topic){
+ const feed=JSON.parse(await readFile(feedPath,"utf8"));
+ return selectMemory(buildMemory(feed,Date.now()),topics[topic].category);
+}
+async function gemini(topic,lead,context){
  if(process.env.ANGEL_FREE_PROJECT_CONFIRMED!=="YES"||!process.env.GEMINI_API_KEY)throw Error("Use only a dedicated no-billing/no-prepay Free project, then set ANGEL_FREE_PROJECT_CONFIRMED=YES and GEMINI_API_KEY");
- const prompt=cast+" Topic: "+topics[topic].en+". Start with "+lead+" and alternate speakers. Return only a JSON array of 2 to 4 objects with exact keys author, ja, en. Author is haruka or yasaharu. Each language max 320 characters. Do not include real-world claims.";
+ const prompt=cast+" Topic: "+topics[topic].en+". Start with "+lead+" and alternate speakers. Return only a JSON array of 2 to 4 objects with exact keys author, ja, en. Author is haruka or yasaharu. Each language max 320 characters. Do not include real-world claims."+(context?memoryPrompt(context):"");
  const res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+model+":generateContent",{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":process.env.GEMINI_API_KEY},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",maxOutputTokens:2048,temperature:0.8}}),redirect:"error",signal:AbortSignal.timeout(30000)});
  if(!res.ok)throw Error("Gemini HTTP "+res.status+"; stopped without retry or paid fallback");
  const result=await res.json(),c=result.candidates?.[0];
@@ -32,10 +37,16 @@ async function main(){
   const [provider,topic,lead,path]=[a,b,c,d];
   if(!Object.hasOwn(topics,topic)||!["haruka","yasaharu"].includes(lead)||!["template","gemini"].includes(provider))throw Error("Invalid provider, topic or lead");
   const file=await draftPath(path);
-  const turns=provider==="template"?templateTurns(topic,lead):await gemini(topic,lead);
+  // Only the operator may attest that this local feed contains public, approved material.
+  const context=provider==="gemini"&&process.env.ANGEL_PUBLIC_MEMORY_CONFIRMED==="YES"?await getMemory(topic):null;
+  const turns=provider==="template"?templateTurns(topic,lead):await gemini(topic,lead,context);
   const draft=buildDraft(turns,topic,lead,"angel-"+randomUUID(),new Date().toISOString(),provider);
+  if(context)draft.memory={version:1,refs:memoryRefs(context)};
   await writeFile(file,JSON.stringify(draft,null,2)+"\n",{flag:"wx",mode:0o600});
   console.log("Pending draft created outside repository. Review locally; no publication.");
+ }else if(command==="memory"){
+  if(!Object.hasOwn(topics,a)||b||c||d)throw Error("Usage: memory <topic>");
+  console.log(JSON.stringify(await getMemory(a),null,2));
  }else if(command==="review"){
   if(b||c||d)throw Error("Unexpected argument");
   const raw=await readFile(await draftPath(a),"utf8");if(raw.length>16000)throw Error("Draft too large");
@@ -48,6 +59,6 @@ async function main(){
   const temp=feedPath+"."+randomUUID()+".tmp";
   try{await writeFile(temp,JSON.stringify(next,null,2)+"\n",{flag:"wx"});if(await readFile(feedPath,"utf8")!==old)throw Error("Feed changed; retry after review");await rename(temp,feedPath)}finally{await unlink(temp).catch(()=>{})}
   console.log("Approved locally. Review git diff, then commit/push manually to publish.");
- }else{throw Error("Commands: generate template|gemini music|sound|greeting|imagination haruka|yasaharu <outside-repo.json>; review <draft>; approve <draft> <sha256> --confirm-public")}
+ }else{throw Error("Commands: generate template|gemini music|sound|greeting|daily|imagination haruka|yasaharu <outside-repo.json>; memory <topic>; review <draft>; approve <draft> <sha256> --confirm-public")}
 }
 main().catch(e=>{console.error("Angel Engine stopped: "+(e instanceof SyntaxError?"Invalid JSON":e.message));process.exitCode=1});

@@ -39,3 +39,6 @@ $("discard").addEventListener("click",()=>{if(!active||!confirm("候補を破棄
 $("reload").addEventListener("click",()=>{if(dirty&&!confirm("未保存の編集を破棄しますか？"))return;task(load)});
 window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
 task(load);
+
+async function refreshScheduler(){try{const s=await api("scheduler");const labels={"not-configured":"未設定（OFF）","initializing":"初期化中","no-config":"設定ファイルなし（OFF）","disabled":"停止中","outside-slot":"活動時間外","pending-review":"未承認候補あり・再読み込み","daily-limit":"本日の上限に到達","clock-rollback":"時計の逆行を検出","generating":"候補生成中","free-project-not-configured":"無料AI未設定","memory-not-confirmed":"外部記憶送信未承認","stopped-before-generation":"生成前に停止","error":"エラー・ログ確認"};$("schedule-status").textContent="定期活動："+(labels[s.reason]||s.reason)+(Number.isInteger(s.attempts)?" · "+s.attempts+"/"+s.max+" attempts JST":"")}catch{$("schedule-status").textContent="定期活動：状態を取得できません"}}
+void refreshScheduler();setInterval(refreshScheduler,10000);

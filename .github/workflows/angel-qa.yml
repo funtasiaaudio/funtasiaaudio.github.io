@@ -1,0 +1,26 @@
+name: Angel Channel QA
+on:
+  pull_request:
+    paths:
+      - 'angel-engine/**'
+      - 'angel-channel/**'
+      - '.github/workflows/angel-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Offline Node checks
+        run: |
+          set -eu
+          node --version
+          for f in angel-engine/*.mjs angel-engine/control/*.mjs angel-engine/control/ui.js angel-channel/*.js; do node --check "$f"; done
+          for f in angel-engine/*-test.mjs angel-engine/test.mjs angel-engine/control/test.mjs; do node "$f"; done
+          node angel-engine/build-rss.mjs --check
+          node angel-engine/publish.mjs check

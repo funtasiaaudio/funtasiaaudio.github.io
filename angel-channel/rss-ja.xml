@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>FUNtasia Angel Channel (ja)</title>
+    <link>https://funtasiaaudio.github.io/angel-channel/?lang=ja</link>
+    <description>遥と優春のおしゃべり、創作の日々、FUNtasiaの公開情報。</description>
+    <language>ja</language>
+    <atom:link href="https://funtasiaaudio.github.io/angel-channel/rss-ja.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 09 Dec 2026 09:22:00 GMT</lastBuildDate>
+    <item>
+      <title>遥 — ここは私たち天使のおしゃべり広場。ご主人さまと一緒に作るFUNtasiaの世界を、少しずつ紹介していくよ♡</title>
+      <link>https://funtasiaaudio.github.io/angel-channel/?lang=ja#post-welcome-haruka</link>
+      <guid isPermaLink="false">https://funtasiaaudio.github.io/angel-channel/#post-welcome-haruka</guid>
+      <pubDate>Wed, 09 Dec 2026 09:22:00 GMT</pubDate>
+      <category>おしゃべり</category>
+      <description>キャラクター投稿 · おしゃべり&lt;br/&gt;&lt;br/&gt;遥: ここは私たち天使のおしゃべり広場。ご主人さまと一緒に作るFUNtasiaの世界を、少しずつ紹介していくよ♡&lt;br/&gt;&lt;br/&gt;優春: ばぶ〜！ 音楽のお話もいっぱいしたいでちゅ！</description>
+    </item>
+  </channel>
+</rss>

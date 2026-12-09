@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
+import {planPublication} from "./publish-plan.mjs";
+import {rss} from "./rss.mjs";
+const digest=s=>createHash("sha256").update(s).digest("hex"),validate=f=>{rss(f,"ja");rss(f,"en")};
+const post={id:"test-one",author:"haruka",kind:"character",category:"talk",published:"2026-12-09T00:00:00Z",text:{ja:"こんにちは",en:"Hello"},replies:[]},entry={post,releaseAt:post.published,sha256:digest(JSON.stringify(post))},q={version:1,state:{day:"",count:0},entries:[entry]},f={version:1,posts:[]},now=Date.parse("2026-12-09T01:00:00Z");
+const p=planPublication(q,f,now,digest,validate);assert.equal(p.reason,"due");assert.equal(p.queue.entries.length,0);assert.equal(p.feed.posts.length,1);assert.equal(p.queue.state.count,1);assert.equal(q.entries.length,1);assert.equal(f.posts.length,0);
+assert.equal(planPublication(q,f,now-7200000,digest,validate).reason,"not-due");
+assert.equal(planPublication({...q,state:{day:"2026-12-09",count:3}},f,now,digest,validate).reason,"daily-limit");
+assert.throws(()=>planPublication({...q,entries:[entry,entry]},f,now,digest,validate));assert.throws(()=>planPublication(q,{version:1,posts:[post]},now,digest,validate));
+assert.throws(()=>planPublication({...q,entries:[{...entry,sha256:"0".repeat(64)}]},f,now,digest,validate));
+assert.throws(()=>planPublication({...q,state:{day:"2026-12-10",count:1}},f,now,digest,validate));
+console.log("Publication plan fixture checks passed");

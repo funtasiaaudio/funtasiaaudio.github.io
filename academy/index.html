@@ -9,6 +9,7 @@
 :root{color-scheme:dark;--bg:#101a19;--panel:#20332c;--line:#40574c;--text:#e1e8df;--muted:#a7c6b4;--gold:#d7bc85}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}a{color:var(--muted)}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.wrap{width:min(100% - 40px,960px);margin:auto}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:16px}header a{text-decoration:none}.brand{font-weight:750;color:var(--text)}main{padding-block:48px 72px}.intro{text-align:center;margin-bottom:32px}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.2;margin:0 0 12px}p{margin:0}.muted{color:var(--muted)}.app{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid #526d60;border-radius:18px;background:var(--panel)}.app img{width:100%;height:100%;min-height:240px;object-fit:cover;display:block}.app-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 20px;gap:12px}.platforms{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.platforms span{border:1px solid #688273;border-radius:999px;padding:3px 14px;font-size:.85rem}.app h2{margin:0;font-size:1.65rem;line-height:1.3}.status{color:var(--gold);font-weight:700;font-size:1.3rem}.eyebrow{font-size:.75rem;letter-spacing:.16em;color:var(--muted);font-weight:650}.extras{margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}.extras h2{margin:4px 0 8px;font-size:1.8rem}.articles{display:grid;gap:14px;margin-top:24px}.article-card{display:flex;align-items:center;gap:20px;padding:20px;border:1px solid var(--line);border-radius:12px;background:#1b2c26;color:var(--text);text-decoration:none}.article-card:hover{border-color:var(--gold)}.article-card img{width:112px;aspect-ratio:16/9;object-fit:contain;border-radius:6px}.article-card h3{margin:0}.empty{border:1px dashed var(--line);border-radius:12px;padding:28px;text-align:center;color:var(--muted)}footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:.85rem}@media(max-width:650px){.app{grid-template-columns:1fr}.app img{min-height:0;aspect-ratio:16/9}.wrap{width:calc(100% - 32px)}main{padding-top:32px}.article-card{gap:12px}.article-card img{width:80px}}
 .contributions div[lang]{margin-top:24px}.contributions div[lang] p+p{margin-top:12px}.contributions .contact{margin-top:24px;overflow-wrap:anywhere}.contributions .contact a{color:var(--gold)}
+.lesson-tools{margin-top:24px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.lesson-fields{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px}.lesson-fields label{display:flex;flex-direction:column;gap:4px;flex:1 1 180px;min-width:0;color:var(--muted);font-size:.85rem}.lesson-fields select,.lesson-fields button{font:inherit;font-size:.95rem;color:var(--text);background:#101a19;border:1px solid #688273;border-radius:7px;padding:9px 12px;min-height:44px;max-width:100%}.lesson-fields button{cursor:pointer;color:var(--gold)}.lesson-fields button:hover{border-color:var(--gold)}.lesson-fields select:focus-visible,.lesson-fields button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.lesson-count{font-size:.85rem;margin-top:10px}.lesson-tools[hidden],.article-card[hidden]{display:none!important}.lesson-tools+.articles{margin-top:14px}.article-card img{flex-shrink:0}@media(max-width:450px){.lesson-fields label{flex-basis:100%}.lesson-fields button{width:100%}}
 </style>
 </head>
 <body>
@@ -20,11 +21,17 @@
 <div class="app-copy"><div class="platforms"><span>Android</span><span>iOS（予定）</span></div><h2 id="app-title">FUNtasia Academy</h2><p class="status">リリース準備中</p><p class="eyebrow">COMING SOON</p></div>
 </section>
 <section class="extras" aria-labelledby="extras-title"><p class="eyebrow">EXTRA LESSONS</p><h2 id="extras-title">番外編記事</h2><p class="muted">アプリ本編とはひと味違う、音楽と創作の読み物。</p>
+<div class="lesson-tools" id="lesson-tools" hidden>
+<div class="lesson-fields"><label for="lesson-genre">ジャンル<select id="lesson-genre"><option value="">すべてのジャンル</option></select></label>
+<label for="lesson-sort">並び順<select id="lesson-sort"><option value="number">講義番号順</option><option value="newest">新しい講義順</option><option value="genre">ジャンル順</option><option value="random">ランダム順</option></select></label>
+<button type="button" id="lesson-shuffle">シャッフル <span aria-hidden="true">⤨</span></button></div>
+<p class="lesson-count muted" id="lesson-count" role="status" aria-live="polite"></p>
+</div>
 <div class="articles" id="article-list">
-<a class="article-card" href="lessons/001-celtic-ornamentation/"><img src="lessons/001-celtic-ornamentation/Celtic_Ornamentation.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 001 · INTERACTIVE STUDY BOOK</p><h3>Celtic Ornamentation — The Art of Cuts, Taps and Rolls</h3><p>ケルト音楽の装飾音入門 — 14の装飾技法を楽譜・音声・実践教材で学ぶ</p></div></a>
-<!-- Add links to individual articles here. Remove the empty message when the first article is published. -->
-<a class="article-card" href="lessons/002-hueliang-harmonic-color/"><img src="lessons/002-hueliang-harmonic-color/Hueliang_Harmonic_Color.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 002</p><h3>The Musical Language of Hʉeliang</h3><p>和声色彩の技法と美学</p></div></a><a class="article-card" href="lessons/003-high-pass-filter-slopes/"><img src="lessons/003-high-pass-filter-slopes/High_Pass_Filter_Slopes.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 003 · MIXING</p><h3>Understanding High-Pass Filter Slopes</h3><p>ハイパスフィルターの傾斜を理解しよう — 現代のミキシングと24 dB/oct</p></div></a><a class="article-card" href="lessons/004-mid-side-processing/"><img src="lessons/004-mid-side-processing/Mid_Side_Processing.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 004 · MIXING &amp; MASTERING</p><h3>Understanding Mid/Side Processing</h3><p>M/S処理を理解する — 本当にあなたのマスタリングに必要なのか？</p></div></a><a class="article-card" href="lessons/005-compressor-attack-time/"><img src="lessons/005-compressor-attack-time/Compressor_Attack_Time.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 005 · MIXING</p><h3>Understanding Compressor Attack Time</h3><p>アタックタイムはコンプレッサーがかかり始めるまでの時間ではない</p></div></a>
-<a class="article-card" href="lessons/006-shiraki-ruri-melorhythm/"><img src="lessons/006-shiraki-ruri-melorhythm/lesson_006_shiraki_ruri_melorhythm_thumbnail.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 006 · THE MUSICAL LANGUAGE SERIES</p><h3>メロ先でもコード先でもない「メロリズ先」という作曲法</h3><p>白木るり — 和声的対位法と音楽構築の楽しさ</p></div></a>
+<a class="article-card" href="lessons/001-celtic-ornamentation/" data-lesson="001" data-genres="民族音楽・演奏技法"><img src="lessons/001-celtic-ornamentation/Celtic_Ornamentation.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 001 · INTERACTIVE STUDY BOOK</p><h3>Celtic Ornamentation — The Art of Cuts, Taps and Rolls</h3><p>ケルト音楽の装飾音入門 — 14の装飾技法を楽譜・音声・実践教材で学ぶ</p></div></a>
+<!-- Add articles with data-lesson and pipe-separated data-genres. Genre options are generated automatically. -->
+<a class="article-card" href="lessons/002-hueliang-harmonic-color/" data-lesson="002" data-genres="作曲・音楽理論|作曲家の音楽言語"><img src="lessons/002-hueliang-harmonic-color/Hueliang_Harmonic_Color.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 002</p><h3>The Musical Language of Hʉeliang</h3><p>和声色彩の技法と美学</p></div></a><a class="article-card" href="lessons/003-high-pass-filter-slopes/" data-lesson="003" data-genres="ミキシング"><img src="lessons/003-high-pass-filter-slopes/High_Pass_Filter_Slopes.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 003 · MIXING</p><h3>Understanding High-Pass Filter Slopes</h3><p>ハイパスフィルターの傾斜を理解しよう — 現代のミキシングと24 dB/oct</p></div></a><a class="article-card" href="lessons/004-mid-side-processing/" data-lesson="004" data-genres="ミキシング|マスタリング"><img src="lessons/004-mid-side-processing/Mid_Side_Processing.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 004 · MIXING &amp; MASTERING</p><h3>Understanding Mid/Side Processing</h3><p>M/S処理を理解する — 本当にあなたのマスタリングに必要なのか？</p></div></a><a class="article-card" href="lessons/005-compressor-attack-time/" data-lesson="005" data-genres="ミキシング"><img src="lessons/005-compressor-attack-time/Compressor_Attack_Time.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 005 · MIXING</p><h3>Understanding Compressor Attack Time</h3><p>アタックタイムはコンプレッサーがかかり始めるまでの時間ではない</p></div></a>
+<a class="article-card" href="lessons/006-shiraki-ruri-melorhythm/" data-lesson="006" data-genres="作曲・音楽理論|作曲家の音楽言語"><img src="lessons/006-shiraki-ruri-melorhythm/lesson_006_shiraki_ruri_melorhythm_thumbnail.webp" alt="" loading="lazy" decoding="async"><div><p class="eyebrow">EXTRA LESSON 006 · THE MUSICAL LANGUAGE SERIES</p><h3>メロ先でもコード先でもない「メロリズ先」という作曲法</h3><p>白木るり — 和声的対位法と音楽構築の楽しさ</p></div></a>
 </div></section>
 <section class="extras contributions" aria-labelledby="philosophy-title">
 <p class="eyebrow">OUR PHILOSOPHY</p>
@@ -77,5 +84,45 @@
 </section>
 </main>
 <footer><div class="wrap">© 2026 FUNtasia · <a href="policies/">利用ポリシー / Academy Policies</a></div></footer>
+<script>
+(function(){
+  'use strict';
+  const list=document.getElementById('article-list');
+  const tools=document.getElementById('lesson-tools');
+  const genre=document.getElementById('lesson-genre');
+  const sort=document.getElementById('lesson-sort');
+  const shuffle=document.getElementById('lesson-shuffle');
+  const count=document.getElementById('lesson-count');
+  if(!list||!tools||!genre||!sort||!shuffle||!count)return;
+  const collator=new Intl.Collator('ja');
+  const lessons=Array.from(list.querySelectorAll('.article-card')).map(function(card,index){
+    const match=(card.getAttribute('href')||'').match(/lessons\/(\d+)-/);
+    return {card:card,number:Number(card.dataset.lesson||(match&&match[1])||index+1),genres:(card.dataset.genres||'その他').split('|').map(function(s){return s.trim();}).filter(Boolean),index:index};
+  });
+  const categories=Array.from(new Set(lessons.flatMap(function(item){return item.genres;}))).sort(collator.compare);
+  categories.forEach(function(category){
+    const option=document.createElement('option');option.value=category;option.textContent=category;genre.appendChild(option);
+  });
+  const byNumber=function(a,b){return a.number-b.number||a.index-b.index;};
+  function apply(){
+    const visible=lessons.filter(function(item){return !genre.value||item.genres.includes(genre.value);});
+    if(sort.value==='random'){
+      for(let i=visible.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[visible[i],visible[j]]=[visible[j],visible[i]];}
+    }else if(sort.value==='newest'){
+      visible.sort(function(a,b){return b.number-a.number||a.index-b.index;});
+    }else if(sort.value==='genre'){
+      visible.sort(function(a,b){return collator.compare(a.genres[0]||'',b.genres[0]||'')||byNumber(a,b);});
+    }else{visible.sort(byNumber);}
+    const shown=new Set(visible);
+    lessons.forEach(function(item){item.card.hidden=!shown.has(item);});
+    visible.forEach(function(item){list.appendChild(item.card);});
+    count.textContent=visible.length+' / '+lessons.length+' 件の講義';
+  }
+  genre.addEventListener('change',apply);
+  sort.addEventListener('change',apply);
+  shuffle.addEventListener('click',function(){sort.value='random';apply();});
+  apply();tools.hidden=false;
+})();
+</script>
 </body>
 </html>

@@ -46,6 +46,9 @@
     studioMore: '#explore #studio .more',
     worldBody: '#explore #world p',
     worldMore: '#explore #world .more',
+    developerGuildTag: '#developer-guild .tag',
+    developerGuildBody: '#developer-guild p',
+    developerGuildMore: '#developer-guild .more',
     utilitiesTag: '#explore #utilities .tag',
     utilitiesBody: '#explore #utilities p',
     utilitiesMore: '#explore #utilities .more',
@@ -476,6 +479,10 @@
   for (const [locale, values] of Object.entries(angelCopy)) {
     Object.assign(copy[locale], { angelTag: values[0], angelBody: values[1], angelMore: values[2] });
   }
+  const developerGuildCopy = {"en":["Independent Developers","A free, reviewed directory of independent audio developers and products from Japan, grounded in development philosophy and validation evidence.","Visit Guild →"],"de":["Unabhängige Entwickler","Ein kostenloses, geprüftes Verzeichnis unabhängiger Audioentwickler und Produkte aus Japan, gestützt auf Entwicklungsphilosophie und Prüfnachweise.","Guild öffnen →"],"fr":["Développeurs indépendants","Un annuaire gratuit de développeurs audio indépendants et de produits du Japon, examinés selon leur philosophie de développement et leurs preuves de validation.","Visiter Guild →"],"ru":["Независимые разработчики","Бесплатный каталог независимых аудиоразработчиков и продуктов из Японии с проверкой философии разработки и результатов тестирования.","Открыть Guild →"],"zh-CN":["独立开发者","基于开发理念和验证证据，免费收录并介绍来自日本的独立音频开发者及其产品。","进入 Guild →"]};
+  for (const [locale, values] of Object.entries(developerGuildCopy)) {
+    Object.assign(copy[locale], { developerGuildTag: values[0], developerGuildBody: values[1], developerGuildMore: values[2] });
+  }
   const appealNodes = appealKeys.map(key => document.querySelector('[data-appeal="' + key + '"]'));
   const appealOriginal = appealNodes.map(node => node?.innerHTML ?? '');
 
@@ -508,6 +515,7 @@
   const angelLinks = [...document.querySelectorAll('a[href="angel-channel/"], #angel-channel-entrance')];
   const worldLinks = [...document.querySelectorAll('a[href="world/"]')];
   const studioLinks = [...document.querySelectorAll('a[href="studio/official/ja/"]')];
+  const developerGuildLinks = [...document.querySelectorAll('a[href="guild/"]')];
   const aboutLinks = [...document.querySelectorAll('a[href="about/"]')];
   const supportLinks = [...document.querySelectorAll('a[href="support/"]')];
   const select = document.querySelector('#home-language');
@@ -572,6 +580,7 @@
     if (cornerLogos) cornerLogos.href = 'goods/?lang=' + locale + '#logos';
     for (const link of worldLinks) link.href = locale === 'ja' ? 'world/' : 'world/?lang=en';
     for (const link of studioLinks) link.href = locale === 'ja' ? 'studio/official/ja/' : (locale === 'ru' ? 'studio/official/ru/' : (locale === 'zh-CN' ? 'studio/official/zh-cn/' : 'studio/official/'));
+    for (const link of developerGuildLinks) link.href = locale === 'ja' ? 'guild/ja/index.html' : 'guild/en/index.html';
     for (const link of aboutLinks) link.href = locale === 'zh-CN' ? 'about/zh-cn/' : 'about/?lang=' + locale;
     for (const link of supportLinks) link.href = locale === 'zh-CN' ? 'support/zh-cn/' : 'support/';
     if (select) select.value = locale;

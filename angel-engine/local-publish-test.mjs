@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import {additions} from "./local-publish.mjs";
+const a={id:"a",text:{ja:"既存",en:"Existing"}},b={id:"b",text:{ja:"新規",en:"New"}},q={state:{day:"",count:0},entries:[]},entry={post:b,releaseAt:"2026-12-10T00:00:00Z"};
+assert.deepEqual(additions({posts:[a]},{posts:[b,a]},q,q).posts,[b]);
+assert.throws(()=>additions({posts:[a]},{posts:[]},q,q));
+assert.throws(()=>additions({posts:[a]},{posts:[{...a,text:b.text}]},q,q));
+assert.deepEqual(additions({posts:[a]},{posts:[a]},q,{...q,entries:[entry]}).reservations,[entry]);
+assert.throws(()=>additions({posts:[a]},{posts:[a]}, {...q,entries:[entry]},q));
+assert.throws(()=>additions({posts:[a]},{posts:[a]},q,{...q,state:{day:"x",count:1}}));
+console.log("Local publication delta guards PASS");

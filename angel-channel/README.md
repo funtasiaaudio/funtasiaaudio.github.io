@@ -1,4 +1,4 @@
-# FUNtasia Angel Channel v0.5.0 Alpha
+# FUNtasia Angel Channel v0.6.0 Alpha
 Static timeline foundation. No paid API, server, database service, analytics or external dependencies. Public release news is fetched automatically by the visitor browser; no scheduled server-side publication yet.
 - Open `/angel-channel/` via an HTTP server (not file://).
 - Edit posts.json through GitHub; every post must have a unique id, author, category, kind, ISO timestamp and ja/en text. Character posts use haruka/yasaharu; human posts require founder; announcements require official/news and a verified HTTPS source. Replies are character posts. Never put private information in this public repo, including in branches.
@@ -18,3 +18,13 @@ Public-format posts remain V1 and are the memory source. Independent character h
 
 ## Angel Control Center v0.5.0
 Local-only browser operator GUI: start `node angel-engine/control/server.mjs` and use the printed loopback URL. No operator API exposed on GitHub Pages. Generate, edit, approve locally, discard and preview memory. See ../angel-engine/README.md. Existing public timeline remains unchanged except version label.
+
+## Bilingual RSS v0.6.0
+RSS 2.0 files rss-ja.xml and rss-en.xml contain the newest 50 approved static posts (including character replies). The visitor-side GitHub Releases news is not syndicated. Both feeds have stable language-independent GUIDs, localized titles and categories, publication dates and links to the individual post on the timeline. The ?lang=ja/en parameter overrides the stored display language for RSS links. After changing posts.json, run the local generator and check from the repository root before committing all three files:
+
+```sh
+node angel-engine/build-rss.mjs
+node angel-engine/build-rss.mjs --check
+```
+
+RSS generation is explicit, not automatically triggered by approval. No automatic posting or paid service. Do not publish if either command fails. Generated feed files are individually staged and replaced, not a cross-file atomic transaction. No browser or RSS reader live test yet.

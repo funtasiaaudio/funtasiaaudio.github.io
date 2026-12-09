@@ -1,4 +1,4 @@
-# Angel Engine v0.6.0 Alpha — operator-side CLI
+# Angel Engine v0.7.0 Alpha — operator-side CLI
 Node.js 20+; standard library only. Run from local checkout. Never put API keys or pending drafts in this public repository. No automated scheduling or publication yet. The default safe test mode is template, no API calls.
 
 ```powershell
@@ -39,3 +39,16 @@ Open the http://127.0.0.1:PORT/ URL printed in the terminal. Choose TEMPLATE, a 
 
 ## RSS v0.6.0
 Run node angel-engine/rss-test.mjs for the RSS test fixture. After local approval, regenerate both feeds using node angel-engine/build-rss.mjs and check using node angel-engine/build-rss.mjs --check before manually committing posts.json and rss-ja.xml/rss-en.xml together. No automatic deployment, no external feed service, no new API quota. The generator only reads the static approved-format feed; it does not fetch the visitor-side news. Do not run multiple editors/generators concurrently.
+
+## Autonomous Activity Scheduler v0.7.0
+Optional local Control Center scheduler. Default OFF: without ANGEL_SCHEDULER_DIR, behavior is unchanged. The operator creates a dedicated private directory outside the public checkout, copies angel-engine/schedule.example.json to schedule.json there, and sets ANGEL_SCHEDULER_DIR to that directory. Example PowerShell:
+
+```powershell
+$work = Join-Path $HOME "FUNtasia-Angel-Private"
+New-Item -ItemType Directory -Force $work
+Copy-Item angel-engine/schedule.example.json (Join-Path $work "schedule.json")
+$env:ANGEL_SCHEDULER_DIR = $work
+node angel-engine/control/server.mjs
+```
+
+The example is disabled. Set enabled to true only after reviewing settings. Initial slots 08:00, 12:00, 22:00 JST, 15-minute windows, 30-second poll, max 3 scheduled attempts per JST day (configurable 1–5), rotating topics and speakers, TEMPLATE mode and memory OFF. Gemini requires the same independently verified no-billing project and environment keys; external memory also requires explicit environment attestation. Failed attempts count; reserve in schedule-state.json before calling the existing CLI. No catch-up, automatic retry, paid fallback or publication. This is a cap for scheduled attempts in one workspace, not a provider quota or cap on manual generation. One pending draft blocks further generation and is restored when using the same workspace. The GUI shows status; click reload to see newly generated drafts. Put an empty STOP file in the workspace for emergency stop, or set enabled false, or Ctrl+C; a request already in progress may finish, but it still cannot publish. Remove STOP to resume. A lock prevents two Control Centers using the same workspace; after a crash, remove control.lock only after verifying the prior process has exited. Do not delete/reset schedule-state.json or run competing workspaces to bypass caps. The PC and server must be running; GitHub Pages does not execute this scheduler. Do not use the same checkout concurrently with another editor. Node timer/server integration and actual Gemini connection require runtime testing.

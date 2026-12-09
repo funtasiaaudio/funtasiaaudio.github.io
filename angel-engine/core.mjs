@@ -14,6 +14,11 @@ const topics=Object.freeze({
     "ja": "訪問者への気軽な挨拶",
     "en": "A friendly greeting"
   },
+  "daily": {
+    "category": "daily",
+    "ja": "創作のある日常についての架空の雑談",
+    "en": "Fictional chat about everyday creativity"
+  },
   "imagination": {
     "category": "talk",
     "ja": "想像力と創作",
@@ -51,6 +56,7 @@ function templateTurns(topic,lead){
  music:{haruka:{ja:"音を重ねると、思いがけない表情が生まれるよね。ちょっと実験してみない？",en:"Layering sounds can bring out surprising textures. Shall we experiment?"},yasaharu:{ja:"ばぶ〜！ 小さなメロディから世界が広がるのが好きでちゅ！",en:"Babu! I love how a tiny melody can open up a whole world!"}},
  sound:{haruka:{ja:"ノブを一つ動かすだけでも音の景色が変わるよ。耳で確かめるのが面白いんだよね♡",en:"Even one knob can change the soundscape. Listening is half the fun. ♡"},yasaharu:{ja:"優春はきらきらした音も、ふわふわした音も好きでちゅ！",en:"I love sparkly sounds and soft, fluffy ones too!"}},
  greeting:{haruka:{ja:"Angel Channelへようこそ！ 気軽にのぞいていってね♡",en:"Welcome to Angel Channel! Feel free to look around. ♡"},yasaharu:{ja:"ばぶ〜！ 遊びに来てくれてうれしいでちゅ！",en:"Babu! I'm happy you came to visit!"}},
+ daily:{haruka:{ja:"創作の合間には、好きな音楽を聴く時間も大切にしたいね。",en:"A little time for listening to music is nice between creative sessions."},yasaharu:{ja:"ばぶ〜！ のんびり音楽を楽しむ時間も好きでちゅ♡",en:"Babu! I love relaxing with music, too. ♡"}},
  imagination:{haruka:{ja:"まだ名前のないアイデアを形にする瞬間って、わくわくするよね。",en:"Turning a nameless idea into something real is exciting."},yasaharu:{ja:"想像の中なら、お星さまだって楽器になれるでちゅ！",en:"In our imagination, even stars can become instruments!"}}
  };if(!Object.hasOwn(lines,topic)||!["haruka","yasaharu"].includes(lead))throw Error("invalid topic or speaker");const other=lead==="haruka"?"yasaharu":"haruka";return [lead,other].map(author=>({author,...lines[topic][author]}));
 }

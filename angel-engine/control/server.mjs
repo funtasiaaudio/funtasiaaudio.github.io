@@ -11,6 +11,7 @@ import {founderText,founderDraft,founderPost} from "../founder.mjs";
 import {buildMemory,selectMemory} from "../memory.mjs";
 import {checkRequest,checkedOptions,checkEdit} from "./guard.mjs";
 import {scheduleConfig,scheduleState,planSchedule} from "../schedule.mjs";
+import {preview,publish} from "../local-publish.mjs";
 const dir=dirname(fileURLToPath(import.meta.url)),repo=await realpath(resolve(dir,"../..")),feed=resolve(repo,"angel-channel/posts.json"),cli=resolve(dir,"../cli.mjs");
 const scheduleDir=process.env.ANGEL_SCHEDULER_DIR?await realpath(process.env.ANGEL_SCHEDULER_DIR):null;
 const scratch=scheduleDir??await mkdtemp(resolve(await realpath(tmpdir()),"funtasia-angel-"));
@@ -101,12 +102,17 @@ const server=createServer(async(req,res)=>{
   if(!checkRequest(method,host,origin,req.headers["x-angel-token"],expectedHost,token)){send(res,403,{error:"Access denied"});return}
   if(method==="GET"&&path==="/api/scheduler"){send(res,200,scheduler);return}
   if(method==="GET"&&path==="/api/state"){send(res,200,{topics,geminiReady:!!process.env.GEMINI_API_KEY&&process.env.ANGEL_FREE_PROJECT_CONFIRMED==="YES",current:await current(),count:(await readFeed()).posts.length});return}
-  if(method!=="POST"||!["/api/generate","/api/edit","/api/approve","/api/discard","/api/memory","/api/founder"].includes(path)){send(res,404,{error:"Not found"});return}
+  if(method!=="POST"||!["/api/generate","/api/edit","/api/approve","/api/discard","/api/memory","/api/founder","/api/stage","/api/publication-preview","/api/publish"].includes(path)){send(res,404,{error:"Not found"});return}
   if(busy){send(res,409,{error:"Another operation is running"});return}
   busy=true;
   try{
    const x=await body(req);
-   if(path==="/api/generate"){
+   if(path==="/api/publication-preview"){
+    send(res,200,{preview:await preview(repo)});
+   }else if(path==="/api/publish"){
+    if(x.confirm!==true||typeof x.hash!=="string"||!(/^[a-f0-9]{64}$/.test(x.hash)))throw Error("Explicit reviewed publication required");
+    send(res,200,await publish(repo,x.hash));
+   }else if(path==="/api/generate"){
     if(await current())throw Error("Review or discard the existing draft first");
     const opt=checkedOptions(x,topics);
     if(opt.provider==="gemini"&&(!process.env.GEMINI_API_KEY||process.env.ANGEL_FREE_PROJECT_CONFIRMED!=="YES"))throw Error("Free project not configured");
@@ -134,6 +140,12 @@ const server=createServer(async(req,res)=>{
      const temp=draftPath+"."+randomUUID()+".tmp";
      try{await writeFile(temp,JSON.stringify(next,null,2)+"\n",{flag:"wx",mode:0o600});if((await current())?.hash!==old.hash)throw Error("Draft changed");await rename(temp,draftPath)}finally{await unlink(temp).catch(()=>{})}
      send(res,200,{current:await current()});
+    }else if(path==="/api/stage"){
+     if(x.confirm!==true||typeof x.releaseAt!=="string"||!(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+09:00$/.test(x.releaseAt))||!Number.isFinite(Date.parse(x.releaseAt))||Date.parse(x.releaseAt)<=Date.now())throw Error("Future JST date and explicit approval required");
+     if(new Date(Date.parse(x.releaseAt)+9*3600000).toISOString().slice(0,16)!==x.releaseAt.slice(0,16))throw Error("Invalid calendar date");
+     await run(process.execPath,[resolve(dir,"../publish.mjs"),"stage",draftPath,old.hash,x.releaseAt,"--confirm-public-queue"],{cwd:repo,env:{...process.env,GEMINI_API_KEY:""},timeout:30000,maxBuffer:65536,windowsHide:true});
+     let cleanup=true;try{await unlink(draftPath)}catch{cleanup=false}
+     send(res,200,{staged:true,cleanup,current:cleanup?null:await current()});
     }else if(path==="/api/approve"){
      if(x.confirm!==true)throw Error("Explicit publication approval required");
      if(old.draft.kind==="founder"){if((await current())?.hash!==old.hash)throw Error("Draft changed");await approveFounder(old.draft)}else await execute(["approve",draftPath,old.hash,"--confirm-public"]);
@@ -148,7 +160,7 @@ const server=createServer(async(req,res)=>{
   }finally{busy=false}
  }catch(e){if(!res.headersSent)send(res,400,{error:e instanceof SyntaxError?"Invalid JSON":String(e.message||"Operation failed").slice(0,300)});else res.end()}
 });
-server.requestTimeout=60000;server.headersTimeout=10000;
+server.requestTimeout=180000;server.headersTimeout=10000;
 server.listen(0,"127.0.0.1",()=>{expectedHost="127.0.0.1:"+server.address().port;console.log("Angel Control Center: http://"+expectedHost+"/");console.log("Local draft folder (outside repository): "+scratch);console.log("Press Ctrl+C to stop. No automatic publication.");if(scheduleDir){scheduleTimer=setInterval(schedulerTick,30000);void schedulerTick()}});
 async function shutdown(){
  if(shutting)return;shutting=true;if(scheduleTimer)clearInterval(scheduleTimer);server.close();

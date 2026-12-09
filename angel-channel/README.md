@@ -1,4 +1,4 @@
-# FUNtasia Angel Channel v1.0.0 RC1
+# FUNtasia Angel Channel v1.0.0
 Static timeline foundation. No paid API, server, database service, analytics or external dependencies. Public release news is fetched automatically by the visitor browser; no scheduled server-side publication yet.
 - Open `/angel-channel/` via an HTTP server (not file://).
 - Edit posts.json through GitHub; every post must have a unique id, author, category, kind, ISO timestamp and ja/en text. Character posts use haruka/yasaharu; human posts require founder; announcements require official/news and a verified HTTPS source. Replies are character posts. Never put private information in this public repo, including in branches.
@@ -27,7 +27,7 @@ node angel-engine/build-rss.mjs
 node angel-engine/build-rss.mjs --check
 ```
 
-RSS generation is explicit, not automatically triggered by approval. No automatic posting or paid service. Do not publish if either command fails. Generated feed files are individually staged and replaced, not a cross-file atomic transaction. No browser or RSS reader live test yet.
+RSS generation is explicit, not automatically triggered by approval. No automatic posting or paid service. Do not publish if either command fails. Generated feed files are individually staged and replaced, not a cross-file atomic transaction. Chromium acceptance passed; RSS reader live testing remains separate.
 
 ## Autonomous Activity Scheduler v0.7.0
 Optional local Control Center scheduler, disabled by default, private workspace and daily attempt cap, draft review remains manual. See ../angel-engine/README.md. No change to approved posts or RSS; no automated public posting.
@@ -38,5 +38,5 @@ Human-authored bilingual daily post with optional character replies, visibly lab
 ## Approved publication v0.9.0
 Optional scheduled publication of explicitly public-approved queue entries, automatic bilingual RSS rebuild, daily cap and emergency stop. Empty queue and cloud opt-in OFF by default. Private cloud AI generation is supplied as a separate private-repository workflow template. See ../angel-engine/README.md. No production deployment or activation in this change.
 
-## Release acceptance v1.0.0 RC1
-The candidate includes desktop/mobile Chromium timeline tests and isolated Control Center browser tests in the read-only Angel QA workflow. Cloud generation/publication remains opt-in and not activated. The existing public site is not deployed by the QA workflow.
+## Release acceptance v1.0.0
+The release includes desktop/mobile Chromium timeline tests and isolated Control Center browser tests in the read-only Angel QA workflow. Cloud generation/publication remains opt-in and not activated. The existing public site is not deployed by the QA workflow.

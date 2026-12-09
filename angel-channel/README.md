@@ -1,4 +1,4 @@
-# FUNtasia Angel Channel v0.6.0 Alpha
+# FUNtasia Angel Channel v0.7.0 Alpha
 Static timeline foundation. No paid API, server, database service, analytics or external dependencies. Public release news is fetched automatically by the visitor browser; no scheduled server-side publication yet.
 - Open `/angel-channel/` via an HTTP server (not file://).
 - Edit posts.json through GitHub; every post must have a unique id, author, category, kind, ISO timestamp and ja/en text. Character posts use haruka/yasaharu; human posts require founder; announcements require official/news and a verified HTTPS source. Replies are character posts. Never put private information in this public repo, including in branches.
@@ -28,3 +28,6 @@ node angel-engine/build-rss.mjs --check
 ```
 
 RSS generation is explicit, not automatically triggered by approval. No automatic posting or paid service. Do not publish if either command fails. Generated feed files are individually staged and replaced, not a cross-file atomic transaction. No browser or RSS reader live test yet.
+
+## Autonomous Activity Scheduler v0.7.0
+Optional local Control Center scheduler, disabled by default, private workspace and daily attempt cap, draft review remains manual. See ../angel-engine/README.md. No change to approved posts or RSS; no automated public posting.

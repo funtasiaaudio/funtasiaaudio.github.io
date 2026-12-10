@@ -598,6 +598,15 @@
       "sha256": "b0ede653cca2955cf2eced597747b4f7fa51d2a6a89bfd123e77796cc2482f17"
     },
     {
+      "name": "Fiora Cactus",
+      "repository": "Fiora-Cactus",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Fiora.Cactus.zip",
+      "bytes": 18688542,
+      "sha256": "e05998347c8c95c3e76cc4e8dfde092429a0b1673903b9f1308d7d9fc4f1da14"
+    },
+    {
       "name": "Lumina Native Flutes",
       "repository": "Lumina-Native-Flutes",
       "tag": "v1.0.0",
@@ -1245,15 +1254,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Fiora Cactus",
-      "repository": "Fiora-Cactus",
-      "tag": "v1.0.0",
-      "version": "v1.0.0",
-      "asset": "Fiora.Cactus.zip",
-      "bytes": 18688542,
-      "sha256": "e05998347c8c95c3e76cc4e8dfde092429a0b1673903b9f1308d7d9fc4f1da14"
     }
   ]
 }

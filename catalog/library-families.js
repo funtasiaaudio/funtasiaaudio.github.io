@@ -8,7 +8,7 @@
   "winds": "leonia-brass lumina-woodwinds lumina-pan-flute lumina-danso lumina-sogeum adelina-taepyeongso valeria-tungso ernesta-sacred-winds lumina-daegeum lumina-quena lumina-native-flutes voleria-war-horn neveria-duduk elysia-accordion elysia-harmonica elysia-concertina ivel-bagpipes lisetta-squidpipes arcia-hun arcia-celtic-winds teresia-church-organ teresia-regal",
   "keyboards": "luciela-grand selene-piano myrie-harpsichord luciela-celesta teresia-church-organ teresia-regal elysia-accordion elysia-concertina",
   "percussion": "noela-janggu neveria-pyeonjong noela-samulnori ernesta-pyeongyeong orphina-tabla soleria-bhangra-beats noela-orchestral-percussion soleria-latin-percussion soleria-african-percussion soleria-balafon noela-acoustic-drums luciela-hammered-dulcimer luciela-yanggeum orphina-gamelan laviera-epic-percussion rizetta-dark-percussion amalie-handpan amalie-santoor neveria-bells luciela-celesta ivel-celtic-percussion fiora-cactus",
-  "voices": "ernesta-choir",
+  "voices": "ernesta-choir shaman-khoomei",
   "other": "miore-glass-harp miore-glass-armonica elysia-music-box fiora-cactus lisetta-daxophone"
 };
  const keys=Object.keys(groups);

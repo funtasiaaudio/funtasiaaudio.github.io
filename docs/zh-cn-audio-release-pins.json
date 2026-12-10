@@ -625,6 +625,15 @@
       "sha256": "7633cd579ec8a2da0ecc9a94f345c386ad86ca16e2ba934feca4df596b5fce49"
     },
     {
+      "name": "Amalie Bamboo Xylophone",
+      "repository": "Amalie-Bamboo-Xylophone",
+      "tag": "v1.0.0",
+      "asset": "Amalie.Bamboo.Xylophone.zip",
+      "version": "v1.0.0",
+      "bytes": 55530637,
+      "sha256": "ab76b877b947478c6f7dd3099b97d0326b1534f1d0d9af0bd06317917c40b732"
+    },
+    {
       "name": "Shaman Khoomei",
       "repository": "Shaman-Khoomei",
       "tag": "v1.0.0",

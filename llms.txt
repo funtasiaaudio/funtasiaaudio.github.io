@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Lumina Ancient Flutes](https://funtasiaaudio.github.io/catalog/en/lumina-ancient-flutes.html): Free historical Low Quint Flute library with 14 patches, 1,279 sample zones and 277 selected recordings; requires Fantasia v1.1.2 or later.
+
 - [Elysia Toy Piano](https://funtasiaaudio.github.io/catalog/en/elysia-toy-piano.html): Free Fantasia toy piano library with 18 patches, 487 sample zones and 168 CC0 recordings from Hape and Schoenhut; requires Fantasia.
 
 - [Ernesta Pyeongyeong](https://funtasiaaudio.github.io/catalog/en/ernesta-pyeongyeong.html): Free Korean stone chime library for Fantasia with 15 patches, 624 sample zones and 48 recorded strikes; requires Fantasia.

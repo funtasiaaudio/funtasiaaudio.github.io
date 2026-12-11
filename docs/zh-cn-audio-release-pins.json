@@ -122,6 +122,15 @@
       "sha256": "93d323839a87d174c3cb8b5161b6dff6317ab1ff87ba056cea07e26c3d241ba7"
     },
     {
+      "name": "Valeria Dagu",
+      "repository": "Valeria-Dagu",
+      "tag": "v1.0.0",
+      "asset": "Valeria.Dagu.zip",
+      "version": "v1.0.0",
+      "bytes": 71914506,
+      "sha256": "5d58ce4ba4c3bdd251c250dcc8da1ed5fde051a0f891035187a1489bef2325a4"
+    },
+    {
       "name": "Selene Strings",
       "repository": "Selene-Strings",
       "tag": "v1.0.0",
@@ -1396,15 +1405,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Valeria Dagu",
-      "repository": "Valeria-Dagu",
-      "tag": "v1.0.0",
-      "asset": "Valeria.Dagu.zip",
-      "version": "v1.0.0",
-      "bytes": 71914506,
-      "sha256": "5d58ce4ba4c3bdd251c250dcc8da1ed5fde051a0f891035187a1489bef2325a4"
     }
   ]
 }

@@ -643,6 +643,15 @@
       "sha256": "eb22985bddf27332b822ff86c22d71ab5a2d685376c96e2a719cc6846544a753"
     },
     {
+      "name": "Elysia Toy Piano",
+      "repository": "Elysia-Toy-Piano",
+      "tag": "v1.0.0",
+      "asset": "Elysia.Toy.Piano.zip",
+      "version": "v1.0.0",
+      "bytes": 559152683,
+      "sha256": "3538ae6e1ffea62584c4521daa87dd16d53dfaf36a929f38bbb874bf7548b8ca"
+    },
+    {
       "name": "Shaman Khoomei",
       "repository": "Shaman-Khoomei",
       "tag": "v1.0.0",

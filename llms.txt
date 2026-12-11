@@ -41,6 +41,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 - [Neveria Duduk](https://funtasiaaudio.github.io/catalog/en/neveria-duduk.html): Free Armenian duduk library with 20 patches, 289 sample zones, three recordings and creative sounds; requires Fantasia v1.1.2 or later.
 - [Neveria Haegeum](https://funtasiaaudio.github.io/catalog/en/neveria-haegeum.html): Free Korean haegeum library with 17 patches and 348 sample zones; requires Fantasia v1.1.2 or later.
+- [Neveria Phantom Piano](https://funtasiaaudio.github.io/catalog/en/neveria-phantom-piano.html): Free experimental piano library with 11 patches and 580 sample zones; requires Fantasia v1.1.2 or later.
 - [Lisetta Ajaeng](https://funtasiaaudio.github.io/catalog/en/lisetta-ajaeng.html): Free Korean Sanjo Ajaeng library for Fantasia with 14 patches, 128 sample zones, 41 traditional performance phrases and six creative sounds.
 
 - [Amalie Đàn Tranh](https://funtasiaaudio.github.io/catalog/en/amalie-dan-tranh.html): Free Vietnamese zither library with 115 recordings and 16 patches; requires Fantasia.

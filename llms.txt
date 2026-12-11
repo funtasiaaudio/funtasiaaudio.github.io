@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Arcia Arpasauro](https://funtasiaaudio.github.io/catalog/en/arcia-arpasauro.html): Free experimental string instrument library for Fantasia; 14 patches, 30 zones, 12 original recordings.
+
 - [Lumina Ancient Flutes](https://funtasiaaudio.github.io/catalog/en/lumina-ancient-flutes.html): Free historical Low Quint Flute library with 14 patches, 1,279 sample zones and 277 selected recordings; requires Fantasia v1.1.2 or later.
 
 - [Elysia Toy Piano](https://funtasiaaudio.github.io/catalog/en/elysia-toy-piano.html): Free Fantasia toy piano library with 18 patches, 487 sample zones and 168 CC0 recordings from Hape and Schoenhut; requires Fantasia.

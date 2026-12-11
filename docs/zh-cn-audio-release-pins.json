@@ -50,6 +50,15 @@
       "sha256": "3585d971ba5ec494405f0ecc7ca6f99d806dc93cf7eb0b1d97d9b6da6506d9ed"
     },
     {
+      "name": "Arcia Taishogoto",
+      "repository": "Arcia-Taishogoto",
+      "tag": "v1.0.0",
+      "asset": "Arcia.Taishogoto.zip",
+      "version": "v1.0.0",
+      "bytes": 448124037,
+      "sha256": "c3fa13e049a5f75a2b6c06d75593e09ea419e467d2b5927334719781c2b54e2e"
+    },
+    {
       "name": "Noela Janggu",
       "repository": "Noela-Janggu",
       "tag": "v1.0.0",
@@ -1369,15 +1378,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Arcia Taishogoto",
-      "repository": "Arcia-Taishogoto",
-      "tag": "v1.0.0",
-      "asset": "Arcia.Taishogoto.zip",
-      "version": "v1.0.0",
-      "bytes": 448124037,
-      "sha256": "c3fa13e049a5f75a2b6c06d75593e09ea419e467d2b5927334719781c2b54e2e"
     }
   ]
 }

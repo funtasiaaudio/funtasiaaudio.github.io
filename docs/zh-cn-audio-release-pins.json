@@ -641,6 +641,15 @@
       "sha256": "9999a714361114aee601c67907b27197744f930b896638f38f2f51463f96920e"
     },
     {
+      "name": "Arcia Arpasauro",
+      "repository": "Arcia-Arpasauro",
+      "tag": "v1.0.0",
+      "asset": "Arcia.Arpasauro.zip",
+      "version": "v1.0.0",
+      "bytes": 53028872,
+      "sha256": "f77cc2cb8894e084f399d98818c2a7568d2ec0c9fc0b29ac3a2ab9049438007a"
+    },
+    {
       "name": "Lisetta Squidpipes",
       "repository": "Lisetta-Squidpipes",
       "tag": "v1.0.0",

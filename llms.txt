@@ -27,6 +27,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## Official Audio product pages (English)
 
+- [Elysia Toy Piano](https://funtasiaaudio.github.io/catalog/en/elysia-toy-piano.html): Free Fantasia toy piano library with 18 patches, 487 sample zones and 168 CC0 recordings from Hape and Schoenhut; requires Fantasia.
+
 - [Ernesta Pyeongyeong](https://funtasiaaudio.github.io/catalog/en/ernesta-pyeongyeong.html): Free Korean stone chime library for Fantasia with 15 patches, 624 sample zones and 48 recorded strikes; requires Fantasia.
 
 - [Adelina Taepyeongso](https://funtasiaaudio.github.io/catalog/en/adelina-taepyeongso.html): Fantasia instrument library; requires Fantasia.

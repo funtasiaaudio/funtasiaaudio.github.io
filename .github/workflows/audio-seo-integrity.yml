@@ -2,6 +2,7 @@ name: Audio SEO integrity
 on:
   pull_request:
     paths:
+      - 'academy/**'
       - 'catalog/**'
       - 'world/**'
       - 'instruments/**'
@@ -16,6 +17,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'academy/**'
       - 'catalog/**'
       - 'world/**'
       - 'instruments/**'

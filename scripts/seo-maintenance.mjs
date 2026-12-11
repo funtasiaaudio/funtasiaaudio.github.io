@@ -41,6 +41,19 @@ export function planSeo({read,exists,checkVisibleCounts=true}){
  const sitemap=[...get('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]),urlSet=new Set(sitemap),files=new Map();
  assert(sitemap.length===urlSet.size,'Duplicate sitemap URLs');
  for(const url of sitemap){try{const p=filePath(url);assert(exists(p),'Missing sitemap target '+p);if(exists(p))files.set(url,p);}catch(e){errors.push(String(e));}}
+ if(exists('academy/index.html')){
+  const base=HOST+'/academy/', cards=[...get('academy/index.html').matchAll(/<a\b[^>]*>/gi)].map(m=>m[0]).filter(tag=>/\sdata-lesson\s*=/i.test(tag));
+  assert(urlSet.has(base),'Academy page missing from sitemap '+base);
+  assert(cards.length>0,'No Academy lesson cards found');
+  for(const card of cards){
+   const href=card.match(/\shref\s*=\s*(["'])(.*?)\1/i)?.[2];
+   try{
+    const url=new URL(href??'',base);
+    assert(url.origin===HOST&&/^\/academy\/lessons\/[a-z0-9-]+\/$/.test(url.pathname)&&!url.search&&!url.hash,'Invalid Academy lesson link '+href);
+    assert(urlSet.has(url.href),'Academy lesson missing from sitemap '+url.href);
+   }catch(e){errors.push('Invalid Academy lesson link '+href+': '+e.message);}
+  }
+ }
  const scope=[...files].filter(([u,p])=>/^(?:catalog\/(?:ja|en|de|fr|ru|zh-cn)\/[^/]+\.html|guides\/(?:ja|en|de|fr|ru|zh-cn)\/[^/]+\.html|audio\/about\/(?:ja|en|de|fr|ru|zh-cn)\/index\.html)$/.test(p)&&!/^catalog\/[^/]+\/index\.html$/.test(p));
  for(const [url,p] of scope){try{
   const h=get(p),links=tags(h),canon=links.filter(x=>attr(x,'rel')==='canonical');assert(canon.length===1&&attr(canon[0]||'','href')===url,'Canonical '+p);assert((h.match(/<h1\b/gi)||[]).length===1,'H1 '+p);assert(schema(h).length>0,'Missing JSON-LD '+p);

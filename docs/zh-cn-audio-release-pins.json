@@ -508,6 +508,22 @@
       "sha256": "8e384b0e1acc8352908d5daa1881b960b61400fed8741ec606adb30df8fa3e6e"
     },
     {
+      "name": "Myrie Clavichord",
+      "repository": "Myrie_Clavichord",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Myrie_Clavichord_v1.0.0_Part1.zip",
+      "bytes": 1784698869,
+      "sha256": "278d8e94a6b945d2f53515d5ca0e9003098613b54bf888ee71bd613d0eb0669d",
+      "additionalAssets": [
+        {
+          "asset": "Myrie_Clavichord_v1.0.0_Part2.zip",
+          "bytes": 2029607943,
+          "sha256": "fe0e9f32e2ab6a78cda25e4ca734bf781ee9536f2c37f6e52b6a2d179c7d5e69"
+        }
+      ]
+    },
+    {
       "name": "Luciela Harp",
       "repository": "Luciela-Harp",
       "tag": "v1.0.0",

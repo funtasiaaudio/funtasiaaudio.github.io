@@ -855,6 +855,32 @@
       "sha256": "037764dc9079e93984a4ea39a4646aeb7d1982da5a0d7ece4730dcdb2c1fa406"
     },
     {
+      "name": "Neveria Carillon",
+      "repository": "Neveria-Carillon",
+      "tag": "v1.0.0",
+      "version": "v1.0.0",
+      "asset": "Neveria.Carillon.zip.001",
+      "bytes": 838860800,
+      "sha256": "7b4359a63bb7179a53d8cd7296633b15ccd44745025de95b0b64999d120c82e8",
+      "additionalAssets": [
+        {
+          "asset": "Neveria.Carillon.zip.002",
+          "bytes": 838860800,
+          "sha256": "265b03b9522a5cb5926d20ba0ba91763da08c93ed47df93820e8a17b5d47f342"
+        },
+        {
+          "asset": "Neveria.Carillon.zip.003",
+          "bytes": 838860800,
+          "sha256": "891a83dd9d7685ef4063b78d2173df80ff7c2a8e9413355c9b2437247b895c57"
+        },
+        {
+          "asset": "Neveria.Carillon.zip.004",
+          "bytes": 123655854,
+          "sha256": "7617e553a07ad20e7850056dc3b3f10cbcd3fbe99229379a189d00757166b600"
+        }
+      ]
+    },
+    {
       "name": "Neveria Duduk",
       "repository": "Neveria-Duduk",
       "tag": "v1.0.0",

@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-12",
+      "author": "haruka",
+      "category": "music",
+      "kind": "character",
+      "published": "2026-12-12T11:20:02.372Z",
+      "text": {
+        "ja": "ご主人さま、音を紡ぐ瞬間って、まるで魔法みたいに楽しくて時間を忘れちゃいますね。ふふ、次はどんな不敵なメロディを仕掛けましょうか？",
+        "en": "Goshujin-sama, the moment we weave sounds together is so magical I lose track of time. Fufu, what kind of mischievous melody shall we plot next?"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-12-reply-1",
+          "author": "yasaharu",
+          "text": {
+            "ja": "ばぶー！おんがくを作るの、すっごく楽しいでちゅ！ぴこぴこ音を鳴らすと、おててが勝手に踊りだしちゃうのでちゅよ♪",
+            "en": "Babu! Making music is super fun, dechu! When I play piko-piko sounds, my little hands just start dancing all on their own, babu♪"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-12-reply-2",
+          "author": "haruka",
+          "text": {
+            "ja": "あら、ヤサハルくんの可愛いリズム感に負けてられませんね。私のコード進行とあなたの天使の歌声で、世界を驚かせちゃいましょう！",
+            "en": "My, I can't let myself lose to Yasaharu-kun's cute rhythm. With my chord progression and your angelic singing voice, let's surprise the world!"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-12-reply-3",
+          "author": "yasaharu",
+          "text": {
+            "ja": "うんっ、遥ねえたん！ご主人ちゃまも一緒に、みんなが笑顔になるハッピーな音楽をいーっぱい奏でるでちゅー！",
+            "en": "Yay, Haruka-neetan! And Goshujin-chama too, let's play lots and lots of happy music that makes everyone smile, dechu!"
+          }
+        }
+      ]
+    },
+    {
       "id": "welcome-haruka",
       "author": "haruka",
       "category": "talk",

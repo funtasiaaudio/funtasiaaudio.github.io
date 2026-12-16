@@ -55,6 +55,18 @@
     goodsTag: '#explore #goods .tag',
     goodsBody: '#explore #goods p',
     goodsMore: '#explore #goods .more',
+    partnerPreview_status: '#partner-preview-status',
+    partnerPreview_intro: '#partner-preview-intro',
+    partnerPreview_rate: '#partner-preview-rate',
+    partnerPreview_free_title: '#partner-preview-free-title',
+    partnerPreview_free: '#partner-preview-free',
+    partnerPreview_attribution_title: '#partner-preview-attribution-title',
+    partnerPreview_attribution: '#partner-preview-attribution',
+    partnerPreview_reward_title: '#partner-preview-reward-title',
+    partnerPreview_reward: '#partner-preview-reward',
+    partnerPreview_freedom_title: '#partner-preview-freedom-title',
+    partnerPreview_freedom: '#partner-preview-freedom',
+    partnerPreview_note: '#partner-preview-note',
     angelTag: '#angel-entrance-tag',
     angelBody: '#angel-entrance-body',
     angelMore: '#angel-entrance-more',
@@ -482,6 +494,83 @@
   const developerGuildCopy = {"en":["Independent Developers","A free, reviewed directory of independent audio developers and products from Japan, grounded in development philosophy and validation evidence.","Visit Guild →"],"de":["Unabhängige Entwickler","Ein kostenloses, geprüftes Verzeichnis unabhängiger Audioentwickler und Produkte aus Japan, gestützt auf Entwicklungsphilosophie und Prüfnachweise.","Guild öffnen →"],"fr":["Développeurs indépendants","Un annuaire gratuit de développeurs audio indépendants et de produits du Japon, examinés selon leur philosophie de développement et leurs preuves de validation.","Visiter Guild →"],"ru":["Независимые разработчики","Бесплатный каталог независимых аудиоразработчиков и продуктов из Японии с проверкой философии разработки и результатов тестирования.","Открыть Guild →"],"zh-CN":["独立开发者","基于开发理念和验证证据，免费收录并介绍来自日本的独立音频开发者及其产品。","进入 Guild →"]};
   for (const [locale, values] of Object.entries(developerGuildCopy)) {
     Object.assign(copy[locale], { developerGuildTag: values[0], developerGuildBody: values[1], developerGuildMore: values[2] });
+  }
+  // Creator partner preview: localized public information, no enrollment.
+  const partnerPreviewCopy = {
+  "en": [
+    "COMING SOON · IN DEVELOPMENT",
+    "We're building a partner program for musicians, YouTubers, educators and sound designers. Sharing free plugins and creating useful content will count alongside sales.",
+    "Planned standard commission rates on eligible product revenue before tax",
+    "Grow by sharing free plugins",
+    "FUNtasia Contribution Points (FCP) reward creative contributions. You can qualify for Ambassador review without making a sale.",
+    "365-day attribution",
+    "Eligible repeat purchases and existing customers count, too. Customers will also be able to choose a creator to support indefinitely and change or remove that choice.",
+    "$10 minimum payout · No earnings cap",
+    "Creators will have an annual allowance of 10 NFR products, with additional approvals possible. Ambassadors will get ALL ACCESS to eligible products. The standard commission confirmation period is planned to be 30 days.",
+    "Create and review freely",
+    "No joining fee, sales or posting quotas, or exclusivity. Positive reviews are not required, and legitimately earned ranks are protected.",
+    "The program is in development. Applications, registration and payouts have not started. Final participation terms and the launch date will be announced when the program opens."
+  ],
+  "de": [
+    "DEMNÄCHST · IN ENTWICKLUNG",
+    "Wir entwickeln ein Partnerprogramm für Musiker, YouTuber, Lehrende und Sounddesigner. Neben Verkäufen zählen auch die Vorstellung kostenloser Plugins und kreative Beiträge.",
+    "Geplante Standardprovision auf anrechenbare Produktumsätze ohne Steuern",
+    "Aufstieg auch mit kostenlosen Plugins",
+    "Kreative Beiträge werden mit FUNtasia Contribution Points (FCP) bewertet. Auch ohne Verkäufe ist eine Prüfung für den Ambassador-Rang möglich.",
+    "365 Tage Zuordnung",
+    "Auch berechtigte Wiederholungskäufe und Empfehlungen an Bestandskunden zählen. Kunden sollen einen Creator freiwillig auf unbestimmte Zeit unterstützen und diese Wahl ändern oder aufheben können.",
+    "Mindestauszahlung 10 USD · Keine Provisionsobergrenze",
+    "Creator erhalten jährlich Zugang zu 10 NFR-Produkten; weitere Freigaben sind möglich. Ambassadors erhalten ALL ACCESS zu berechtigten Produkten. Die reguläre Bestätigungsfrist für Provisionen soll 30 Tage betragen.",
+    "Kreative und redaktionelle Freiheit",
+    "Keine Teilnahmegebühr, Verkaufs- oder Veröffentlichungspflichten und keine Exklusivität. Positive Rezensionen sind nicht erforderlich. Rechtmäßig erworbene Ränge werden geschützt.",
+    "Das Programm ist in Entwicklung. Bewerbungen, Registrierung und Auszahlungen haben noch nicht begonnen. Die endgültigen Teilnahmebedingungen und der Starttermin werden zur Veröffentlichung bekannt gegeben."
+  ],
+  "fr": [
+    "BIENTÔT · EN DÉVELOPPEMENT",
+    "Nous préparons un programme de partenariat pour les musiciens, vidéastes, enseignants et sound designers. Les ventes, la présentation de plugins gratuits et les contributions créatives seront valorisées.",
+    "Taux de commission standard prévus sur les ventes éligibles hors taxes",
+    "Progresser grâce aux plugins gratuits",
+    "Les FUNtasia Contribution Points (FCP) récompensent les contributions créatives. Même sans vente, il sera possible de devenir éligible à l'examen du rang Ambassador.",
+    "Attribution pendant 365 jours",
+    "Les achats répétés et les recommandations aux clients existants seront éligibles si les conditions d’attribution sont remplies. Les clients pourront aussi choisir de soutenir un créateur sans limite de durée et modifier ou retirer ce choix.",
+    "Versement minimum de 10 USD · Commissions sans plafond",
+    "Les Creators disposeront de 10 produits NFR par an, avec possibilité d’autorisations supplémentaires. Les Ambassadors bénéficieront de l’ALL ACCESS aux produits éligibles. Le délai normal de validation des commissions prévu est de 30 jours.",
+    "Liberté de création et de critique",
+    "Aucun frais d'inscription, quota de vente ou de publication, ni exclusivité. Aucun avis positif n’est exigé. Les rangs acquis légitimement sont protégés.",
+    "Le programme est en cours de développement. Les candidatures, inscriptions et versements n’ont pas commencé. Les conditions définitives et la date de lancement seront annoncées à l’ouverture."
+  ],
+  "ru": [
+    "СКОРО · В РАЗРАБОТКЕ",
+    "Мы готовим партнёрскую программу для музыкантов, авторов YouTube, преподавателей и саунд-дизайнеров. Помимо продаж будут учитываться обзоры бесплатных плагинов и творческие достижения.",
+    "Планируемые стандартные ставки вознаграждения от учитываемой выручки без налогов",
+    "Рост благодаря бесплатным плагинам",
+    "Творческий вклад оценивается баллами FUNtasia Contribution Points (FCP). Претендовать на рассмотрение для ранга Ambassador можно даже без продаж.",
+    "Атрибуция в течение 365 дней",
+    "При соблюдении условий атрибуции учитываются повторные покупки и рекомендации существующим клиентам. Клиенты смогут добровольно выбрать автора для бессрочной поддержки, изменить или отменить этот выбор.",
+    "Минимальная выплата 10 USD · Без лимита вознаграждения",
+    "Для Creator предусмотрено 10 NFR-продуктов в год с возможностью дополнительного одобрения. Ambassador получит ALL ACCESS к участвующим продуктам. Обычный срок подтверждения вознаграждения — 30 дней по плану.",
+    "Свобода творчества и обзоров",
+    "Без вступительных взносов, квот продаж или публикаций и эксклюзивности. Положительные обзоры не обязательны. Законно полученные ранги защищаются.",
+    "Программа находится в разработке. Приём заявок, регистрация и выплаты ещё не начались. Окончательные условия участия и дата запуска будут объявлены при открытии."
+  ],
+  "zh-CN": [
+    "即将推出 · 开发中",
+    "我们正在为音乐人、YouTube 创作者、教育工作者和声音设计师筹备合作伙伴计划。除了销售，免费插件推广和创作贡献也会得到认可。",
+    "计划中的标准佣金比例（按符合条件的税前产品销售收入计算）",
+    "仅推广免费插件也能晋级",
+    "通过 FUNtasia Contribution Points（FCP）评估创作贡献。即使没有销售业绩，也可以达到 Ambassador 晋级审核条件。",
+    "365 天归因有效期",
+    "符合归因条件的复购及向现有客户推荐也可获得佣金。购买者还可自愿长期支持指定创作者，并随时修改或解除关联。",
+    "最低提现 10 美元 · 佣金无上限",
+    "CREATOR 每年可领取 10 款 NFR 产品，也可申请额外授权；AMBASSADOR 可享符合条件产品的 ALL ACCESS。常规佣金确认期计划为 30 天。",
+    "创作与评价自由",
+    "无参与费用、销售或发布指标，也无独家合作要求。不强制好评，并保护正当获得的等级。",
+    "计划仍在开发中，申请、注册及佣金支付尚未开放。正式参与条件和上线日期将在计划开放时公布。"
+  ]
+};
+  const partnerPreviewKeys = ["partnerPreview_status","partnerPreview_intro","partnerPreview_rate","partnerPreview_free_title","partnerPreview_free","partnerPreview_attribution_title","partnerPreview_attribution","partnerPreview_reward_title","partnerPreview_reward","partnerPreview_freedom_title","partnerPreview_freedom","partnerPreview_note"];
+  for (const [locale, values] of Object.entries(partnerPreviewCopy)) {
+    partnerPreviewKeys.forEach((key, index) => { copy[locale][key] = values[index]; });
   }
   const appealNodes = appealKeys.map(key => document.querySelector('[data-appeal="' + key + '"]'));
   const appealOriginal = appealNodes.map(node => node?.innerHTML ?? '');

@@ -1,0 +1,279 @@
+[
+  {
+    "id": "charter",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0 §17",
+    "ja": {
+      "text": "FUNtasiaは、すべての人が尊重され、自分らしく生き、自由に創作活動を行える社会を支持します。\n\n私たちは、LGBTQ+の人々の権利、人権、ジェンダー平等、多様性、障がい者の社会参加、教育機会の平等を支持します。\n\n世界の文化と伝統音楽を尊重し、動物の生命と福祉、自然環境、平和、人道支援を大切にする活動に共感します。\n\nすべての創作者の個性、独立性、表現の自由を尊重し、人間による創作も、AIを活用した創作も、それぞれの可能性を大切にします。\n\n音楽、芸術、教育、テクノロジーを通じて、私たちにできる社会貢献を積み重ねていきます。\n\n社会的理念への賛同を誰かに強制することなく、互いの違いと自由を尊重します。\n\nそして、私たち自身の活動を誠実かつ透明性のある形で社会へ伝えていきます。\n\n知識を分かち合うこと。\n文化を受け継ぐこと。\n生命と未来を大切にすること。\n自由に創造すること。\n\nこれらは、FUNtasiaが大切にする価値です。"
+    },
+    "en": {
+      "text": "FUNtasia supports a society where everyone is respected, can live as themselves and can create freely.\n\nWe support LGBTQ+ rights, human rights, gender equality, diversity, the participation of people with disabilities and equal access to education.\n\nWe respect the world’s cultures and traditional music, and support animal welfare, nature conservation, peace and humanitarian aid.\n\nWe respect every creator’s individuality, independence and freedom of expression. We value the possibilities of both human creativity and AI-assisted work.\n\nThrough music, art, education and technology, we aim to contribute in ways that are within our means.\n\nWe respect our differences and freedoms without requiring anyone to share our social commitments.\n\nWe will communicate our activities honestly and transparently.\n\nSharing knowledge. Passing on culture. Caring for life and the future. Creating freely.\n\nThese are the values FUNtasia stands for."
+    },
+    "category": "general",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "pride",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "LGBTQ+・多様性",
+      "text": "性的指向、性自認、ジェンダー表現にかかわらず、すべての人の尊厳と平等な権利、婚姻の平等を支持します。差別や嫌がらせに反対し、本人の同意のないアウティングを防ぎ、プライバシーと創作の自由を尊重します。Prideへの賛同は年間を通じて表明し、参加や賛同を利用条件にしません。"
+    },
+    "en": {
+      "title": "Pride & Inclusion",
+      "text": "We support equal rights, dignity and marriage equality, regardless of sexual orientation, gender identity or expression. We oppose discrimination and harassment, respect privacy and creative freedom, and oppose outing people without consent. Our support is year-round. Participation or agreement is never a condition of using our products."
+    },
+    "slogan": "Be Yourself. Create Freely.",
+    "category": "pride",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "equality",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "人権・ジェンダー平等",
+      "text": "人種、民族、国籍、性別、宗教、年齢、障がい、経済的背景などによる不当な差別に反対します。人間の尊厳、思想・良心の自由、平等な教育・創作・仕事の機会を尊重し、採用や報酬は公平な条件に基づく方針です。"
+    },
+    "en": {
+      "title": "Human Rights & Equality",
+      "text": "We oppose unfair discrimination based on race, ethnicity, nationality, gender, religion, age, disability, economic background and other personal characteristics. We respect human dignity, freedom of conscience and equal access to learning, creative work and employment. Hiring and compensation should be fair."
+    },
+    "slogan": "Everyone Deserves Dignity, Respect and Equal Opportunity.",
+    "category": "equality",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "accessibility",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "障がい者支援・アクセシビリティ",
+      "text": "障がいの有無にかかわらず、創作や学習に参加できる環境を目指します。キーボード操作、読み上げ、可読性、拡大、動きの抑制などを段階的に改善し、アクセシビリティを有償版だけに限定しません。実装・検証済みの機能を区別して報告します。"
+    },
+    "en": {
+      "title": "Accessibility",
+      "text": "We aim to make creative work and learning accessible to people with and without disabilities. Our plans include keyboard access, screen reader support, readable text, scaling and reduced motion. Accessibility is not reserved for paid editions. We will report which features have actually been implemented and tested."
+    },
+    "slogan": "Creativity Without Barriers.",
+    "category": "accessibility",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "heritage",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "文化・伝統音楽",
+      "text": "世界の楽器や伝統音楽を尊重し、FantasiaとAcademyを通じて学びの機会を広げます。録音・資料の権利、文化的背景、伝統的知識を尊重し、伝統音色と創作音色を区別します。地域の演奏家や研究者との協力を大切にします。"
+    },
+    "en": {
+      "title": "Cultural Heritage",
+      "text": "We respect musical traditions around the world and aim to share learning resources through Fantasia and Academy. We respect recording rights, cultural context and traditional knowledge, and distinguish traditional sounds from creative adaptations. We welcome collaboration with local musicians and researchers."
+    },
+    "slogan": "Every Culture Has a Voice.",
+    "category": "heritage",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "education",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "無償教育",
+      "text": "音楽、音響、技術、芸術を学ぶ機会は誰にでも開かれるべきです。Academyの基本教材は無償・原則登録不要とし、有償製品の購入を条件にしません。正確で有用な教材と実践環境を提供し、出典・訂正・権利を尊重します。"
+    },
+    "en": {
+      "title": "Open Education",
+      "text": "Everyone should have the opportunity to learn music, audio, technology and art. Academy’s core materials are intended to be free, generally without registration or a required purchase. We value useful, accurate resources, practical tools, sources, corrections and creators’ rights."
+    },
+    "slogan": "Knowledge Belongs to Everyone.",
+    "category": "education",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "animals",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "動物福祉",
+      "text": "伴侶動物、野生動物、飼育動物・家畜の心身の福祉を尊重します。虐待、遺棄、違法取引、不必要な苦痛に反対し、責任ある飼育と生息環境の保護を支持します。録音や撮影で動物に過度な負担を与えない方針です。"
+    },
+    "en": {
+      "title": "Animal Welfare",
+      "text": "We respect the welfare of companion animals, wildlife and farmed or captive animals. We oppose cruelty, abandonment, illegal trade and unnecessary suffering. We support responsible care and habitat protection, and aim to avoid undue distress during recording or filming."
+    },
+    "slogan": "Every Life Deserves Compassion.",
+    "category": "animals",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "green",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "環境保護・持続可能性",
+      "text": "自然環境、生物多様性、気候変動対策、持続可能な資源利用を支持します。音質を強制的に犠牲にせず、処理効率と事業運営の改善を目指します。消費電力や環境負荷の削減は実測・算定根拠がある場合にのみ報告します。"
+    },
+    "en": {
+      "title": "Green Future",
+      "text": "We support nature conservation, biodiversity, climate action and sustainable resource use. We aim to improve processing efficiency and operations without imposing lower audio quality. We will report energy or environmental savings only when supported by measurements or documented calculations."
+    },
+    "slogan": "Create Today. Protect Tomorrow.",
+    "category": "green",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "peace",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "平和・人道支援",
+      "text": "平和的共存、民間人の生命と尊厳、難民・避難民や災害被災者への人道支援を支持します。国籍や文化を理由に人々を一律に排除しません。音楽、芸術、教育による交流を大切にし、支援活動を軍事資金提供や政党支持とは分離します。"
+    },
+    "en": {
+      "title": "Peace & Humanity",
+      "text": "We support peaceful coexistence, civilian protection and humanitarian aid for refugees, displaced people and disaster survivors. We do not exclude people solely because of nationality or culture. We value exchange through music, art and education; humanitarian support is separate from military funding and party endorsements."
+    },
+    "slogan": "Music Beyond Borders.",
+    "category": "peace",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  },
+  {
+    "id": "freedom",
+    "version": "1.0.0",
+    "publication_status": "APPROVED_PENDING_PUBLICATION",
+    "owner_approval": true,
+    "publication_date": null,
+    "source": "FSC-MASTER-1.0.0",
+    "ja": {
+      "title": "創作・表現の自由",
+      "text": "創作者の個性、表現、技術選択、知的財産権と独立性を尊重します。人間による創作もAI支援創作も、成果物の品質・独自性・権利に基づいて評価します。批判的なレビューや異なる作風を尊重し、不当な企業介入、嫌がらせ、権利侵害に反対します。"
+    },
+    "en": {
+      "title": "Creative Freedom",
+      "text": "We respect creators’ individuality, freedom of expression, choice of tools, intellectual property and independence. We judge human-made and AI-assisted work by its quality, originality and rights compliance. We respect critical reviews and different styles, and oppose undue corporate interference, harassment and rights violations."
+    },
+    "slogan": "Create Without Boundaries.",
+    "category": "freedom",
+    "revision_history": [
+      {
+        "version": "0.1.0",
+        "change": "Initial bilingual draft; unchanged in v0.2.0."
+      },
+      {
+        "version": "1.0.0",
+        "change": "Owner accepted RC1; approved for release preparation. Actual publication date not recorded."
+      }
+    ]
+  }
+]

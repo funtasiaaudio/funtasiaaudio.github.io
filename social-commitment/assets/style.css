@@ -16,3 +16,6 @@ main:focus{outline:3px solid #825324;outline-offset:-3px}
 .impact-filters select{max-width:100%;min-height:44px}
 @media(max-width:480px){header{padding:12px 16px}main{padding-inline:16px}.hero h1{letter-spacing:0}.hero .lead{font-size:1rem}.fsc-footer .fsc-pride{align-items:flex-start}.fsc-footer .fsc-pride span{min-width:0}.fsc-footer .fsc-links{display:grid;grid-template-columns:minmax(0,1fr)}.section{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Return to the FUNtasia main website. */
+header .fsc-return{display:inline-flex;align-items:center;gap:.45em;min-height:44px;padding:8px 12px;border:1px solid #829789;border-radius:4px;font-size:.9rem;text-decoration:none}header .fsc-return:hover{background:var(--soft)}footer .fsc-return{display:inline-flex;align-items:center;gap:.45em;min-height:44px}header .fsc-return span,footer .fsc-return span{flex:none}

@@ -10,6 +10,9 @@
 
   const selectors = {
     languageLabel: '#home-language-label',
+    socialTitle: '#social-commitment-title',
+    socialCopy: '#social-commitment-copy',
+    socialMore: '#social-commitment-more',
     heroEyebrow: '.hero .eyebrow',
     heroTitle: '.hero h1',
     heroLead: '.hero .lead',
@@ -572,6 +575,16 @@
   for (const [locale, values] of Object.entries(partnerPreviewCopy)) {
     partnerPreviewKeys.forEach((key, index) => { copy[locale][key] = values[index]; });
   }
+  const socialCopy = {
+    en: ['Creativity Belongs to Everyone.', 'Explore our commitment to diversity, human rights, education, culture, animal welfare, the environment, peace and creative freedom.', 'Explore Social Commitment →'],
+    de: ['Kreativität gehört allen.', 'Entdecken Sie unser Engagement für Vielfalt, Menschenrechte, Bildung, Kultur, Tierschutz, Umwelt, Frieden und kreative Freiheit.', 'Unser gesellschaftliches Engagement →'],
+    fr: ['La créativité appartient à tous.', 'Découvrez notre engagement pour la diversité, les droits humains, l’éducation, la culture, le bien-être animal, l’environnement, la paix et la liberté de création.', 'Découvrir nos engagements →'],
+    ru: ['Творчество принадлежит каждому.', 'Наши ценности: многообразие, права человека, образование, культура, защита животных, окружающая среда, мир и свобода творчества.', 'Наши общественные принципы →'],
+    'zh-CN': ['创作自由属于每一个人。', '了解 FUNtasia 对多元包容、人权、教育、文化、动物福利、环境保护、和平与创作自由的承诺。', '了解社会责任理念与活动 →']
+  };
+  for (const [locale, values] of Object.entries(socialCopy)) {
+    [copy[locale].socialTitle, copy[locale].socialCopy, copy[locale].socialMore] = values;
+  }
   const appealNodes = appealKeys.map(key => document.querySelector('[data-appeal="' + key + '"]'));
   const appealOriginal = appealNodes.map(node => node?.innerHTML ?? '');
 
@@ -672,6 +685,9 @@
     for (const link of developerGuildLinks) link.href = locale === 'ja' ? 'guild/ja/index.html' : 'guild/en/index.html';
     for (const link of aboutLinks) link.href = locale === 'zh-CN' ? 'about/zh-cn/' : 'about/?lang=' + locale;
     for (const link of supportLinks) link.href = locale === 'zh-CN' ? 'support/zh-cn/' : 'support/';
+    for (const link of document.querySelectorAll('[data-social-link]')) {
+      link.href = locale === 'ja' ? 'social-commitment/' : 'social-commitment/en.html';
+    }
     if (select) select.value = locale;
     if (remember) {
       try { localStorage.setItem(storageKey, locale); } catch { /* Browsing without local storage is supported. */ }

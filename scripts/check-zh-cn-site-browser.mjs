@@ -596,6 +596,26 @@ try {
   verify(cardAlts.every(alt=>/[\u3400-\u9fff]/u.test(alt)),
     'Some Chinese catalog artwork descriptions are still entirely English: '+
     cardAlts.filter(alt=>!/[\u3400-\u9fff]/u.test(alt)).join(' | '));
+  // Regression: the newly released Piri library is discoverable in each locale,
+  // classified as winds, and links to the actual single-archive release.
+  for (const locale of ['ja','en','de','fr','ru','zh-cn']) {
+    const prefix=origin+'/catalog/'+locale+'/';
+    await aliasPage.goto(prefix+'fantasia-libraries.html',{waitUntil:'load'});
+    const piri=aliasPage.locator('.library-hub-card').filter({has:aliasPage.locator('a[href="lumina-piri.html"]')});
+    verify(await piri.count()===1,locale+' Lumina Piri hub entry');
+    await aliasPage.locator('[data-library-family="winds"]').click();
+    await aliasPage.locator('.library-family-search').fill('Lumina Piri');
+    verify(await piri.isVisible(),locale+' Lumina Piri wind search');
+    await aliasPage.locator('[data-library-family="strings"]').click();
+    verify(!(await piri.isVisible()),locale+' Lumina Piri excluded from strings');
+    await aliasPage.locator('[data-library-family="winds"]').click();
+    await piri.locator('a[href="lumina-piri.html"]').first().click();
+    verify(new URL(aliasPage.url()).pathname==='/catalog/'+locale+'/lumina-piri.html',
+      locale+' Lumina Piri detail navigation');
+    verify(await aliasPage.locator('h1').textContent()==='Lumina Piri',locale+' Lumina Piri heading');
+    verify(await aliasPage.locator('a[href="https://github.com/funtasiaaudio/Lumina-Piri/releases/download/v1.0.0/Lumina.Piri.zip"]').count()>0,
+      locale+' Lumina Piri official ZIP');
+  }
   await aliasContext.close();
 
 } catch(error) {

@@ -864,6 +864,15 @@
       "sha256": "33bf8ccb876e170f5dc7e409b6e9f0619950bb6b03fb72e79b1b1d35c1b2a99f"
     },
     {
+      "name": "Laviera Guitar Headstocks",
+      "repository": "Laviera-Guitar-Headstocks",
+      "tag": "v1.0.0",
+      "asset": "Laviera.Guitar.Headstocks.zip",
+      "version": "v1.0.0",
+      "bytes": 238063229,
+      "sha256": "a7defee8a7163424ea9de26cff2e302418da5da57b9832b1bf064cf8b4eafe6c"
+    },
+    {
       "name": "Neveria Death Whistle",
       "repository": "Neveria_Death_Whistle",
       "tag": "v1.0.0",

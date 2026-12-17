@@ -68,6 +68,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Laviera Ice Percussion](https://funtasiaaudio.github.io/catalog/en/laviera-ice-percussion.html): Free ice percussion library with 20 patches and 35 sample zones; requires Fantasia v1.1.2 or later.
 - [Neveria Death Whistle](https://funtasiaaudio.github.io/catalog/en/neveria-death-whistle.html): Free Aztec death whistle library with 20 patches, 148 sample zones and 29 recorded takes; requires Fantasia v1.1.2 or later.
 - [Teresia Saenghwang](https://funtasiaaudio.github.io/catalog/en/teresia-saenghwang.html): Free Korean saenghwang mouth organ library with 15 patches, 551 sample zones and eight creative sounds; requires Fantasia v1.1.2 or later.
+- [Lumina Piri](https://funtasiaaudio.github.io/catalog/en/lumina-piri.html): Free Korean piri library with 25 patches, 377 sample zones, three instruments and recorded Daepiri velocity layers; requires Fantasia.
 
 - [Elysia Accordion](https://funtasiaaudio.github.io/catalog/en/elysia-accordion.html): Free accordion library; requires Fantasia.
 - [Elysia Harmonica](https://funtasiaaudio.github.io/catalog/en/elysia-harmonica.html): Free harmonica library; requires Fantasia.

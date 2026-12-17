@@ -873,6 +873,15 @@
       "sha256": "ab03b86b03e729f29ff69060b69f1b993f2a83a6f24908cc97104d73143f04ed"
     },
     {
+      "name": "Lumina Piri",
+      "repository": "Lumina-Piri",
+      "tag": "v1.0.0",
+      "asset": "Lumina.Piri.zip",
+      "version": "v1.0.0",
+      "bytes": 839239555,
+      "sha256": "7dd3e89852827708644ba2682a2d089013c64da5b284164def6f10244636ced3"
+    },
+    {
       "name": "Amalie Santoor",
       "repository": "Amalie-Santoor",
       "tag": "v1.0.0",

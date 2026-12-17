@@ -616,6 +616,27 @@ try {
     verify(await aliasPage.locator('a[href="https://github.com/funtasiaaudio/Lumina-Piri/releases/download/v1.0.0/Lumina.Piri.zip"]').count()>0,
       locale+' Lumina Piri official ZIP');
   }
+  // Regression: Quartz Crystal is discoverable across all six localized library hubs.
+  for (const locale of ['ja','en','de','fr','ru','zh-cn']) {
+    const prefix=origin+'/catalog/'+locale+'/';
+    await aliasPage.goto(prefix+'fantasia-libraries.html',{waitUntil:'load'});
+    const quartz=aliasPage.locator('.library-hub-card').filter({has:aliasPage.locator('a[href="luciela-quartz-crystal.html"]')});
+    verify(await quartz.count()===1,locale+' Luciela Quartz Crystal hub entry');
+    await aliasPage.locator('[data-library-family="percussion"]').click();
+    await aliasPage.locator('.library-family-search').fill('Luciela Quartz Crystal');
+    verify(await quartz.isVisible(),locale+' Quartz Crystal percussion search');
+    await aliasPage.locator('[data-library-family="other"]').click();
+    verify(await quartz.isVisible(),locale+' Quartz Crystal other family');
+    await aliasPage.locator('[data-library-family="strings"]').click();
+    verify(!(await quartz.isVisible()),locale+' Quartz Crystal excluded from strings');
+    await aliasPage.locator('[data-library-family="percussion"]').click();
+    await quartz.locator('a[href="luciela-quartz-crystal.html"]').first().click();
+    verify(new URL(aliasPage.url()).pathname==='/catalog/'+locale+'/luciela-quartz-crystal.html',
+      locale+' Quartz Crystal detail navigation');
+    verify(await aliasPage.locator('h1').textContent()==='Luciela Quartz Crystal',locale+' Quartz Crystal heading');
+    verify(await aliasPage.locator('a[href="https://github.com/funtasiaaudio/Luciela_Quartz_Crystal/releases/download/v1.0.0/Luciela_Quartz_Crystal_v1.0.0_Library.zip"]').count()>0,
+      locale+' Quartz Crystal official ZIP');
+  }
   await aliasContext.close();
 
 } catch(error) {

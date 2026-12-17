@@ -855,6 +855,15 @@
       "sha256": "c2476fa874d6dec7e562791e6ff00596e5007e82a8c8d5e2beb9c2e3e4486b55"
     },
     {
+      "name": "Teresia Saenghwang",
+      "repository": "Teresia-Saenghwang",
+      "tag": "v1.0.0",
+      "asset": "Teresia.Saenghwang.zip",
+      "version": "v1.0.0",
+      "bytes": 762574409,
+      "sha256": "ab03b86b03e729f29ff69060b69f1b993f2a83a6f24908cc97104d73143f04ed"
+    },
+    {
       "name": "Amalie Santoor",
       "repository": "Amalie-Santoor",
       "tag": "v1.0.0",

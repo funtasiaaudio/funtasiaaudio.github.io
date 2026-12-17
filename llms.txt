@@ -146,6 +146,8 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [The Resonant Forge](https://funtasiaaudio.github.io/catalog/en/the-resonant-forge.html): Official product details and downloads.
 - [FUN Basic Filter Pack](https://funtasiaaudio.github.io/catalog/en/basic-filter-pack.html): Official product details and downloads.
 
+- [Miore Clockwork Percussion](https://funtasiaaudio.github.io/catalog/en/miore-clockwork-percussion.html): Official product details and downloads.
+
 ## Official product guides (English)
 
 - [Free VST3 plugins](https://funtasiaaudio.github.io/catalog/en/guides/free-vst3.html): Find free VST3 effects, virtual instruments and utilities from FUNtasia Audio.

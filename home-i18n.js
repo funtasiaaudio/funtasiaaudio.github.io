@@ -10,6 +10,9 @@
 
   const selectors = {
     languageLabel: '#home-language-label',
+    lifestyleCopy: '#lifestyle-card-copy',
+    lifestyleStatus: '#lifestyle-card-status',
+    lifestyleMore: '#lifestyle-card-more',
     socialTitle: '#social-commitment-title',
     socialCopy: '#social-commitment-copy',
     socialMore: '#social-commitment-more',
@@ -585,6 +588,16 @@
   for (const [locale, values] of Object.entries(socialCopy)) {
     [copy[locale].socialTitle, copy[locale].socialCopy, copy[locale].socialMore] = values;
   }
+  const lifestyleCopy = {
+    en: ['From your desktop to everyday life. Thoughtful products and ideas for music creators.', 'Coming soon', 'Explore Lifestyle →'],
+    de: ['Vom Desktop in den Alltag. Produkte und Ideen für das Leben von Musikschaffenden.', 'In Vorbereitung', 'Lifestyle entdecken →'],
+    fr: ['Du bureau au quotidien. Des produits et des idées pour la vie des créateurs de musique.', 'En préparation', 'Découvrir Lifestyle →'],
+    ru: ['От рабочего стола к повседневной жизни. Вещи и идеи для музыкантов и авторов.', 'В подготовке', 'Открыть Lifestyle →'],
+    'zh-CN': ['从桌面到日常生活。为音乐创作者介绍值得关注的产品与生活灵感。', '筹备中', '了解 Lifestyle →']
+  };
+  for (const [locale, values] of Object.entries(lifestyleCopy)) {
+    [copy[locale].lifestyleCopy, copy[locale].lifestyleStatus, copy[locale].lifestyleMore] = values;
+  }
   const appealNodes = appealKeys.map(key => document.querySelector('[data-appeal="' + key + '"]'));
   const appealOriginal = appealNodes.map(node => node?.innerHTML ?? '');
 
@@ -687,6 +700,9 @@
     for (const link of supportLinks) link.href = locale === 'zh-CN' ? 'support/zh-cn/' : 'support/';
     for (const link of document.querySelectorAll('[data-social-link]')) {
       link.href = locale === 'ja' ? 'social-commitment/' : 'social-commitment/en.html';
+    }
+    for (const link of document.querySelectorAll('[data-lifestyle-link]')) {
+      link.href = locale === 'ja' ? 'lifestyle/' : 'lifestyle/en.html';
     }
     if (select) select.value = locale;
     if (remember) {

@@ -9,7 +9,7 @@
   "keyboards": "luciela-grand selene-piano neveria-phantom-piano myrie-harpsichord myrie-clavichord luciela-celesta teresia-church-organ teresia-regal elysia-accordion elysia-concertina elysia-toy-piano",
   "percussion": "valeria-dagu arcia-arpasauro noela-janggu neveria-pyeonjong noela-samulnori ernesta-pyeongyeong orphina-tabla soleria-bhangra-beats noela-orchestral-percussion soleria-latin-percussion soleria-african-percussion soleria-balafon noela-acoustic-drums luciela-hammered-dulcimer luciela-yanggeum orphina-gamelan laviera-epic-percussion rizetta-dark-percussion amalie-handpan amalie-santoor neveria-bells neveria-carillon luciela-celesta ivel-celtic-percussion fiora-cactus amalie-bamboo-xylophone amalie-tongue-drum arcia-springs ivelle-shishi-odoshi miore-suikinkutsu ivelle-washi-tubes amalie-glass-bottles laviera-ice-percussion laviera-porcelain-percussion laviera-guitar-headstocks miore-clockwork-percussion arcia-typewriter luciela-quartz-crystal",
   "voices": "ernesta-choir shaman-khoomei",
-  "other": "miore-glass-harp miore-glass-armonica elysia-music-box fiora-cactus lisetta-daxophone arcia-springs ivelle-shishi-odoshi miore-suikinkutsu ivelle-washi-tubes miore-clockwork-percussion arcia-typewriter luciela-quartz-crystal"
+  "other": "miore-glass-harp miore-glass-armonica elysia-music-box fiora-cactus lisetta-daxophone arcia-springs ivelle-shishi-odoshi miore-suikinkutsu ivelle-washi-tubes miore-clockwork-percussion arcia-typewriter luciela-quartz-crystal miore-dry-ice-bass"
 };
  const keys=Object.keys(groups);
  const labels={

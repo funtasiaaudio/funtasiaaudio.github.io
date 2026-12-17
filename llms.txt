@@ -308,3 +308,4 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Arcia Taishogoto](https://funtasiaaudio.github.io/catalog/en/arcia-taishogoto.html): Free Japanese taishōgoto library for Fantasia; 28 recorded notes, 9 patches, 252 sample zones. Requires Fantasia v1.1.2 or later.
 
 - [Arcia Arpasauro](https://funtasiaaudio.github.io/catalog/en/arcia-arpasauro.html): Free experimental string instrument library for Fantasia with brass resonators, 12 original recordings, 14 patches and 30 sample zones. Requires Fantasia v1.1.2 or later.
+- [Miore Dry Ice Bass](https://funtasiaaudio.github.io/catalog/en/miore-dry-ice-bass.html): Free dry ice resonance bass library for Fantasia; 32 patches, 224 sample zones, A0–E4; v1.0.0-rc.

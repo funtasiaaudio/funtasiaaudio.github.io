@@ -66,6 +66,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 - [Amalie Handpan](https://funtasiaaudio.github.io/catalog/en/amalie-handpan.html): Free handpan library with 18 natural, chromatic and atmospheric patches; requires Fantasia v1.1.2 or later.
 - [Amalie Glass Bottles](https://funtasiaaudio.github.io/catalog/en/amalie-glass-bottles.html): Free glass bottle library with 19 patches and 118 sample zones; requires Fantasia v1.1.2 or later.
 - [Laviera Ice Percussion](https://funtasiaaudio.github.io/catalog/en/laviera-ice-percussion.html): Free ice percussion library with 20 patches and 35 sample zones; requires Fantasia v1.1.2 or later.
+- [Neveria Death Whistle](https://funtasiaaudio.github.io/catalog/en/neveria-death-whistle.html): Free Aztec death whistle library with 20 patches, 148 sample zones and 29 recorded takes; requires Fantasia v1.1.2 or later.
 
 - [Elysia Accordion](https://funtasiaaudio.github.io/catalog/en/elysia-accordion.html): Free accordion library; requires Fantasia.
 - [Elysia Harmonica](https://funtasiaaudio.github.io/catalog/en/elysia-harmonica.html): Free harmonica library; requires Fantasia.

@@ -828,6 +828,15 @@
       "sha256": "288794bab29b69396b721c8a79b707bd5e72d4d4fcc883e256dc62913794f825"
     },
     {
+      "name": "Laviera Ice Percussion",
+      "repository": "Laviera_Ice_Percussion",
+      "tag": "v1.0.0",
+      "asset": "Laviera_Ice_Percussion_v1.0.0.zip",
+      "version": "v1.0.0",
+      "bytes": 18229506,
+      "sha256": "f5752bd3316fa64b8fe13152c558d6859ecd5ebef1128ccbd80a6dd7f24e76a7"
+    },
+    {
       "name": "Amalie Santoor",
       "repository": "Amalie-Santoor",
       "tag": "v1.0.0",
@@ -1440,15 +1449,6 @@
       "version": "v1.2.4",
       "bytes": 28569698,
       "sha256": "e18eede502ac1937ab22ce2d55cf118f486c1418fd642e3ee9026d3cc271e1bc"
-    },
-    {
-      "name": "Laviera Ice Percussion",
-      "repository": "Laviera_Ice_Percussion",
-      "tag": "v1.0.0",
-      "asset": "Laviera_Ice_Percussion_v1.0.0.zip",
-      "version": "v1.0.0",
-      "bytes": 18229506,
-      "sha256": "f5752bd3316fa64b8fe13152c558d6859ecd5ebef1128ccbd80a6dd7f24e76a7"
     }
   ]
 }

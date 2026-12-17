@@ -677,6 +677,15 @@
       "sha256": "9999a714361114aee601c67907b27197744f930b896638f38f2f51463f96920e"
     },
     {
+      "name": "Miore Clockwork Percussion",
+      "repository": "Miore_Clockwork_Percussion",
+      "tag": "v1.0.0",
+      "asset": "Miore_Clockwork_Percussion_v1.0.0_Library.zip",
+      "version": "v1.0.0",
+      "bytes": 310681040,
+      "sha256": "aa549e724ef705c8d7a6eabe20eba332185a0006ee0a2ef9b11fc59069902cfe"
+    },
+    {
       "name": "Lisetta Squidpipes",
       "repository": "Lisetta-Squidpipes",
       "tag": "v1.0.0",

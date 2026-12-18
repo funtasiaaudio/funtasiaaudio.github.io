@@ -121,6 +121,20 @@ const src=Object.fromEntries(paths.map(p=>[p,fs.readFileSync(p,'utf8')]));
 const {out,stats}=build(src);
 // Validate proposed output and preserve tutorial links before writing.
 for(const p of Object.keys(out))if(/^catalog\/[^/]+\/(?!index\.html)[^/]+\.html$/.test(p)&&fs.existsSync(p))out[p]=preserveTutorialLinks(out[p],fs.readFileSync(p,'utf8'));
+// Korean Fantasia is a scoped localization, not a seventh complete catalog.
+if(fs.existsSync('catalog/ko/fantasia.html')){
+ for(const l of ['ja','en','de','fr','ru','zh-cn']){
+  const p=`catalog/${l}/fantasia.html`;
+  if(!out[p])throw new Error('Missing Fantasia product page '+p);
+  const a='<link rel="alternate" hreflang="ko" href="https://funtasiaaudio.github.io/catalog/ko/fantasia.html">';
+  const nav='<a href="../ko/fantasia.html" hreflang="ko">한국어</a>';
+  const hub='<p class="tutorial-links"><a href="../ko/korean-traditional-instruments.html" lang="ko">한국 전통악기 무료 샘플 라이브러리</a></p>';
+  if(!out[p].includes(a))out[p]=out[p].replace('<link rel="alternate" hreflang="x-default"',a+'\n<link rel="alternate" hreflang="x-default"');
+  if(!out[p].includes(nav))out[p]=out[p].replace(/(<nav class="pp-langs"[^>]*>[\s\S]*?)(<\/nav>)/,`$1${nav}$2`);
+  if(!out[p].includes('korean-traditional-instruments.html'))out[p]=out[p].replace(/(<h1>Fantasia<\/h1>)/,`$1${hub}`);
+  if(!out[p].includes(a)||!out[p].includes(nav)||!out[p].includes('korean-traditional-instruments.html'))throw new Error('Korean Fantasia links missing '+p);
+ }
+}
 const seo=applySeoPlan(out);Object.assign(out,seo.changes);
 for(const [p,c] of Object.entries(out)){fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,c);}
 console.log(JSON.stringify(seo.stats,null,2));

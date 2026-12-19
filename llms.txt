@@ -14,7 +14,7 @@ For current availability, pricing, compatibility, versions, downloads, documenta
 
 ## FUNtasia Lifestyle
 
-- [FUNtasia Lifestyle (Japanese)](https://funtasiaaudio.github.io/lifestyle/): Independent features on everyday products and creative workspaces, including Hʉeliang’s Shimizu Zaimokuten rubberwood desk, black Palmwork Chair, Root Wackpack FACET KONBU backpack in Pistachio K, m+ Straccio Superiore (Pueblo Oliva) and Cento II (Grigio), and tilt store’s Reshy three-leaf clover earrings.
+- [FUNtasia Lifestyle (Japanese)](https://funtasiaaudio.github.io/lifestyle/): Independent features on everyday products and creative workspaces, including Hʉeliang’s Shimizu Zaimokuten rubberwood desk, black Palmwork Chair, Root Wackpack FACET KONBU backpack in Pistachio K, m+ Straccio Superiore (Pueblo Oliva) and Cento II (Grigio), tilt store’s Reshy three-leaf clover earrings, and two REALFORCE R4HD11 keyboards used for composition and development.
 - [FUNtasia Lifestyle (English)](https://funtasiaaudio.github.io/lifestyle/en.html): English edition.
 
 ## FUNtasia Audio

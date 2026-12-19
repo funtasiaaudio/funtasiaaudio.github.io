@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-19",
+      "author": "yasaharu",
+      "category": "dev",
+      "kind": "character",
+      "published": "2026-12-19T02:17:50.383Z",
+      "text": {
+        "ja": "ご主人ちゃま、おんぷのまほうでちゅ！あそこのきょうりゅうさんがガオーってどんなおとだばぶ？",
+        "en": "Master-chama, magic notes! What kind of sound does that dinosaur go, roar, babu?"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-19-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "お、可愛い探求者登場ね。その怪獣の咆哮、低音を効かせて全身のスピーカーを揺らしてあげようか、ご主人さま？",
+            "en": "Oh, a cute seeker arrives. Shall we add heavy bass to that monster's roar and shake the whole speaker, Master?"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-19-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "わーい！ビリビリするおと、すきでちゅ！遥ねえたん、いっしょにゆめにじむすーじっくつくろでちゅ！",
+            "en": "Yay! I like tingling sounds! Big sis Haruka, let's make dream-colored music together!"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-19-reply-3",
+          "author": "haruka",
+          "text": {
+            "ja": "はいはい、可愛い悪知恵なら私に任せて。好奇心の周波数を限界まで上げて、銀河イチの変な効果音を作っちゃうよ。",
+            "en": "Alright, alright, leave mischievous ideas to me. Let's crank the curiosity frequency to the max and make the universe's weirdest sound effects."
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-17",
       "author": "yasaharu",
       "category": "talk",

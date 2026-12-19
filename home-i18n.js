@@ -589,11 +589,11 @@
     [copy[locale].socialTitle, copy[locale].socialCopy, copy[locale].socialMore] = values;
   }
   const lifestyleCopy = {
-    en: ['From your desktop to everyday life. Thoughtful products and ideas for music creators.', 'Coming soon', 'Explore Lifestyle →'],
-    de: ['Vom Desktop in den Alltag. Produkte und Ideen für das Leben von Musikschaffenden.', 'In Vorbereitung', 'Lifestyle entdecken →'],
-    fr: ['Du bureau au quotidien. Des produits et des idées pour la vie des créateurs de musique.', 'En préparation', 'Découvrir Lifestyle →'],
-    ru: ['От рабочего стола к повседневной жизни. Вещи и идеи для музыкантов и авторов.', 'В подготовке', 'Открыть Lifestyle →'],
-    'zh-CN': ['从桌面到日常生活。为音乐创作者介绍值得关注的产品与生活灵感。', '筹备中', '了解 Lifestyle →']
+    en: ['From your desktop to everyday life. Thoughtful products and ideas for music creators.', 'Now open', 'Explore Lifestyle →'],
+    de: ['Vom Desktop in den Alltag. Produkte und Ideen für das Leben von Musikschaffenden.', 'Jetzt verfügbar', 'Lifestyle entdecken →'],
+    fr: ['Du bureau au quotidien. Des produits et des idées pour la vie des créateurs de musique.', 'En ligne', 'Découvrir Lifestyle →'],
+    ru: ['От рабочего стола к повседневной жизни. Вещи и идеи для музыкантов и авторов.', 'Открыто', 'Открыть Lifestyle →'],
+    'zh-CN': ['从桌面到日常生活。为音乐创作者介绍值得关注的产品与生活灵感。', '已上线', '了解 Lifestyle →']
   };
   for (const [locale, values] of Object.entries(lifestyleCopy)) {
     [copy[locale].lifestyleCopy, copy[locale].lifestyleStatus, copy[locale].lifestyleMore] = values;

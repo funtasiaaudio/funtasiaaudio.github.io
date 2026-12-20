@@ -174,9 +174,9 @@
     ]
   },
   "fun-clipper-limiter-pack": {
-    "summary": "FUN Clipper 与 FUN Limiter 是两款免费峰值控制工具：Clipper 通过削波塑造峰值，Limiter 则通过增益衰减控制峰值。",
+    "summary": "FUNtasia Audio 旗下的旗舰产品之一，全部功能免费提供。FUN Clipper 与 FUN Limiter 是两款免费峰值控制工具：Clipper 通过削波塑造峰值，Limiter 则通过增益衰减控制峰值。",
     "paras": [
-      "FUN Clipper 与 FUN Limiter 是两款免费峰值控制工具：Clipper 通过削波塑造峰值，Limiter 则通过增益衰减控制峰值。",
+      "FUNtasia Audio 旗下的旗舰产品之一，全部功能免费提供。FUN Clipper 与 FUN Limiter 是两款免费峰值控制工具：Clipper 通过削波塑造峰值，Limiter 则通过增益衰减控制峰值。",
       "两款插件均不设付费功能等级；自愿支持不会解锁额外功能。v1.2.0 增加多种界面配色，下载包提供多语言 PDF 手册。"
     ]
   },

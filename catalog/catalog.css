@@ -149,3 +149,7 @@ html{scroll-behavior:smooth}
 /* Fantasia instrument family controls; existing catalog theme and button styling. */
 .genre-filters[hidden],.library-hub-card[hidden],.library-family-empty[hidden]{display:none!important}
 .library-family-controls{margin:1rem 0 1.5rem}.library-family-controls .filters{margin:.75rem 0}.library-family-search{width:min(100%,420px);box-sizing:border-box;padding:.7rem .85rem;border:1px solid var(--line);border-radius:2px;background:var(--panel);color:var(--ivory);font:inherit}.library-family-count,.library-family-empty{color:var(--muted);font-size:.9rem}.library-family-controls button:focus-visible,.library-family-search:focus-visible{outline:2px solid var(--light);outline-offset:3px}
+
+/* Product designation, independent of price tier. */
+.card .flagship-label{margin:0;padding:0 24px 4px;letter-spacing:.06em}
+@media(max-width:640px){.card .flagship-label{padding:0 18px 4px}}

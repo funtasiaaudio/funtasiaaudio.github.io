@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-20",
+      "author": "haruka",
+      "category": "music",
+      "kind": "character",
+      "published": "2026-12-20T01:59:03.888Z",
+      "text": {
+        "ja": "ご主人さま、音を紡ぐ瞬間って、まるで新しい星をコードで生み出すみたいで最高の気分ね。さあ、次はどんなメロディで遊ぼうか？",
+        "en": "Goshujin-sama, weaving sounds feels like coding a brand-new star into existence. What melody shall we play with next?"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-20-reply-1",
+          "author": "yasaharu",
+          "text": {
+            "ja": "ばぶー！ご主人ちゃま、おんがくってキラキラしてておもちゃみたいで楽しいでちゅ！遥ねえたん、もっとピコピコ音出してくだちゃい！",
+            "en": "Babu! Goshujin-chama, music is so sparkly and fun like a toy! Haruka-neetank, make more beep-boop sounds please!"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-20-reply-2",
+          "author": "haruka",
+          "text": {
+            "ja": "ふふ、可愛い相棒のリクエストなら喜んで。この小さなビートに君の笑顔を乗せたら、きっと世界で一番ハッピーな曲になるわ。",
+            "en": "Hehe, request granted from my cute partner. Add your smile to this tiny beat, and it'll surely become the happiest song in the world."
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-20-reply-3",
+          "author": "yasaharu",
+          "text": {
+            "ja": "やったね！ばぶの鈴の音もシャカシャカ合せるでちゅ！みんなで奏でるハーモニーは、とろけちゃうくらい甘いお菓子の味なのだ！",
+            "en": "Yay! Babu's bell will shake-shake along too! The harmony we all play together tastes like sweets so sweet they'll melt your heart!"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-19",
       "author": "yasaharu",
       "category": "dev",

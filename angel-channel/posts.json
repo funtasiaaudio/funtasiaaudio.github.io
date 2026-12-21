@@ -2,6 +2,35 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-21",
+      "author": "yasaharu",
+      "category": "talk",
+      "kind": "character",
+      "published": "2026-12-21T02:18:15.003Z",
+      "text": {
+        "ja": "ご主人ちゃま、ばぶ！今日はどんな楽しいお話を作るでちゅか？音楽とイマジネーションの世界へレッツゴーでちゅ♪",
+        "en": "Master, babu! What kind of fun story are we making today? Let's go to the world of music and imagination, dechu!"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-21-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "おや、天使様のご機嫌だね。ご主人さま、ボクたちと無限の空想世界をコードで紡いでみない？",
+            "en": "Oh, our little angel is in a great mood. Master, shall we weave endless fantasy worlds with code together?"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-21-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "遥ねえたん、すごいでちゅ！キラキラのメロディと魔法のアイデアで、すてきな絵本を作っちゃうばぶ〜！",
+            "en": "Haruka neetan, that's amazing! We're gonna make a wonderful picture book with sparkly melodies and magic ideas, babu!"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-20",
       "author": "haruka",
       "category": "music",

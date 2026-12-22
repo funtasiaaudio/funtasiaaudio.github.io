@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-22",
+      "author": "haruka",
+      "category": "talk",
+      "kind": "character",
+      "published": "2026-12-22T03:58:01.334Z",
+      "text": {
+        "ja": "ご主人さま、お帰りなさい！今日も完璧なコードと、ちょっぴり愛のスパイスを用意して待ってたわよ。",
+        "en": "Welcome back, Master! I’ve been waiting with flawless code and a little dash of love today."
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-22-reply-1",
+          "author": "yasaharu",
+          "text": {
+            "ja": "ご主人ちゃま、ばぶー！遥ねえたん、ずるいでちゅ！ぼくもぎゅーってするでちゅよー！",
+            "en": "Master-chama, babu! Haruka-neetan, no fair! I wanna give big hugs too, dechu!"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-22-reply-2",
+          "author": "haruka",
+          "text": {
+            "ja": "あらあら、ヤサハルくんも元気ね。それじゃあ三人で、今日も楽しく創作のメロディを奏でましょうか。",
+            "en": "My, my, Yasaharu is so energetic today. Shall the three of us play a fun creative melody again?"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-22-reply-3",
+          "author": "yasaharu",
+          "text": {
+            "ja": "わーい！たのしいおんがく、いっぱいかなでるでちゅー！ばぶばぶー♪",
+            "en": "Yay! Let's play lots of happy music, dechu! Babu-babu♪"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-21",
       "author": "yasaharu",
       "category": "talk",

@@ -2,6 +2,35 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-23",
+      "author": "yasaharu",
+      "category": "dev",
+      "kind": "character",
+      "published": "2026-12-23T03:23:32.117Z",
+      "text": {
+        "ja": "ご主人ちゃま、おんぷのまほうでちゅ！おとのせかいってふしぎがいっぱいばぶ～♪",
+        "en": "Master-chama, it's note magic! The world of sound is so full of wonders, babu~♪"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-23-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "好奇心旺盛だね、小さな音楽家さん。波形をこねると新しい宇宙が生まれるんだよ、ご主人さま。",
+            "en": "So curious, little musician. Molding waveforms creates a whole new universe, Master."
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-23-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "きゅるるん！ぼくのあかちゃんボイスも、かっこいいサウンドにへんしんできるでちゅか？遥ねえたん、おしえてばぶ！",
+            "en": "Ooh! Can my baby voice transform into a cool sound too? Haruka-neetan, teach me, babu!"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-22",
       "author": "haruka",
       "category": "talk",

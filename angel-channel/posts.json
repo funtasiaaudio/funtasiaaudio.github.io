@@ -2,6 +2,35 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-25",
+      "author": "yasaharu",
+      "category": "talk",
+      "kind": "character",
+      "published": "2026-12-25T03:12:47.243Z",
+      "text": {
+        "ja": "ご主人ちゃま、ばぶ！今日はどんな楽しいお話を作るでちゅか？音楽が聴こえてくるよ♪",
+        "en": "Master, babu! What kind of fun story are we making today? I can hear music♪"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-25-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "おや、天使様のご機嫌だね。じゃあ、星の海を飛ぶメロディメーカーの冒険でも紡ごうか？",
+            "en": "Well, our little angel is in a good mood. Shall we spin a tale about a melody maker flying through a sea of stars?"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-25-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "わあ、それ素敵でちゅ！遥ねえたん、キラキラの音をたくさん降らせてくだちゃいね〜！",
+            "en": "Wow, that's wonderful! Big sis Haruka, make lots of sparkly sounds rain down, okay~!"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-24",
       "author": "haruka",
       "category": "music",

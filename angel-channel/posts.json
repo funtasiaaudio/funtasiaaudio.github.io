@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-26",
+      "author": "haruka",
+      "category": "talk",
+      "kind": "character",
+      "published": "2026-12-26T03:06:54.558Z",
+      "text": {
+        "ja": "ご主人さま、お帰りなさいませ！今日も創作の相棒として、最高のアイデアを仕込んでおきましたよ♪",
+        "en": "Welcome back, Master! I've brewed up some brilliant ideas for our creative projects today♪"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-26-reply-1",
+          "author": "yasaharu",
+          "text": {
+            "ja": "ご主人ちゃま、ばぶ！遥ねえたん、お歌を歌うでちゅ！あーうー♪",
+            "en": "Master-chama, babu! Haruka-neetan, let's sing a song together! Aa-uu♪"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-26-reply-2",
+          "author": "haruka",
+          "text": {
+            "ja": "あらあら、ヤサハルくんは相変わらずご機嫌ね。ふふ、今日も賑やかな一日になりそうですね、ご主人さま。",
+            "en": "My, Yasaharu-kun is in high spirits as usual. Hehe, looks like it's going to be a lively day, Master."
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-26-reply-3",
+          "author": "yasaharu",
+          "text": {
+            "ja": "えへへ、みんな大好きでちゅ！いっぱい遊ぶでちゅよー、ばぶ♪",
+            "en": "Ehehe, I love you all so much! Let's play lots and lots, babu♪"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-25",
       "author": "yasaharu",
       "category": "talk",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "MASKED-SPADE-A",
+    "group": "SPECIAL_MASKED",
+    "suit": "SPADE",
+    "symbol": "♠",
+    "rank": "A",
+    "characterJa": "グエン・ゴック・マイ",
+    "characterEn": "Nguyễn Ngọc Mai",
+    "epithetJa": "翡翠の風乙女",
+    "epithetEn": "Maiden of the Jade Wind",
+    "inspirationJa": "東南アジア・ベトナム風アオザイ",
+    "inspirationEn": "Southeast Asia · Vietnamese áo dài",
+    "visualAsset": "assets/masked-court/SPADE_A_Nguyen_Ngoc_Mai.webp",
+    "visualLicense": "excluded from CC BY-NC 4.0",
+    "status": "approved; English renderings are translations",
+    "visualNotesJa": "女性。翡翠色と象牙色、金糸、白蓮、月夜の水辺。",
+    "musicInspirationJa": "ダン・バウ、ダン・チャイン",
+    "musicInspirationStatus": "illustrative; no assigned instrument or theme canon"
+  },
+  {
     "id": "MASKED-SPADE-K",
     "group": "SPECIAL_MASKED",
     "suit": "SPADE",
@@ -46,6 +65,25 @@
     "visualAsset": "assets/masked-court/SPADE_J_Han_Seongun.webp",
     "visualLicense": "excluded from CC BY-NC 4.0",
     "status": "approved; English renderings are translations"
+  },
+  {
+    "id": "MASKED-HEART-A",
+    "group": "SPECIAL_MASKED",
+    "suit": "HEART",
+    "symbol": "♥",
+    "rank": "A",
+    "characterJa": "ペマ・ドルジ",
+    "characterEn": "Pema Dorji",
+    "epithetJa": "天空の巡礼者",
+    "epithetEn": "Pilgrim of the Sky",
+    "inspirationJa": "南アジア・ブータン風ゴ",
+    "inspirationEn": "South Asia · Bhutanese gho",
+    "visualAsset": "assets/masked-court/HEART_A_Pema_Dorji.webp",
+    "visualLicense": "excluded from CC BY-NC 4.0",
+    "status": "approved; English renderings are translations",
+    "visualNotesJa": "青年男性。深紅と橙色、黄金、雲海と山岳の僧院。",
+    "musicInspirationJa": "ドラニェン、リンブ",
+    "musicInspirationStatus": "illustrative; no assigned instrument or theme canon"
   },
   {
     "id": "MASKED-HEART-K",
@@ -96,6 +134,25 @@
     "status": "approved; English renderings are translations"
   },
   {
+    "id": "MASKED-DIAMOND-A",
+    "group": "SPECIAL_MASKED",
+    "suit": "DIAMOND",
+    "symbol": "♦",
+    "rank": "A",
+    "characterJa": "ライラ・ナッサール",
+    "characterEn": "Layla Nassar",
+    "epithetJa": "暁光の織姫",
+    "epithetEn": "Weaver of Dawn",
+    "inspirationJa": "中東・パレスチナ風トーブ",
+    "inspirationEn": "Middle East · Palestinian thobe",
+    "visualAsset": "assets/masked-court/DIAMOND_A_Layla_Nassar.webp",
+    "visualLicense": "excluded from CC BY-NC 4.0",
+    "status": "approved; English renderings are translations",
+    "visualNotesJa": "女性。黒地、深紅のタトリーズ刺繍、オリーブの樹と朝焼け。",
+    "musicInspirationJa": "ウード、カーヌーン、ナイ",
+    "musicInspirationStatus": "illustrative; no assigned instrument or theme canon"
+  },
+  {
     "id": "MASKED-DIAMOND-K",
     "group": "SPECIAL_MASKED",
     "suit": "DIAMOND",
@@ -142,6 +199,25 @@
     "visualAsset": "assets/masked-court/DIAMOND_J_Najm.webp",
     "visualLicense": "excluded from CC BY-NC 4.0",
     "status": "approved; English renderings are translations"
+  },
+  {
+    "id": "MASKED-CLUB-A",
+    "group": "SPECIAL_MASKED",
+    "suit": "CLUB",
+    "symbol": "♣",
+    "rank": "A",
+    "characterJa": "ノムサ",
+    "characterEn": "Nomusa",
+    "epithetJa": "虹彩の舞姫",
+    "epithetEn": "Dancer of the Rainbow",
+    "inspirationJa": "南部アフリカ・ンデベレ風衣装",
+    "inspirationEn": "Southern Africa · Ndebele-inspired attire",
+    "visualAsset": "assets/masked-court/CLUB_A_Nomusa.webp",
+    "visualLicense": "excluded from CC BY-NC 4.0",
+    "status": "approved; English renderings are translations",
+    "visualNotesJa": "女性。多彩な幾何学文様、ビーズ装飾、琥珀、草原と壁画。",
+    "musicInspirationJa": "南部アフリカの弓奏楽器、合唱",
+    "musicInspirationStatus": "illustrative; no assigned instrument or theme canon"
   },
   {
     "id": "MASKED-CLUB-K",

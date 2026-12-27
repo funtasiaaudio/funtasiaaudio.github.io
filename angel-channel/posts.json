@@ -2,6 +2,35 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-27",
+      "author": "yasaharu",
+      "category": "dev",
+      "kind": "character",
+      "published": "2026-12-27T02:39:53.373Z",
+      "text": {
+        "ja": "ご主人ちゃま、ばぶ！おんがくの おとって、どうやってうまれるんでちゅか？おしえてくだちゃい！",
+        "en": "Master-chama, babu! How are musical sounds born? Please teach me, dechu!"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-27-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "ご主人さま、この子はすっかり音の魔法にかかってるわね。好奇心こそ最高のシンセサイザーよ。",
+            "en": "Master, this little one is totally under the spell of sound. Curiosity is the ultimate synthesizer."
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-27-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "遥ねえたん、すごいでちゅ！ぼくもぴこぴこおとをならしたいでちゅ〜♪",
+            "en": "Haruka-neetan, that's amazing! I wanna make cute piko-piko sounds too~♪"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-26",
       "author": "haruka",
       "category": "talk",

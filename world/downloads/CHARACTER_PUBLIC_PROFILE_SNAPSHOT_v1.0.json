@@ -1,0 +1,266 @@
+[
+  {
+    "path": "world/characters/ja/00-lumina.html",
+    "heading": "カードの象徴",
+    "text": "新しい世界へ踏み出す可能性を表す。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/00-lumina.html",
+    "heading": "Card symbolism",
+    "text": "The card evokes the possibilities that come with stepping into a new world.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/01-arcia.html",
+    "heading": "魔法・戦い方",
+    "text": "幅広い魔法に秀でた適応型。発見を実用化する研究機関との協力も欠かせない。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/01-arcia.html",
+    "heading": "Magic and combat",
+    "text": "A versatile practitioner of many kinds of magic. Research institutions help turn her discoveries into practical applications.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/02-mireille.html",
+    "heading": "魔法・戦い方",
+    "text": "低音の響き、振動、重力、共鳴を組み合わせ、攻撃・防御・支援を使い分ける。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/02-mireille.html",
+    "heading": "Magic and combat",
+    "text": "She combines low-frequency resonance, vibration and gravity in magic for offense, defense and support.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/03-fiora.html",
+    "heading": "個性・音楽",
+    "text": "姉御肌で、仲間を励ましながら自分らしく生きることを大切にする。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/03-fiora.html",
+    "heading": "Personality and music",
+    "text": "She encourages her friends to stand on their own feet and live in their own way.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/04-adelina.html",
+    "heading": "魔法・戦い方",
+    "text": "自己強化の魔法と力、速度を組み合わせた戦いを得意とする。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/04-adelina.html",
+    "heading": "Magic and combat",
+    "text": "Her fighting style combines self-enhancement magic, strength and speed.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/05-ernesta.html",
+    "heading": "魔法・戦い方",
+    "text": "治癒・浄化・攻撃を状況に応じて使い分ける。特に有害な作用を選び取って解除する浄化を得意とする。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/05-ernesta.html",
+    "heading": "Magic and combat",
+    "text": "She balances healing, purification and offense, with a particular talent for selectively dispelling harmful effects.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/06-elysia.html",
+    "heading": "魔法・戦い方",
+    "text": "防御の厚い相手への攻撃に適性がある。本人が高耐久という意味ではなく、攻撃力の活かし方に特徴がある。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/06-elysia.html",
+    "heading": "Magic and combat",
+    "text": "She excels at attacking heavily defended opponents; that does not mean she is exceptionally durable herself.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/07-valeria.html",
+    "heading": "魔法・戦い方",
+    "text": "高速機動と魔法による撹乱、高度な結界術が強み。戦車は体当たりの武器ではなく、移動しながら魔法を使うための拠点となる。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/07-valeria.html",
+    "heading": "Magic and combat",
+    "text": "She excels at mobile magical harassment and advanced barriers. Her chariot serves as a moving spellcasting platform, not a battering ram.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/08-noela.html",
+    "heading": "個性・音楽",
+    "text": "力強い技巧と繊細な歌心を併せ持つ。彼女にとって強さとは、身体の力だけでなく勇気や思いやりも含むもの。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/08-noela.html",
+    "heading": "Personality and music",
+    "text": "Her playing combines powerful technique with delicate musical expression. To her, strength includes courage and compassion as well as physical power.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/09-ivelle.html",
+    "heading": "魔法・戦い方",
+    "text": "心象世界を空間ごと具現化し、敵に不利な地形を作る。そこに基礎魔法を重ねる持続型の戦いが得意で、ラヴィエラの塔と相性がよい。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/09-ivelle.html",
+    "heading": "Magic and combat",
+    "text": "She manifests inner landscapes into physical space, creating unfavorable terrain for opponents. By layering basic magic over these fields, she excels in sustained combat and pairs well with Laviera's towers.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/10-orphina.html",
+    "heading": "魔法・戦い方",
+    "text": "固有魔法「運命の輪」は巨大な時計を具現化し、牡羊座から黄道十二星座の能力を順番に切り替える。満月ごとに一回使え、一巡すると広範囲の爆発が発生するため、仲間との連携が重要になる。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/10-orphina.html",
+    "heading": "Magic and combat",
+    "text": "Her Wheel of Fortune manifests a giant clock that cycles through the twelve zodiac abilities, beginning with Aries. It can be used once per full-moon cycle, and a completed revolution triggers a wide explosion, making coordination essential.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/11-teresia.html",
+    "heading": "魔法・戦い方",
+    "text": "天秤の魔導器は論証と魔力解放を結ぶ。思い込みではなく、事実や前提、反証を検討して力を引き出す。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/11-teresia.html",
+    "heading": "Magic and combat",
+    "text": "Her magical scales link reasoned argument to the release of power. Conviction alone is not enough: facts, premises and counterarguments must be examined.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/12-miore.html",
+    "heading": "魔法・戦い方",
+    "text": "鏡で魔法の弾道と属性を反転させ、鏡に映る相手の方向感覚を乱す。反射回数や相性の計算が欠かせない、一対一に強い術師。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/12-miore.html",
+    "heading": "Magic and combat",
+    "text": "Her mirrors reflect spell trajectories, invert elements and disrupt the directional senses of those reflected in them. She excels in duels, where calculating reflections and elemental matchups matters.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/13-neveria.html",
+    "heading": "魔法・戦い方",
+    "text": "大きな鎌は武器というより魔法を導く杖として扱う。広い範囲に持続的な圧力をかけ、相手の動きを鈍らせる戦いに秀でる。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/13-neveria.html",
+    "heading": "Magic and combat",
+    "text": "She uses her large scythe more as a spellcasting staff than a melee weapon. She excels at applying sustained pressure over broad areas and slowing opponents.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/14-amalie.html",
+    "heading": "魔法・戦い方",
+    "text": "純粋な治癒の専門家。単体から広域、持続治癒まで状況に応じて使い分け、仲間の生命を支える。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/14-amalie.html",
+    "heading": "Magic and combat",
+    "text": "A dedicated healer who adapts her magic to single-target, area and sustained healing to keep her companions safe.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/15-lisetta.html",
+    "heading": "魔法・戦い方",
+    "text": "高機動、潜伏、聴覚撹乱を組み合わせ、狭い範囲への強力な攻撃を得意とする。演奏で音の聞こえる方向を操るため、一対一の戦いに強い。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/15-lisetta.html",
+    "heading": "Magic and combat",
+    "text": "She combines mobility, concealment and auditory deception with powerful focused attacks. By shifting the perceived direction of her music, she gains an advantage in duels.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/16-laviera.html",
+    "heading": "魔法・戦い方",
+    "text": "多様な材質の塔を建て、自分たちに有利な高所や防御拠点を作る。雷魔法も得意だが魔力消費が大きく、仲間との連携が重要。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/16-laviera.html",
+    "heading": "Magic and combat",
+    "text": "She conjures towers of different materials to create advantageous high ground and defensive positions. She also excels at lightning magic, though its high cost makes teamwork valuable.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/17-luciela.html",
+    "heading": "個性・音楽",
+    "text": "自然や音響など世界の現象を観察し、理解することを大切にする。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/17-luciela.html",
+    "heading": "Personality and music",
+    "text": "She values observing and understanding the world around her, including nature and sound.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/18-selene.html",
+    "heading": "魔法・戦い方",
+    "text": "月光を象徴する魔力と音楽を組み合わせ、仲間を守りながら技巧的な魔法を使う。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/18-selene.html",
+    "heading": "Magic and combat",
+    "text": "She combines moonlight-inspired magic with music, wielding skillful spells while protecting her friends.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/19-soleria.html",
+    "heading": "カードの象徴",
+    "text": "世界を照らす光と、日々の幸福を表す。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/19-soleria.html",
+    "heading": "Card symbolism",
+    "text": "The card evokes the light that illuminates the world and the happiness of everyday life.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/20-leonia.html",
+    "heading": "魔法・戦い方",
+    "text": "彼女自身は審判者ではない。既に審判された死者の魂を、その意思を尊重しながら招き、光属性の魔法で仲間の力を支える。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/20-leonia.html",
+    "heading": "Magic and combat",
+    "text": "She is not the judge. She calls upon souls that have already been judged, respecting their will, and strengthens her allies through light magic.",
+    "error": false
+  },
+  {
+    "path": "world/characters/ja/21-the-eternal-ensemble.html",
+    "heading": "五人の音楽",
+    "text": "五人の個性はひとつに溶けて消えるのではなく、異なる音色と解釈を保ったまま響き合う。",
+    "error": false
+  },
+  {
+    "path": "world/characters/en/21-the-eternal-ensemble.html",
+    "heading": "Their music",
+    "text": "Their distinct voices and interpretations remain their own, resonating together rather than dissolving into one.",
+    "error": false
+  }
+]

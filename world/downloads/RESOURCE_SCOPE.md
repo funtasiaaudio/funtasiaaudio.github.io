@@ -23,3 +23,10 @@ FUNtasia World / ARCANA — The Forgotten Cathedral。許諾可能な権利の�
 - ARCANA_REVELIA_Character_Bible_Masked_Court_v1.1.md, MASKED_COURT.json (16 records), ARCANA_AI_Creator_Kit_v0.3.zip: 設定テキスト・人物データのみ / setting and character text only.
 - World Bible v1.1は前版の原典として維持、ACEは後発の人物台帳v1.1で補完 / World Bible v1.1 remains the historical base; the later Character Bible v1.1 supplies ACE canon.
 - A・K・Q・J全16枚の画像は対象外 / All 16 Masked card illustrations are excluded.
+
+
+## Character Index v1.0 / 2026-12-28
+- ARCANA_REVELIA_CHARACTER_INDEX_PUBLIC_v1.0.json, CHARACTER_PUBLIC_PROFILE_SNAPSHOT_v1.0.json, CHARACTERS.json: 公開設定テキストと索引 / published setting text and index, CC BY-NC 4.0.
+- ARCANA_AI_Creator_Kit_v0.4.zip: v0.3の既存公開原典を維持し、最新公開索引と検証資料を追加 / retains prior public sources and adds the new public index and validation resources.
+- ARCANA_REVELIA_CHARACTER_INDEX.schema.json と validate_character_index.py は技術資料であり創作設定ではない / technical validation resources, not story canon. Software licensing is not granted by the setting-text license.
+- 内部制作用Character Bibleと非公開の詳細索引は配布対象外 / internal production bibles and the private master index are excluded.

@@ -1,0 +1,905 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://funtasiaaudio.github.io/world/downloads/ARCANA_REVELIA_CHARACTER_INDEX.schema.json",
+  "title": "ARCANA REVELIA CHARACTER INDEX v1.0",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": "ARCANA_REVELIA_CHARACTER_INDEX"
+        },
+        "version": {
+          "const": "1.0"
+        },
+        "languageSupport": {
+          "const": [
+            "ja",
+            "en"
+          ]
+        },
+        "statusVocabulary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "confirmed": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "provisional": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "candidate": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "undecided": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "mixed_or_unclassified": {
+              "$ref": "#/$defs/bilingual"
+            }
+          },
+          "required": [
+            "confirmed",
+            "provisional",
+            "candidate",
+            "undecided",
+            "mixed_or_unclassified"
+          ]
+        },
+        "counts": {
+          "const": {
+            "individuals": 21,
+            "collectives": 1,
+            "records": 22
+          }
+        },
+        "legacyCompatibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "filename": {
+              "const": "CHARACTERS.json"
+            },
+            "strategy": {
+              "const": "unchanged legacy projection"
+            },
+            "url": {
+              "const": "https://funtasiaaudio.github.io/world/downloads/CHARACTERS.json"
+            }
+          },
+          "required": [
+            "filename",
+            "strategy",
+            "url"
+          ]
+        },
+        "visibility": {
+          "const": "public"
+        },
+        "translationPolicy": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/publicRecord"
+          },
+          "minItems": 22,
+          "maxItems": 22
+        }
+      },
+      "required": [
+        "format",
+        "version",
+        "languageSupport",
+        "statusVocabulary",
+        "counts",
+        "legacyCompatibility",
+        "visibility",
+        "translationPolicy",
+        "records"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "const": "ARCANA_REVELIA_CHARACTER_INDEX"
+        },
+        "version": {
+          "const": "1.0"
+        },
+        "languageSupport": {
+          "const": [
+            "ja",
+            "en"
+          ]
+        },
+        "statusVocabulary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "confirmed": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "provisional": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "candidate": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "undecided": {
+              "$ref": "#/$defs/bilingual"
+            },
+            "mixed_or_unclassified": {
+              "$ref": "#/$defs/bilingual"
+            }
+          },
+          "required": [
+            "confirmed",
+            "provisional",
+            "candidate",
+            "undecided",
+            "mixed_or_unclassified"
+          ]
+        },
+        "counts": {
+          "const": {
+            "individuals": 21,
+            "collectives": 1,
+            "records": 22
+          }
+        },
+        "legacyCompatibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "filename": {
+              "const": "CHARACTERS.json"
+            },
+            "strategy": {
+              "const": "unchanged legacy projection"
+            },
+            "url": {
+              "const": "https://funtasiaaudio.github.io/world/downloads/CHARACTERS.json"
+            }
+          },
+          "required": [
+            "filename",
+            "strategy",
+            "url"
+          ]
+        },
+        "visibility": {
+          "const": "internal"
+        },
+        "translationPolicy": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/internalRecord"
+          },
+          "minItems": 22,
+          "maxItems": 22
+        },
+        "sourceManifest": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 22,
+          "maxItems": 22
+        }
+      },
+      "required": [
+        "format",
+        "version",
+        "languageSupport",
+        "statusVocabulary",
+        "counts",
+        "legacyCompatibility",
+        "visibility",
+        "translationPolicy",
+        "records",
+        "sourceManifest"
+      ]
+    }
+  ],
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ja": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ja",
+        "en"
+      ]
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "arcana": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "number": {
+          "type": "string"
+        },
+        "legacyId": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 21
+        },
+        "visualAsset": {
+          "type": "string",
+          "pattern": "^assets/cards/[0-9]{2}\\.webp$"
+        },
+        "profileUrls": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "keywords": {
+          "$ref": "#/$defs/bilingual"
+        }
+      },
+      "required": [
+        "name",
+        "arcana",
+        "number",
+        "legacyId",
+        "visualAsset",
+        "profileUrls",
+        "keywords"
+      ]
+    },
+    "legacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 21
+        },
+        "number": {
+          "type": "string"
+        },
+        "arcanaJa": {
+          "type": "string"
+        },
+        "arcanaEn": {
+          "type": "string"
+        },
+        "characterJa": {
+          "type": "string"
+        },
+        "characterEn": {
+          "type": "string"
+        },
+        "keywordsJa": {
+          "type": "string"
+        },
+        "keywordsEn": {
+          "type": "string"
+        },
+        "ensemble": {
+          "type": "boolean"
+        },
+        "collective": {
+          "type": "boolean"
+        },
+        "visualAsset": {
+          "type": "string",
+          "pattern": "^assets/cards/[0-9]{2}\\.webp$"
+        },
+        "profileSlug": {
+          "type": "string",
+          "pattern": "^[0-9]{2}-[a-z-]+$"
+        },
+        "profileJa": {
+          "type": "string",
+          "minLength": 1
+        },
+        "profileEn": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "number",
+        "arcanaJa",
+        "arcanaEn",
+        "characterJa",
+        "characterEn",
+        "keywordsJa",
+        "keywordsEn",
+        "ensemble",
+        "collective",
+        "visualAsset",
+        "profileJa",
+        "profileEn"
+      ]
+    },
+    "publicRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "published_profile"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://funtasiaaudio\\.github\\.io/world/characters/(ja|en)/[a-z0-9-]+\\.html$"
+        },
+        "language": {
+          "enum": [
+            "ja",
+            "en"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "url",
+        "language"
+      ]
+    },
+    "internalRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "internal_bible"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-BIBLE$"
+        },
+        "sectionId": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-S[0-9]{3}$"
+        },
+        "startLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "endLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "sourceId",
+        "sectionId",
+        "startLine",
+        "endLine",
+        "anchor"
+      ]
+    },
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-(PUB|INT)-[0-9]{2}$"
+        },
+        "category": {
+          "enum": [
+            "identity",
+            "personality",
+            "speech",
+            "daily_life",
+            "magic",
+            "combat",
+            "relationships",
+            "visual",
+            "music",
+            "narrative",
+            "canon"
+          ]
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "provisional",
+            "candidate",
+            "undecided",
+            "mixed_or_unclassified"
+          ]
+        },
+        "text": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/publicRef"
+              },
+              {
+                "$ref": "#/$defs/internalRef"
+              }
+            ]
+          },
+          "minItems": 1
+        },
+        "origin": {
+          "enum": [
+            "published_profile",
+            "editorial_source_summary"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "status",
+        "text",
+        "refs",
+        "origin"
+      ]
+    },
+    "publicFact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-(PUB|INT)-[0-9]{2}$"
+        },
+        "category": {
+          "enum": [
+            "identity",
+            "personality",
+            "speech",
+            "daily_life",
+            "magic",
+            "combat",
+            "relationships",
+            "visual",
+            "music",
+            "narrative",
+            "canon"
+          ]
+        },
+        "status": {
+          "const": "mixed_or_unclassified"
+        },
+        "text": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/publicRef"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "origin": {
+          "const": "published_profile"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "status",
+        "text",
+        "refs",
+        "origin"
+      ]
+    },
+    "paragraph": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "startLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "endLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "provisional",
+            "candidate",
+            "undecided",
+            "mixed_or_unclassified"
+          ]
+        },
+        "statusMentions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "confirmed",
+              "provisional",
+              "candidate",
+              "undecided"
+            ]
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "startLine",
+        "endLine",
+        "status",
+        "statusMentions"
+      ]
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-S[0-9]{3}$"
+        },
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "identity",
+              "personality",
+              "speech",
+              "daily_life",
+              "magic",
+              "combat",
+              "relationships",
+              "visual",
+              "music",
+              "narrative",
+              "canon"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "startLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "endLine": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "textMarkdownJa": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "const": "mixed_or_unclassified"
+        },
+        "statusMentions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "confirmed",
+              "provisional",
+              "candidate",
+              "undecided"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "paragraphStatusIndex": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paragraph"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "heading",
+        "categories",
+        "startLine",
+        "endLine",
+        "textMarkdownJa",
+        "status",
+        "statusMentions",
+        "paragraphStatusIndex"
+      ]
+    },
+    "categoryEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "sectionIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-S[0-9]{3}$"
+          },
+          "uniqueItems": true
+        },
+        "factIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-(PUB|INT)-[0-9]{2}$"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "label",
+        "sectionIds",
+        "factIds"
+      ]
+    },
+    "publicRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])$"
+        },
+        "kind": {
+          "enum": [
+            "person",
+            "collective"
+          ]
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "ensembleMemberIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])$"
+          },
+          "uniqueItems": true
+        },
+        "memberOf": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])$"
+          },
+          "uniqueItems": true
+        },
+        "summary": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/publicFact"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "legacy": {
+          "$ref": "#/$defs/legacy"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "identity",
+        "ensembleMemberIds",
+        "memberOf",
+        "summary",
+        "facts",
+        "legacy"
+      ]
+    },
+    "internalRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])$"
+        },
+        "kind": {
+          "enum": [
+            "person",
+            "collective"
+          ]
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "ensembleMemberIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])$"
+          },
+          "uniqueItems": true
+        },
+        "memberOf": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])$"
+          },
+          "uniqueItems": true
+        },
+        "summary": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact"
+          },
+          "minItems": 2
+        },
+        "legacy": {
+          "$ref": "#/$defs/legacy"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-BIBLE$"
+        },
+        "sourceSections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/section"
+          },
+          "minItems": 1
+        },
+        "categoryIndex": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "identity": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "personality": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "speech": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "daily_life": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "magic": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "combat": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "relationships": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "visual": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "music": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "narrative": {
+              "$ref": "#/$defs/categoryEntry"
+            },
+            "canon": {
+              "$ref": "#/$defs/categoryEntry"
+            }
+          },
+          "required": [
+            "identity",
+            "personality",
+            "speech",
+            "daily_life",
+            "magic",
+            "combat",
+            "relationships",
+            "visual",
+            "music",
+            "narrative",
+            "canon"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "identity",
+        "ensembleMemberIds",
+        "memberOf",
+        "summary",
+        "facts",
+        "legacy",
+        "sourceId",
+        "sourceSections",
+        "categoryIndex"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^AR-MA-(0[0-9]|1[0-9]|2[01])-BIBLE$"
+        },
+        "filename": {
+          "type": "string",
+          "pattern": "^ARCANA_REVELIA_.*\\.md$"
+        },
+        "driveId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string"
+        },
+        "version": {
+          "enum": [
+            "1.0",
+            "1.0 Integrated"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lineCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "access": {
+          "const": "internal_only"
+        },
+        "sourceEditionNote": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "filename",
+        "driveId",
+        "url",
+        "version",
+        "sha256",
+        "sizeBytes",
+        "lineCount",
+        "access",
+        "sourceEditionNote"
+      ]
+    }
+  }
+}

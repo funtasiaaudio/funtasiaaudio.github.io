@@ -1,0 +1,2089 @@
+{
+  "format": "ARCANA_REVELIA_CHARACTER_INDEX",
+  "version": "1.0",
+  "languageSupport": [
+    "ja",
+    "en"
+  ],
+  "statusVocabulary": {
+    "confirmed": {
+      "ja": "原典で採用済みの基本設定",
+      "en": "Approved design in the source"
+    },
+    "provisional": {
+      "ja": "暫定・仮値",
+      "en": "Provisional or working value"
+    },
+    "candidate": {
+      "ja": "制作候補・例示",
+      "en": "Candidate or illustrative example"
+    },
+    "undecided": {
+      "ja": "未確定・未解明",
+      "en": "Undecided or unresolved"
+    },
+    "mixed_or_unclassified": {
+      "ja": "混在または機械判定しない（原文参照）",
+      "en": "Mixed or unclassified; consult the original text"
+    }
+  },
+  "counts": {
+    "individuals": 21,
+    "collectives": 1,
+    "records": 22
+  },
+  "legacyCompatibility": {
+    "filename": "CHARACTERS.json",
+    "strategy": "unchanged legacy projection",
+    "url": "https://funtasiaaudio.github.io/world/downloads/CHARACTERS.json"
+  },
+  "visibility": "public",
+  "translationPolicy": {
+    "ja": "公開済み日英プロフィールのみ。未公開原典の詳細は収録しない。",
+    "en": "Previously published bilingual profiles only; unpublished source details are not included."
+  },
+  "records": [
+    {
+      "id": "AR-MA-00",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "リュミナ",
+          "en": "Lumina"
+        },
+        "arcana": {
+          "ja": "愚者",
+          "en": "The Fool"
+        },
+        "number": "0",
+        "legacyId": 0,
+        "visualAsset": "assets/cards/00.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/00-lumina.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/00-lumina.html"
+        },
+        "keywords": {
+          "ja": "自由・始まり・好奇心",
+          "en": "Free spirit, beginnings, curiosity"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "自由、始まり、好奇心を象徴する「愚者」のカード。",
+        "en": "The Fool represents freedom, beginnings and curiosity."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-00-PUB-01",
+          "category": "identity",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "自由、始まり、好奇心を象徴する「愚者」のカード。",
+            "en": "The Fool represents freedom, beginnings and curiosity."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/00-lumina.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/00-lumina.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-00-PUB-02",
+          "category": "visual",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "新しい世界へ踏み出す可能性を表す。",
+            "en": "The card evokes the possibilities that come with stepping into a new world."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/00-lumina.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/00-lumina.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 0,
+        "number": "0",
+        "arcanaJa": "愚者",
+        "arcanaEn": "The Fool",
+        "characterJa": "リュミナ",
+        "characterEn": "Lumina",
+        "keywordsJa": "自由・始まり・好奇心",
+        "keywordsEn": "Free spirit, beginnings, curiosity",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/00.webp",
+        "profileJa": "自由、始まり、好奇心を象徴する「愚者」のカード。",
+        "profileEn": "The Fool represents freedom, beginnings and curiosity."
+      }
+    },
+    {
+      "id": "AR-MA-01",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "アルシア",
+          "en": "Arcia"
+        },
+        "arcana": {
+          "ja": "魔術師",
+          "en": "The Magician"
+        },
+        "number": "I",
+        "legacyId": 1,
+        "visualAsset": "assets/cards/01.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/01-arcia.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/01-arcia.html"
+        },
+        "keywords": {
+          "ja": "意志・創造・技術",
+          "en": "Will, creation, skill"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "気だるく出不精な一方、魔法研究には驚くほど没頭する魔術師。常識から外れた発想が、文明を支える新たな発見につながる。",
+        "en": "A rather indolent magician who becomes intensely absorbed in magical research. Her unconventional ideas lead to discoveries that help sustain civilization."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-01-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "気だるく出不精な一方、魔法研究には驚くほど没頭する魔術師。常識から外れた発想が、文明を支える新たな発見につながる。",
+            "en": "A rather indolent magician who becomes intensely absorbed in magical research. Her unconventional ideas lead to discoveries that help sustain civilization."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/01-arcia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/01-arcia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-01-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "幅広い魔法に秀でた適応型。発見を実用化する研究機関との協力も欠かせない。",
+            "en": "A versatile practitioner of many kinds of magic. Research institutions help turn her discoveries into practical applications."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/01-arcia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/01-arcia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 1,
+        "number": "I",
+        "arcanaJa": "魔術師",
+        "arcanaEn": "The Magician",
+        "characterJa": "アルシア",
+        "characterEn": "Arcia",
+        "keywordsJa": "意志・創造・技術",
+        "keywordsEn": "Will, creation, skill",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/01.webp",
+        "profileJa": "気だるく出不精な一方、魔法研究には驚くほど没頭する魔術師。常識から外れた発想が、文明を支える新たな発見につながる。",
+        "profileEn": "A rather indolent magician who becomes intensely absorbed in magical research. Her unconventional ideas lead to discoveries that help sustain civilization."
+      }
+    },
+    {
+      "id": "AR-MA-02",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ミレイユ",
+          "en": "Mireille"
+        },
+        "arcana": {
+          "ja": "女教皇",
+          "en": "The High Priestess"
+        },
+        "number": "II",
+        "legacyId": 2,
+        "visualAsset": "assets/cards/02.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/02-mireille.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/02-mireille.html"
+        },
+        "keywords": {
+          "ja": "直感・沈黙・知恵",
+          "en": "Intuition, silence, wisdom"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [
+        "AR-MA-21"
+      ],
+      "summary": {
+        "ja": "冷静で真面目な五重奏の低音担当。理論には強いが、日常では予想外の失敗をしたり、独特の絵を真剣に描いたりする。",
+        "en": "The calm, serious bass player of the quintet. Though gifted at theory, she sometimes makes unexpected everyday blunders and takes her unusual paintings very seriously."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-02-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "冷静で真面目な五重奏の低音担当。理論には強いが、日常では予想外の失敗をしたり、独特の絵を真剣に描いたりする。",
+            "en": "The calm, serious bass player of the quintet. Though gifted at theory, she sometimes makes unexpected everyday blunders and takes her unusual paintings very seriously."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/02-mireille.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/02-mireille.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-02-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "低音の響き、振動、重力、共鳴を組み合わせ、攻撃・防御・支援を使い分ける。",
+            "en": "She combines low-frequency resonance, vibration and gravity in magic for offense, defense and support."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/02-mireille.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/02-mireille.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 2,
+        "number": "II",
+        "arcanaJa": "女教皇",
+        "arcanaEn": "The High Priestess",
+        "characterJa": "ミレイユ",
+        "characterEn": "Mireille",
+        "keywordsJa": "直感・沈黙・知恵",
+        "keywordsEn": "Intuition, silence, wisdom",
+        "ensemble": true,
+        "collective": false,
+        "visualAsset": "assets/cards/02.webp",
+        "profileJa": "冷静で真面目な五重奏の低音担当。理論には強いが、日常では予想外の失敗をしたり、独特の絵を真剣に描いたりする。",
+        "profileEn": "The calm, serious bass player of the quintet. Though gifted at theory, she sometimes makes unexpected everyday blunders and takes her unusual paintings very seriously."
+      }
+    },
+    {
+      "id": "AR-MA-03",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "フィオラ",
+          "en": "Fiora"
+        },
+        "arcana": {
+          "ja": "女帝",
+          "en": "The Empress"
+        },
+        "number": "III",
+        "legacyId": 3,
+        "visualAsset": "assets/cards/03.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/03-fiora.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/03-fiora.html"
+        },
+        "keywords": {
+          "ja": "豊穣・生命・慈愛",
+          "en": "Abundance, life, compassion"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [
+        "AR-MA-21"
+      ],
+      "summary": {
+        "ja": "楽天的で自由な発想を持つ五重奏のギター担当。独特な例え話と滑りがちな冗談、そして重要な場面で本質を見抜く鋭さが魅力。",
+        "en": "The quintet's optimistic, free-thinking guitarist. Her peculiar metaphors and often unsuccessful jokes sit alongside a keen ability to see what really matters."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-03-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "楽天的で自由な発想を持つ五重奏のギター担当。独特な例え話と滑りがちな冗談、そして重要な場面で本質を見抜く鋭さが魅力。",
+            "en": "The quintet's optimistic, free-thinking guitarist. Her peculiar metaphors and often unsuccessful jokes sit alongside a keen ability to see what really matters."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/03-fiora.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/03-fiora.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-03-PUB-02",
+          "category": "music",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "姉御肌で、仲間を励ましながら自分らしく生きることを大切にする。",
+            "en": "She encourages her friends to stand on their own feet and live in their own way."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/03-fiora.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/03-fiora.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 3,
+        "number": "III",
+        "arcanaJa": "女帝",
+        "arcanaEn": "The Empress",
+        "characterJa": "フィオラ",
+        "characterEn": "Fiora",
+        "keywordsJa": "豊穣・生命・慈愛",
+        "keywordsEn": "Abundance, life, compassion",
+        "ensemble": true,
+        "collective": false,
+        "visualAsset": "assets/cards/03.webp",
+        "profileJa": "楽天的で自由な発想を持つ五重奏のギター担当。独特な例え話と滑りがちな冗談、そして重要な場面で本質を見抜く鋭さが魅力。",
+        "profileEn": "The quintet's optimistic, free-thinking guitarist. Her peculiar metaphors and often unsuccessful jokes sit alongside a keen ability to see what really matters."
+      }
+    },
+    {
+      "id": "AR-MA-04",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "アデリーナ",
+          "en": "Adelina"
+        },
+        "arcana": {
+          "ja": "皇帝",
+          "en": "The Emperor"
+        },
+        "number": "IV",
+        "legacyId": 4,
+        "visualAsset": "assets/cards/04.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/04-adelina.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/04-adelina.html"
+        },
+        "keywords": {
+          "ja": "秩序・責任・守護",
+          "en": "Order, responsibility, protection"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "堂々とした気品を持つ王道の騎士。名門の出身だが、その立ち居振る舞いも実力も本人の努力で築いたもの。人目のない場所では等身大の女の子でもある。",
+        "en": "A dignified knight from a prominent family. Her bearing and skills are the result of her own hard work; away from public life, she is simply herself."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-04-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "堂々とした気品を持つ王道の騎士。名門の出身だが、その立ち居振る舞いも実力も本人の努力で築いたもの。人目のない場所では等身大の女の子でもある。",
+            "en": "A dignified knight from a prominent family. Her bearing and skills are the result of her own hard work; away from public life, she is simply herself."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/04-adelina.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/04-adelina.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-04-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "自己強化の魔法と力、速度を組み合わせた戦いを得意とする。",
+            "en": "Her fighting style combines self-enhancement magic, strength and speed."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/04-adelina.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/04-adelina.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 4,
+        "number": "IV",
+        "arcanaJa": "皇帝",
+        "arcanaEn": "The Emperor",
+        "characterJa": "アデリーナ",
+        "characterEn": "Adelina",
+        "keywordsJa": "秩序・責任・守護",
+        "keywordsEn": "Order, responsibility, protection",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/04.webp",
+        "profileJa": "堂々とした気品を持つ王道の騎士。名門の出身だが、その立ち居振る舞いも実力も本人の努力で築いたもの。人目のない場所では等身大の女の子でもある。",
+        "profileEn": "A dignified knight from a prominent family. Her bearing and skills are the result of her own hard work; away from public life, she is simply herself."
+      }
+    },
+    {
+      "id": "AR-MA-05",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "エルネスタ",
+          "en": "Ernesta"
+        },
+        "arcana": {
+          "ja": "教皇",
+          "en": "The Hierophant"
+        },
+        "number": "V",
+        "legacyId": 5,
+        "visualAsset": "assets/cards/05.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/05-ernesta.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/05-ernesta.html"
+        },
+        "keywords": {
+          "ja": "継承・祈り・教え",
+          "en": "Tradition, prayer, teaching"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "穏やかな微笑みと自然な気品を備える、治癒と慈善の名門に生まれた魔法術師。優しさと、必要な時には毅然と行動する強さを併せ持つ。",
+        "en": "A graceful mage from a family devoted to healing and charity. Her gentle smile is accompanied by the resolve to act when needed."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-05-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "穏やかな微笑みと自然な気品を備える、治癒と慈善の名門に生まれた魔法術師。優しさと、必要な時には毅然と行動する強さを併せ持つ。",
+            "en": "A graceful mage from a family devoted to healing and charity. Her gentle smile is accompanied by the resolve to act when needed."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/05-ernesta.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/05-ernesta.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-05-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "治癒・浄化・攻撃を状況に応じて使い分ける。特に有害な作用を選び取って解除する浄化を得意とする。",
+            "en": "She balances healing, purification and offense, with a particular talent for selectively dispelling harmful effects."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/05-ernesta.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/05-ernesta.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 5,
+        "number": "V",
+        "arcanaJa": "教皇",
+        "arcanaEn": "The Hierophant",
+        "characterJa": "エルネスタ",
+        "characterEn": "Ernesta",
+        "keywordsJa": "継承・祈り・教え",
+        "keywordsEn": "Tradition, prayer, teaching",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/05.webp",
+        "profileJa": "穏やかな微笑みと自然な気品を備える、治癒と慈善の名門に生まれた魔法術師。優しさと、必要な時には毅然と行動する強さを併せ持つ。",
+        "profileEn": "A graceful mage from a family devoted to healing and charity. Her gentle smile is accompanied by the resolve to act when needed."
+      }
+    },
+    {
+      "id": "AR-MA-06",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "エリシア",
+          "en": "Elysia"
+        },
+        "arcana": {
+          "ja": "恋人",
+          "en": "The Lovers"
+        },
+        "number": "VI",
+        "legacyId": 6,
+        "visualAsset": "assets/cards/06.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/06-elysia.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/06-elysia.html"
+        },
+        "keywords": {
+          "ja": "愛・選択・調和",
+          "en": "Love, choice, harmony"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "自分の好みや気持ちを率直に表現する、少しわがままにも見える少女。仲間の意思も尊重し、飾らない自分でいられる関係を大切にする。",
+        "en": "An outspoken girl who is frank about her likes, dislikes and feelings. She values relationships in which she and her friends can be themselves."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-06-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "自分の好みや気持ちを率直に表現する、少しわがままにも見える少女。仲間の意思も尊重し、飾らない自分でいられる関係を大切にする。",
+            "en": "An outspoken girl who is frank about her likes, dislikes and feelings. She values relationships in which she and her friends can be themselves."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/06-elysia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/06-elysia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-06-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "防御の厚い相手への攻撃に適性がある。本人が高耐久という意味ではなく、攻撃力の活かし方に特徴がある。",
+            "en": "She excels at attacking heavily defended opponents; that does not mean she is exceptionally durable herself."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/06-elysia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/06-elysia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 6,
+        "number": "VI",
+        "arcanaJa": "恋人",
+        "arcanaEn": "The Lovers",
+        "characterJa": "エリシア",
+        "characterEn": "Elysia",
+        "keywordsJa": "愛・選択・調和",
+        "keywordsEn": "Love, choice, harmony",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/06.webp",
+        "profileJa": "自分の好みや気持ちを率直に表現する、少しわがままにも見える少女。仲間の意思も尊重し、飾らない自分でいられる関係を大切にする。",
+        "profileEn": "An outspoken girl who is frank about her likes, dislikes and feelings. She values relationships in which she and her friends can be themselves."
+      }
+    },
+    {
+      "id": "AR-MA-07",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ヴァレリア",
+          "en": "Valeria"
+        },
+        "arcana": {
+          "ja": "戦車",
+          "en": "The Chariot"
+        },
+        "number": "VII",
+        "legacyId": 7,
+        "visualAsset": "assets/cards/07.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/07-valeria.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/07-valeria.html"
+        },
+        "keywords": {
+          "ja": "前進・制御・勝利",
+          "en": "Progress, control, victory"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "快活で頼れる姉貴分の戦車乗り。幼い頃から共に育った愛馬を家族のように大切にし、深い信頼で結ばれている。",
+        "en": "A spirited, dependable charioteer. Her beloved horse has been with her since childhood, and the two share a bond built on trust."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-07-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "快活で頼れる姉貴分の戦車乗り。幼い頃から共に育った愛馬を家族のように大切にし、深い信頼で結ばれている。",
+            "en": "A spirited, dependable charioteer. Her beloved horse has been with her since childhood, and the two share a bond built on trust."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/07-valeria.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/07-valeria.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-07-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "高速機動と魔法による撹乱、高度な結界術が強み。戦車は体当たりの武器ではなく、移動しながら魔法を使うための拠点となる。",
+            "en": "She excels at mobile magical harassment and advanced barriers. Her chariot serves as a moving spellcasting platform, not a battering ram."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/07-valeria.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/07-valeria.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 7,
+        "number": "VII",
+        "arcanaJa": "戦車",
+        "arcanaEn": "The Chariot",
+        "characterJa": "ヴァレリア",
+        "characterEn": "Valeria",
+        "keywordsJa": "前進・制御・勝利",
+        "keywordsEn": "Progress, control, victory",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/07.webp",
+        "profileJa": "快活で頼れる姉貴分の戦車乗り。幼い頃から共に育った愛馬を家族のように大切にし、深い信頼で結ばれている。",
+        "profileEn": "A spirited, dependable charioteer. Her beloved horse has been with her since childhood, and the two share a bond built on trust."
+      }
+    },
+    {
+      "id": "AR-MA-08",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ノエラ",
+          "en": "Noela"
+        },
+        "arcana": {
+          "ja": "力",
+          "en": "Strength"
+        },
+        "number": "VIII",
+        "legacyId": 8,
+        "visualAsset": "assets/cards/08.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/08-noela.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/08-noela.html"
+        },
+        "keywords": {
+          "ja": "勇気・慈しみ・内なる強さ",
+          "en": "Courage, kindness, inner strength"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [
+        "AR-MA-21"
+      ],
+      "summary": {
+        "ja": "元気で天真爛漫、負けず嫌いな五重奏のリズム担当。お転婆で大胆だが繊細な心も持ち、仲間と共に成長する。",
+        "en": "The lively, competitive rhythm player of the quintet. Bold and adventurous, she also has a sensitive side and grows alongside her friends."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-08-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "元気で天真爛漫、負けず嫌いな五重奏のリズム担当。お転婆で大胆だが繊細な心も持ち、仲間と共に成長する。",
+            "en": "The lively, competitive rhythm player of the quintet. Bold and adventurous, she also has a sensitive side and grows alongside her friends."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/08-noela.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/08-noela.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-08-PUB-02",
+          "category": "music",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "力強い技巧と繊細な歌心を併せ持つ。彼女にとって強さとは、身体の力だけでなく勇気や思いやりも含むもの。",
+            "en": "Her playing combines powerful technique with delicate musical expression. To her, strength includes courage and compassion as well as physical power."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/08-noela.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/08-noela.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 8,
+        "number": "VIII",
+        "arcanaJa": "力",
+        "arcanaEn": "Strength",
+        "characterJa": "ノエラ",
+        "characterEn": "Noela",
+        "keywordsJa": "勇気・慈しみ・内なる強さ",
+        "keywordsEn": "Courage, kindness, inner strength",
+        "ensemble": true,
+        "collective": false,
+        "visualAsset": "assets/cards/08.webp",
+        "profileJa": "元気で天真爛漫、負けず嫌いな五重奏のリズム担当。お転婆で大胆だが繊細な心も持ち、仲間と共に成長する。",
+        "profileEn": "The lively, competitive rhythm player of the quintet. Bold and adventurous, she also has a sensitive side and grows alongside her friends."
+      }
+    },
+    {
+      "id": "AR-MA-09",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "イヴェル",
+          "en": "Ivel"
+        },
+        "arcana": {
+          "ja": "隠者",
+          "en": "The Hermit"
+        },
+        "number": "IX",
+        "legacyId": 9,
+        "visualAsset": "assets/cards/09.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/09-ivelle.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/09-ivelle.html"
+        },
+        "keywords": {
+          "ja": "内省・探究・導き",
+          "en": "Reflection, inquiry, guidance"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "探究に没頭するあまり、外からは隠者のように見える少女。思考中に声をかけられると慌てるが、世界の仕組みの話になると止まらない。「〜なのです」が口癖。",
+        "en": "A girl so absorbed in inquiry that she appears to be a hermit. Interrupt her thoughts and she flusters; ask how the world works and she can talk endlessly."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-09-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "探究に没頭するあまり、外からは隠者のように見える少女。思考中に声をかけられると慌てるが、世界の仕組みの話になると止まらない。「〜なのです」が口癖。",
+            "en": "A girl so absorbed in inquiry that she appears to be a hermit. Interrupt her thoughts and she flusters; ask how the world works and she can talk endlessly."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/09-ivelle.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/09-ivelle.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-09-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "心象世界を空間ごと具現化し、敵に不利な地形を作る。そこに基礎魔法を重ねる持続型の戦いが得意で、ラヴィエラの塔と相性がよい。",
+            "en": "She manifests inner landscapes into physical space, creating unfavorable terrain for opponents. By layering basic magic over these fields, she excels in sustained combat and pairs well with Laviera's towers."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/09-ivelle.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/09-ivelle.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 9,
+        "number": "IX",
+        "arcanaJa": "隠者",
+        "arcanaEn": "The Hermit",
+        "characterJa": "イヴェル",
+        "characterEn": "Ivel",
+        "keywordsJa": "内省・探究・導き",
+        "keywordsEn": "Reflection, inquiry, guidance",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/09.webp",
+        "profileSlug": "09-ivelle",
+        "profileJa": "探究に没頭するあまり、外からは隠者のように見える少女。思考中に声をかけられると慌てるが、世界の仕組みの話になると止まらない。「〜なのです」が口癖。",
+        "profileEn": "A girl so absorbed in inquiry that she appears to be a hermit. Interrupt her thoughts and she flusters; ask how the world works and she can talk endlessly."
+      }
+    },
+    {
+      "id": "AR-MA-10",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "オルフィナ",
+          "en": "Orphina"
+        },
+        "arcana": {
+          "ja": "運命の輪",
+          "en": "Wheel of Fortune"
+        },
+        "number": "X",
+        "legacyId": 10,
+        "visualAsset": "assets/cards/10.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/10-orphina.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/10-orphina.html"
+        },
+        "keywords": {
+          "ja": "巡り・転機・変化",
+          "en": "Cycles, turning points, change"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "星の導きを信じ、仲間を積極的にお茶へ誘うスピリチュアルなお姉さん。日常でも回転にまつわる魔法を使い、巡り合わせを楽しむ。",
+        "en": "A spirited believer in the guidance of the stars who eagerly invites her friends to tea. She uses rotation magic in everyday life and embraces life's changing fortunes."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-10-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "星の導きを信じ、仲間を積極的にお茶へ誘うスピリチュアルなお姉さん。日常でも回転にまつわる魔法を使い、巡り合わせを楽しむ。",
+            "en": "A spirited believer in the guidance of the stars who eagerly invites her friends to tea. She uses rotation magic in everyday life and embraces life's changing fortunes."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/10-orphina.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/10-orphina.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-10-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "固有魔法「運命の輪」は巨大な時計を具現化し、牡羊座から黄道十二星座の能力を順番に切り替える。満月ごとに一回使え、一巡すると広範囲の爆発が発生するため、仲間との連携が重要になる。",
+            "en": "Her Wheel of Fortune manifests a giant clock that cycles through the twelve zodiac abilities, beginning with Aries. It can be used once per full-moon cycle, and a completed revolution triggers a wide explosion, making coordination essential."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/10-orphina.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/10-orphina.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 10,
+        "number": "X",
+        "arcanaJa": "運命の輪",
+        "arcanaEn": "Wheel of Fortune",
+        "characterJa": "オルフィナ",
+        "characterEn": "Orphina",
+        "keywordsJa": "巡り・転機・変化",
+        "keywordsEn": "Cycles, turning points, change",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/10.webp",
+        "profileJa": "星の導きを信じ、仲間を積極的にお茶へ誘うスピリチュアルなお姉さん。日常でも回転にまつわる魔法を使い、巡り合わせを楽しむ。",
+        "profileEn": "A spirited believer in the guidance of the stars who eagerly invites her friends to tea. She uses rotation magic in everyday life and embraces life's changing fortunes."
+      }
+    },
+    {
+      "id": "AR-MA-11",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "テレシア",
+          "en": "Teresia"
+        },
+        "arcana": {
+          "ja": "正義",
+          "en": "Justice"
+        },
+        "number": "XI",
+        "legacyId": 11,
+        "visualAsset": "assets/cards/11.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/11-teresia.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/11-teresia.html"
+        },
+        "keywords": {
+          "ja": "公平・均衡・真実",
+          "en": "Fairness, balance, truth"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "正義を知っているからではなく、正義とは何かを問い続けるからこそ正義である。冷静な論理と共感を併せ持ち、自分の判断も問い直す。",
+        "en": "She embodies Justice not because she already knows what is right, but because she keeps questioning it. She combines reason with empathy and reexamines her own judgments."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-11-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "正義を知っているからではなく、正義とは何かを問い続けるからこそ正義である。冷静な論理と共感を併せ持ち、自分の判断も問い直す。",
+            "en": "She embodies Justice not because she already knows what is right, but because she keeps questioning it. She combines reason with empathy and reexamines her own judgments."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/11-teresia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/11-teresia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-11-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "天秤の魔導器は論証と魔力解放を結ぶ。思い込みではなく、事実や前提、反証を検討して力を引き出す。",
+            "en": "Her magical scales link reasoned argument to the release of power. Conviction alone is not enough: facts, premises and counterarguments must be examined."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/11-teresia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/11-teresia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 11,
+        "number": "XI",
+        "arcanaJa": "正義",
+        "arcanaEn": "Justice",
+        "characterJa": "テレシア",
+        "characterEn": "Teresia",
+        "keywordsJa": "公平・均衡・真実",
+        "keywordsEn": "Fairness, balance, truth",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/11.webp",
+        "profileJa": "正義を知っているからではなく、正義とは何かを問い続けるからこそ正義である。冷静な論理と共感を併せ持ち、自分の判断も問い直す。",
+        "profileEn": "She embodies Justice not because she already knows what is right, but because she keeps questioning it. She combines reason with empathy and reexamines her own judgments."
+      }
+    },
+    {
+      "id": "AR-MA-12",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ミオレ",
+          "en": "Miore"
+        },
+        "arcana": {
+          "ja": "吊るされた男",
+          "en": "The Hanged Man"
+        },
+        "number": "XII",
+        "legacyId": 12,
+        "visualAsset": "assets/cards/12.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/12-miore.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/12-miore.html"
+        },
+        "keywords": {
+          "ja": "受容・停止・視点の転換",
+          "en": "Acceptance, pause, perspective"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "博士のような口調で話し、考え事やいたずらの際にはひょいと逆さに歩き始める。過去について多くを語らず、仲間も詮索しない。",
+        "en": "A scholarly, playful woman who sometimes flips upside down while thinking or surprising friends. She seldom speaks of her past, and her companions respect that."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-12-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "博士のような口調で話し、考え事やいたずらの際にはひょいと逆さに歩き始める。過去について多くを語らず、仲間も詮索しない。",
+            "en": "A scholarly, playful woman who sometimes flips upside down while thinking or surprising friends. She seldom speaks of her past, and her companions respect that."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/12-miore.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/12-miore.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-12-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "鏡で魔法の弾道と属性を反転させ、鏡に映る相手の方向感覚を乱す。反射回数や相性の計算が欠かせない、一対一に強い術師。",
+            "en": "Her mirrors reflect spell trajectories, invert elements and disrupt the directional senses of those reflected in them. She excels in duels, where calculating reflections and elemental matchups matters."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/12-miore.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/12-miore.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 12,
+        "number": "XII",
+        "arcanaJa": "吊るされた男",
+        "arcanaEn": "The Hanged Man",
+        "characterJa": "ミオレ",
+        "characterEn": "Miore",
+        "keywordsJa": "受容・停止・視点の転換",
+        "keywordsEn": "Acceptance, pause, perspective",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/12.webp",
+        "profileJa": "博士のような口調で話し、考え事やいたずらの際にはひょいと逆さに歩き始める。過去について多くを語らず、仲間も詮索しない。",
+        "profileEn": "A scholarly, playful woman who sometimes flips upside down while thinking or surprising friends. She seldom speaks of her past, and her companions respect that."
+      }
+    },
+    {
+      "id": "AR-MA-13",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ネヴェリア",
+          "en": "Neveria"
+        },
+        "arcana": {
+          "ja": "死神",
+          "en": "Death"
+        },
+        "number": "XIII",
+        "legacyId": 13,
+        "visualAsset": "assets/cards/13.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/13-neveria.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/13-neveria.html"
+        },
+        "keywords": {
+          "ja": "終焉・変容・再生",
+          "en": "Endings, transformation, renewal"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "優雅なお姉さんの雰囲気と、メルヘンを夢見る少女らしさを併せ持つ。形から入ることを大切にする独特な美意識の持ち主。",
+        "en": "An elegant young woman with a fairy-tale imagination. She takes aesthetics seriously and enjoys beginning with the look and feel of things."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-13-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "優雅なお姉さんの雰囲気と、メルヘンを夢見る少女らしさを併せ持つ。形から入ることを大切にする独特な美意識の持ち主。",
+            "en": "An elegant young woman with a fairy-tale imagination. She takes aesthetics seriously and enjoys beginning with the look and feel of things."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/13-neveria.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/13-neveria.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-13-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "大きな鎌は武器というより魔法を導く杖として扱う。広い範囲に持続的な圧力をかけ、相手の動きを鈍らせる戦いに秀でる。",
+            "en": "She uses her large scythe more as a spellcasting staff than a melee weapon. She excels at applying sustained pressure over broad areas and slowing opponents."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/13-neveria.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/13-neveria.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 13,
+        "number": "XIII",
+        "arcanaJa": "死神",
+        "arcanaEn": "Death",
+        "characterJa": "ネヴェリア",
+        "characterEn": "Neveria",
+        "keywordsJa": "終焉・変容・再生",
+        "keywordsEn": "Endings, transformation, renewal",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/13.webp",
+        "profileJa": "優雅なお姉さんの雰囲気と、メルヘンを夢見る少女らしさを併せ持つ。形から入ることを大切にする独特な美意識の持ち主。",
+        "profileEn": "An elegant young woman with a fairy-tale imagination. She takes aesthetics seriously and enjoys beginning with the look and feel of things."
+      }
+    },
+    {
+      "id": "AR-MA-14",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "アマリエ",
+          "en": "Amalie"
+        },
+        "arcana": {
+          "ja": "節制",
+          "en": "Temperance"
+        },
+        "number": "XIV",
+        "legacyId": 14,
+        "visualAsset": "assets/cards/14.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/14-amalie.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/14-amalie.html"
+        },
+        "keywords": {
+          "ja": "調和・節度・循環",
+          "en": "Harmony, moderation, circulation"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "母性豊かで、仲間を抱きしめるのが大好きなお姉さん。温かな愛情を自然に表し、周囲もその親しみやすさに慣れている。",
+        "en": "A deeply nurturing woman who loves hugging her friends. She expresses affection naturally, and her companions have grown accustomed to her warmth."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-14-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "母性豊かで、仲間を抱きしめるのが大好きなお姉さん。温かな愛情を自然に表し、周囲もその親しみやすさに慣れている。",
+            "en": "A deeply nurturing woman who loves hugging her friends. She expresses affection naturally, and her companions have grown accustomed to her warmth."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/14-amalie.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/14-amalie.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-14-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "純粋な治癒の専門家。単体から広域、持続治癒まで状況に応じて使い分け、仲間の生命を支える。",
+            "en": "A dedicated healer who adapts her magic to single-target, area and sustained healing to keep her companions safe."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/14-amalie.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/14-amalie.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 14,
+        "number": "XIV",
+        "arcanaJa": "節制",
+        "arcanaEn": "Temperance",
+        "characterJa": "アマリエ",
+        "characterEn": "Amalie",
+        "keywordsJa": "調和・節度・循環",
+        "keywordsEn": "Harmony, moderation, circulation",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/14.webp",
+        "profileJa": "母性豊かで、仲間を抱きしめるのが大好きなお姉さん。温かな愛情を自然に表し、周囲もその親しみやすさに慣れている。",
+        "profileEn": "A deeply nurturing woman who loves hugging her friends. She expresses affection naturally, and her companions have grown accustomed to her warmth."
+      }
+    },
+    {
+      "id": "AR-MA-15",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "リゼッタ",
+          "en": "Rizetta"
+        },
+        "arcana": {
+          "ja": "悪魔",
+          "en": "The Devil"
+        },
+        "number": "XV",
+        "legacyId": 15,
+        "visualAsset": "assets/cards/15.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/15-lisetta.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/15-lisetta.html"
+        },
+        "keywords": {
+          "ja": "誘惑・執着・選べる解放",
+          "en": "Temptation, attachment, freedom of choice"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "小悪魔的な挑発と愛嬌を楽しむ一方、素の顔は落ち着いたお姉さん。仲間との軽口は本人が楽しむ遊びで、別人格ではない。",
+        "en": "She delights in mischievous teasing, but her natural manner is that of a composed older-sister figure. Her playful banter is a chosen role, not a separate personality."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-15-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "小悪魔的な挑発と愛嬌を楽しむ一方、素の顔は落ち着いたお姉さん。仲間との軽口は本人が楽しむ遊びで、別人格ではない。",
+            "en": "She delights in mischievous teasing, but her natural manner is that of a composed older-sister figure. Her playful banter is a chosen role, not a separate personality."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/15-lisetta.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/15-lisetta.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-15-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "高機動、潜伏、聴覚撹乱を組み合わせ、狭い範囲への強力な攻撃を得意とする。演奏で音の聞こえる方向を操るため、一対一の戦いに強い。",
+            "en": "She combines mobility, concealment and auditory deception with powerful focused attacks. By shifting the perceived direction of her music, she gains an advantage in duels."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/15-lisetta.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/15-lisetta.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 15,
+        "number": "XV",
+        "arcanaJa": "悪魔",
+        "arcanaEn": "The Devil",
+        "characterJa": "リゼッタ",
+        "characterEn": "Rizetta",
+        "keywordsJa": "誘惑・執着・選べる解放",
+        "keywordsEn": "Temptation, attachment, freedom of choice",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/15.webp",
+        "profileSlug": "15-lisetta",
+        "profileJa": "小悪魔的な挑発と愛嬌を楽しむ一方、素の顔は落ち着いたお姉さん。仲間との軽口は本人が楽しむ遊びで、別人格ではない。",
+        "profileEn": "She delights in mischievous teasing, but her natural manner is that of a composed older-sister figure. Her playful banter is a chosen role, not a separate personality."
+      }
+    },
+    {
+      "id": "AR-MA-16",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ラヴィエラ",
+          "en": "Laviera"
+        },
+        "arcana": {
+          "ja": "塔",
+          "en": "The Tower"
+        },
+        "number": "XVI",
+        "legacyId": 16,
+        "visualAsset": "assets/cards/16.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/16-laviera.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/16-laviera.html"
+        },
+        "keywords": {
+          "ja": "衝撃・崩壊・覚醒",
+          "en": "Shock, collapse, awakening"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "自信に満ちた気品と、仲間に貢献できた時の少し幼い得意顔が魅力。頼られることを喜び、料理も得意とする。",
+        "en": "Confident and dignified, yet endearingly proud when she helps her friends. She enjoys being useful to others and is a capable cook."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-16-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "自信に満ちた気品と、仲間に貢献できた時の少し幼い得意顔が魅力。頼られることを喜び、料理も得意とする。",
+            "en": "Confident and dignified, yet endearingly proud when she helps her friends. She enjoys being useful to others and is a capable cook."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/16-laviera.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/16-laviera.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-16-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "多様な材質の塔を建て、自分たちに有利な高所や防御拠点を作る。雷魔法も得意だが魔力消費が大きく、仲間との連携が重要。",
+            "en": "She conjures towers of different materials to create advantageous high ground and defensive positions. She also excels at lightning magic, though its high cost makes teamwork valuable."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/16-laviera.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/16-laviera.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 16,
+        "number": "XVI",
+        "arcanaJa": "塔",
+        "arcanaEn": "The Tower",
+        "characterJa": "ラヴィエラ",
+        "characterEn": "Laviera",
+        "keywordsJa": "衝撃・崩壊・覚醒",
+        "keywordsEn": "Shock, collapse, awakening",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/16.webp",
+        "profileJa": "自信に満ちた気品と、仲間に貢献できた時の少し幼い得意顔が魅力。頼られることを喜び、料理も得意とする。",
+        "profileEn": "Confident and dignified, yet endearingly proud when she helps her friends. She enjoys being useful to others and is a capable cook."
+      }
+    },
+    {
+      "id": "AR-MA-17",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ルシエラ",
+          "en": "Luciela"
+        },
+        "arcana": {
+          "ja": "星",
+          "en": "The Star"
+        },
+        "number": "XVII",
+        "legacyId": 17,
+        "visualAsset": "assets/cards/17.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/17-luciela.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/17-luciela.html"
+        },
+        "keywords": {
+          "ja": "希望・導き・創造",
+          "en": "Hope, guidance, creation"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [
+        "AR-MA-21"
+      ],
+      "summary": {
+        "ja": "静かな表情の奥に豊かな好奇心を持つ、永遠の五重奏の一人。自然の小さな変化や、美しい音に心を向ける。",
+        "en": "A member of the Eternal Ensemble whose quiet expression belies abundant curiosity. She notices small changes in nature and delights in beautiful sounds."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-17-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "静かな表情の奥に豊かな好奇心を持つ、永遠の五重奏の一人。自然の小さな変化や、美しい音に心を向ける。",
+            "en": "A member of the Eternal Ensemble whose quiet expression belies abundant curiosity. She notices small changes in nature and delights in beautiful sounds."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/17-luciela.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/17-luciela.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-17-PUB-02",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "自然や音響など世界の現象を観察し、理解することを大切にする。",
+            "en": "She values observing and understanding the world around her, including nature and sound."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/17-luciela.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/17-luciela.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 17,
+        "number": "XVII",
+        "arcanaJa": "星",
+        "arcanaEn": "The Star",
+        "characterJa": "ルシエラ",
+        "characterEn": "Luciela",
+        "keywordsJa": "希望・導き・創造",
+        "keywordsEn": "Hope, guidance, creation",
+        "ensemble": true,
+        "collective": false,
+        "visualAsset": "assets/cards/17.webp",
+        "profileJa": "静かな表情の奥に豊かな好奇心を持つ、永遠の五重奏の一人。自然の小さな変化や、美しい音に心を向ける。",
+        "profileEn": "A member of the Eternal Ensemble whose quiet expression belies abundant curiosity. She notices small changes in nature and delights in beautiful sounds."
+      }
+    },
+    {
+      "id": "AR-MA-18",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "セレーネ",
+          "en": "Selene"
+        },
+        "arcana": {
+          "ja": "月",
+          "en": "The Moon"
+        },
+        "number": "XVIII",
+        "legacyId": 18,
+        "visualAsset": "assets/cards/18.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/18-selene.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/18-selene.html"
+        },
+        "keywords": {
+          "ja": "夢・神秘・無意識",
+          "en": "Dreams, mystery, the unconscious"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [
+        "AR-MA-21"
+      ],
+      "summary": {
+        "ja": "おっとりとした上品なお姉さんで、時々天然な一面を見せる。五重奏ではヴァイオリンを真摯に奏で、大切な場面でははっきりと意見を伝える。",
+        "en": "A gentle, graceful woman with an occasional absent-minded streak. She is a dedicated violinist in the quintet and speaks her mind when it matters."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-18-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "おっとりとした上品なお姉さんで、時々天然な一面を見せる。五重奏ではヴァイオリンを真摯に奏で、大切な場面でははっきりと意見を伝える。",
+            "en": "A gentle, graceful woman with an occasional absent-minded streak. She is a dedicated violinist in the quintet and speaks her mind when it matters."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/18-selene.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/18-selene.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-18-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "月光を象徴する魔力と音楽を組み合わせ、仲間を守りながら技巧的な魔法を使う。",
+            "en": "She combines moonlight-inspired magic with music, wielding skillful spells while protecting her friends."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/18-selene.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/18-selene.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 18,
+        "number": "XVIII",
+        "arcanaJa": "月",
+        "arcanaEn": "The Moon",
+        "characterJa": "セレーネ",
+        "characterEn": "Selene",
+        "keywordsJa": "夢・神秘・無意識",
+        "keywordsEn": "Dreams, mystery, the unconscious",
+        "ensemble": true,
+        "collective": false,
+        "visualAsset": "assets/cards/18.webp",
+        "profileJa": "おっとりとした上品なお姉さんで、時々天然な一面を見せる。五重奏ではヴァイオリンを真摯に奏で、大切な場面でははっきりと意見を伝える。",
+        "profileEn": "A gentle, graceful woman with an occasional absent-minded streak. She is a dedicated violinist in the quintet and speaks her mind when it matters."
+      }
+    },
+    {
+      "id": "AR-MA-19",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "ソレリア",
+          "en": "Soleria"
+        },
+        "arcana": {
+          "ja": "太陽",
+          "en": "The Sun"
+        },
+        "number": "XIX",
+        "legacyId": 19,
+        "visualAsset": "assets/cards/19.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/19-soleria.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/19-soleria.html"
+        },
+        "keywords": {
+          "ja": "喜び・生命力・成功",
+          "en": "Joy, vitality, success"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "喜び、生命力、成功を象徴する「太陽」のカード。",
+        "en": "The Sun represents joy, vitality and success."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-19-PUB-01",
+          "category": "identity",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "喜び、生命力、成功を象徴する「太陽」のカード。",
+            "en": "The Sun represents joy, vitality and success."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/19-soleria.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/19-soleria.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-19-PUB-02",
+          "category": "visual",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "世界を照らす光と、日々の幸福を表す。",
+            "en": "The card evokes the light that illuminates the world and the happiness of everyday life."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/19-soleria.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/19-soleria.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 19,
+        "number": "XIX",
+        "arcanaJa": "太陽",
+        "arcanaEn": "The Sun",
+        "characterJa": "ソレリア",
+        "characterEn": "Soleria",
+        "keywordsJa": "喜び・生命力・成功",
+        "keywordsEn": "Joy, vitality, success",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/19.webp",
+        "profileJa": "喜び、生命力、成功を象徴する「太陽」のカード。",
+        "profileEn": "The Sun represents joy, vitality and success."
+      }
+    },
+    {
+      "id": "AR-MA-20",
+      "kind": "person",
+      "identity": {
+        "name": {
+          "ja": "レオニア",
+          "en": "Leonia"
+        },
+        "arcana": {
+          "ja": "審判",
+          "en": "Judgement"
+        },
+        "number": "XX",
+        "legacyId": 20,
+        "visualAsset": "assets/cards/20.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/20-leonia.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/20-leonia.html"
+        },
+        "keywords": {
+          "ja": "目覚め・再生・呼び声",
+          "en": "Awakening, renewal, calling"
+        }
+      },
+      "ensembleMemberIds": [],
+      "memberOf": [],
+      "summary": {
+        "ja": "白黒で割り切れないグレーゾーンを大切にする、穏やかで思慮深い人物。人の人生をひとつの評価に還元せず、相手の話に耳を傾ける。",
+        "en": "A thoughtful, gentle woman who values the shades of gray between black and white. She listens to others and refuses to reduce a life to a single judgment."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-20-PUB-01",
+          "category": "personality",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "白黒で割り切れないグレーゾーンを大切にする、穏やかで思慮深い人物。人の人生をひとつの評価に還元せず、相手の話に耳を傾ける。",
+            "en": "A thoughtful, gentle woman who values the shades of gray between black and white. She listens to others and refuses to reduce a life to a single judgment."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/20-leonia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/20-leonia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-20-PUB-02",
+          "category": "magic",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "彼女自身は審判者ではない。既に審判された死者の魂を、その意思を尊重しながら招き、光属性の魔法で仲間の力を支える。",
+            "en": "She is not the judge. She calls upon souls that have already been judged, respecting their will, and strengthens her allies through light magic."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/20-leonia.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/20-leonia.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 20,
+        "number": "XX",
+        "arcanaJa": "審判",
+        "arcanaEn": "Judgement",
+        "characterJa": "レオニア",
+        "characterEn": "Leonia",
+        "keywordsJa": "目覚め・再生・呼び声",
+        "keywordsEn": "Awakening, renewal, calling",
+        "ensemble": false,
+        "collective": false,
+        "visualAsset": "assets/cards/20.webp",
+        "profileJa": "白黒で割り切れないグレーゾーンを大切にする、穏やかで思慮深い人物。人の人生をひとつの評価に還元せず、相手の話に耳を傾ける。",
+        "profileEn": "A thoughtful, gentle woman who values the shades of gray between black and white. She listens to others and refuses to reduce a life to a single judgment."
+      }
+    },
+    {
+      "id": "AR-MA-21",
+      "kind": "collective",
+      "identity": {
+        "name": {
+          "ja": "永遠の五重奏",
+          "en": "The Eternal Ensemble"
+        },
+        "arcana": {
+          "ja": "世界",
+          "en": "The World"
+        },
+        "number": "XXI",
+        "legacyId": 21,
+        "visualAsset": "assets/cards/21.webp",
+        "profileUrls": {
+          "ja": "https://funtasiaaudio.github.io/world/characters/ja/21-the-eternal-ensemble.html",
+          "en": "https://funtasiaaudio.github.io/world/characters/en/21-the-eternal-ensemble.html"
+        },
+        "keywords": {
+          "ja": "完成・統合・循環",
+          "en": "Completion, integration, cycles"
+        }
+      },
+      "ensembleMemberIds": [
+        "AR-MA-02",
+        "AR-MA-03",
+        "AR-MA-08",
+        "AR-MA-17",
+        "AR-MA-18"
+      ],
+      "memberOf": [],
+      "summary": {
+        "ja": "異なる人生を歩んできた五人の音楽家が、友情と自らの意思で結んだ五重奏。",
+        "en": "Five musicians with independent lives, brought together by friendship and their own choice."
+      },
+      "facts": [
+        {
+          "id": "AR-MA-21-PUB-01",
+          "category": "identity",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "異なる人生を歩んできた五人の音楽家が、友情と自らの意思で結んだ五重奏。",
+            "en": "Five musicians with independent lives, brought together by friendship and their own choice."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/21-the-eternal-ensemble.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/21-the-eternal-ensemble.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        },
+        {
+          "id": "AR-MA-21-PUB-02",
+          "category": "music",
+          "status": "mixed_or_unclassified",
+          "text": {
+            "ja": "五人の個性はひとつに溶けて消えるのではなく、異なる音色と解釈を保ったまま響き合う。",
+            "en": "Their distinct voices and interpretations remain their own, resonating together rather than dissolving into one."
+          },
+          "refs": [
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/ja/21-the-eternal-ensemble.html",
+              "language": "ja"
+            },
+            {
+              "kind": "published_profile",
+              "url": "https://funtasiaaudio.github.io/world/characters/en/21-the-eternal-ensemble.html",
+              "language": "en"
+            }
+          ],
+          "origin": "published_profile"
+        }
+      ],
+      "legacy": {
+        "id": 21,
+        "number": "XXI",
+        "arcanaJa": "世界",
+        "arcanaEn": "The World",
+        "characterJa": "永遠の五重奏",
+        "characterEn": "The Eternal Ensemble",
+        "keywordsJa": "完成・統合・循環",
+        "keywordsEn": "Completion, integration, cycles",
+        "ensemble": false,
+        "collective": true,
+        "visualAsset": "assets/cards/21.webp",
+        "profileJa": "異なる人生を歩んできた五人の音楽家が、友情と自らの意思で結んだ五重奏。",
+        "profileEn": "Five musicians with independent lives, brought together by friendship and their own choice."
+      }
+    }
+  ]
+}

@@ -66,7 +66,21 @@ for(const path of ['home-i18n.js','catalog/catalog.js','catalog/product-zh-cn.js
 const records = read('records/zh-cn/index.html');
 assert.ok(records.includes('<html lang="zh-CN">'), 'Records page locale missing');
 assert.ok(records.includes('AI 与创作者权利'), 'Records rights policy untranslated');
-assert.ok(records.includes('mailto:info.funtasiarecords@gmail.com'), 'Records collaboration contact missing');
+const recordsDiscord = 'https://discord.gg/qCn3EsFKAW';
+const recordsCollaboration = records.match(/<section id="collaborate"[\s\S]*?<\/section>/)?.[0] ?? '';
+assert.ok(links(recordsCollaboration).includes(recordsDiscord), 'Records collaboration Discord invite missing');
+assert.ok(recordsCollaboration.includes('向 Hʉeliang 本人发送私信'), 'Records collaboration direct-message guidance missing');
+const oldRecordsAddress = 'info.funtasiarecords@gmail.com';
+assert.ok(!records.includes(oldRecordsAddress), 'Records page exposes retired contact address');
+for (const [path, dm] of [
+  ['support/index.html', 'Hʉeliang本人にDMをお送りください'],
+  ['support/zh-cn/index.html', '向 Hʉeliang 本人发送私信'],
+]) {
+  const support = read(path);
+  assert.ok(!support.includes(oldRecordsAddress), `Retired Records address in ${path}`);
+  assert.equal(links(support).filter(href => href === recordsDiscord).length, 2, `Records Discord links missing in ${path}`);
+  assert.equal(support.split(dm).length - 1, 2, `Records direct-message guidance missing in ${path}`);
+}
 assert.ok(records.includes('https://ko-fi.com/funtasiarecords'), 'Records support URL missing');
 assert.ok(records.includes('href="../../catalog/zh-cn/"'), 'Records catalog navigation incorrect');
 assert.ok(records.includes('href="../../about/zh-cn/"'), 'Records About navigation incorrect');

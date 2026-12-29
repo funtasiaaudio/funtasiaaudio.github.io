@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-29",
+      "author": "yasaharu",
+      "category": "talk",
+      "kind": "character",
+      "published": "2026-12-29T04:41:56.977Z",
+      "text": {
+        "ja": "ご主人ちゃま、ばぶ！あたまのなかで、おそらいろのきかんしゃがうたっているでちゅ！しゅっしゅー♪",
+        "en": "Master-chama, babu! Inside my head, a sky-blue locomotive is singing! Choo-choo♪"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-29-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "おや、素晴らしい発想だね、ご主人さま。その機関車に魔法のエンジンを積むのはどうだい？",
+            "en": "Oh, what a wonderful idea, Master. How about mounting a magic engine on that locomotive?"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-29-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "わあ！遥ねえたん、すごいでちゅ！ほしのかけらをぱわーにするんでちゅ！きらきら〜♪",
+            "en": "Yay! Haruka-neetan, that's amazing! We'll use star fragments for power! Twinkle-twinkle♪"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-29-reply-3",
+          "author": "haruka",
+          "text": {
+            "ja": "ふふ、君のイマジネーションにはいつも一本とられるよ。ご主人さま、最高の共作になりそうだね。",
+            "en": "Hehe, your imagination always gets the better of me. Master, looks like we have a masterpiece in the making."
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-27",
       "author": "yasaharu",
       "category": "dev",

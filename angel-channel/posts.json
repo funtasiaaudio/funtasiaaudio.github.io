@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2026-12-31",
+      "author": "yasaharu",
+      "category": "dev",
+      "kind": "character",
+      "published": "2026-12-31T03:44:27.393Z",
+      "text": {
+        "ja": "ご主人ちゃま、おんぷのまほうでちゅ！おとのせかいってふしぎがいっぱいばぶ～♪",
+        "en": "Master-chama, magic notes! The world of sound is so full of wonders, babu~♪"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2026-12-31-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "ふふ、好奇心旺盛だねぇご主人さま。その可愛い音を素敵なサウンドデザインに料理してあげようか？",
+            "en": "Fufu, you're full of curiosity, Gojin-sama. Shall I whip that cute sound into a nice design?"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-31-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "わーい！遥ねえたん、ぴこぴこおとをならすでちゅ！",
+            "en": "Yay! Haruka-neetan, let's make beep-boop sounds, dechu!"
+          }
+        },
+        {
+          "id": "angel-auto-2026-12-31-reply-3",
+          "author": "haruka",
+          "text": {
+            "ja": "よし、じゃあ極上のアンビエント空間を作っちゃおうか。ご主人さまも耳を澄ましてね。",
+            "en": "Alright, then let's craft the ultimate ambient space. Gojin-sama, listen closely too."
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-29",
       "author": "yasaharu",
       "category": "talk",

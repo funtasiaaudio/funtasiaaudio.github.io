@@ -5,3 +5,27 @@
 header{background:#1b2c26;border-bottom:1px solid #40574c}aside{background:#172722;border-color:#40574c}aside a:hover,aside a.active{background:#30483e;color:#fff}.hero{background:linear-gradient(135deg,#20332c,#355147);border:1px solid #688273}.hero h1{color:#f4e6c7}.hero .eyebrow,.chapter h2{color:var(--gold)}.related a{color:#d8e6dc}.chapter{border-color:#40574c}.chapter h3{color:var(--green);border-color:#688273}.lab,.quiz{background:#1b2c26;border-color:#40574c}td,th{border-color:#40574c}th{background:#293e35}button,.start{background:#30483e;color:#e1e8df;border:1px solid #688273;min-height:44px}button.secondary{background:#263b32;color:#e1e8df}button:hover,.start:hover{border-color:var(--gold)}button[aria-pressed=true]{outline-color:var(--gold)}select,textarea{background:#101a19;color:var(--ink);border-color:#688273}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--gold)}.feedback{color:#b9d5c0}.legend{color:var(--muted)}.quiz label,.complete{min-height:32px}.task-list-item-checkbox{accent-color:var(--green)}@media(max-width:800px){aside{max-width:calc(100vw - 20px)}header{height:auto;min-height:62px;flex-wrap:wrap}.hero h1{overflow-wrap:anywhere}.controls{gap:8px}}
 
 .course-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:24px 0 0;border:1px solid #40574c;border-radius:14px}
+
+/* Responsive containment: keep intrinsic media and lesson controls inside the reading column. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main,.chapter,.hero,.lab,.quiz,.controls,.bars,.bars>div{min-width:0}
+main img,main canvas,main audio,main video,main table{max-width:100%}
+.course-cover{width:100%;max-width:100%;height:auto}
+.controls>*,select,textarea,input[type=range],audio{min-width:0;max-width:100%}
+.bars{width:100%;grid-template-columns:repeat(4,minmax(0,1fr))}
+table{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chapter,.lab,.quiz{overflow-wrap:anywhere}
+@media(max-width:800px){
+  main{width:100%;max-width:100%;margin:0;padding:16px}
+  header{height:62px;min-height:62px;flex-wrap:nowrap;padding:8px 12px;gap:8px}
+  header .brand{min-width:0;font-size:13px;overflow-wrap:anywhere;line-height:1.4}
+  #menu,#progress{flex-shrink:0}
+  #menu{padding:8px 12px}
+  aside{top:62px;max-width:calc(100vw - 20px)}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:clamp(30px,8.5vw,42px)}
+  .chapter{padding:28px 0}
+  .bars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lab,.quiz{padding:12px}
+  .course-cover{margin-top:16px}
+}

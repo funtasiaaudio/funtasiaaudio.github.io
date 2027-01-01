@@ -6,6 +6,10 @@ FUNtasia Audio develops audio plugins, instruments, and utilities. FUNtasia Stud
 
 For current availability, pricing, compatibility, versions, downloads, documentation, and licenses, follow the linked official pages and the release notes for each product. Concept artwork in the audio catalog is not necessarily a screenshot of the software. Free-to-download software or sample packs do not imply that every included asset is public domain.
 
+## FUNtasia Audio commercial use
+
+- [Commercial Use License](https://funtasiaaudio.github.io/audio/license/en/): All legitimately obtained free and paid FUNtasia Audio plugins may be used commercially, without additional fees, royalties, revenue limits or attribution. Redistribution and third-party assets remain subject to their respective terms.
+
 ## Official Website
 
 - [FUNtasia home](https://funtasiaaudio.github.io/): Entry point for the FUNtasia creative projects.

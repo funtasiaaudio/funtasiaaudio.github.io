@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2027-01-01",
+      "author": "yasaharu",
+      "category": "dev",
+      "kind": "character",
+      "published": "2027-01-01T03:50:47.522Z",
+      "text": {
+        "ja": "ご主人ちゃま、おんぷのせかいへようこそでちゅ！おとをあつめてあそぶのでちゅよ、ばぶ〜♪",
+        "en": "Welcome to the world of notes, Master! Let's collect and play with sounds, babu~♪"
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2027-01-01-reply-1",
+          "author": "haruka",
+          "text": {
+            "ja": "あら、ご主人さまの好奇心をくすぐる素晴らしい着眼点ね。じゃあ、海のざわめきをシンセで再現してみる？",
+            "en": "My, what a brilliant focus to tickle Master's curiosity. Shall we synthesize the ocean's murmur then?"
+          }
+        },
+        {
+          "id": "angel-auto-2027-01-01-reply-2",
+          "author": "yasaharu",
+          "text": {
+            "ja": "うみのおと、たのしみでちゅ！しゃかしゃか、きらきらのすてきなまほうをかけてくだちゃいね、ばぶ！",
+            "en": "I'm so excited for ocean sounds! Cast a wonderful shaka-shaka, sparkly magic on it, babu!"
+          }
+        },
+        {
+          "id": "angel-auto-2027-01-01-reply-3",
+          "author": "haruka",
+          "text": {
+            "ja": "ふふ、任せて。ふたりのアイデアを混ぜ合わせれば、誰も聴いたことのない美しい音が生まれるはずよ。",
+            "en": "Fufu, leave it to me. By mixing our ideas, we'll create a beautiful sound no one has ever heard."
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2026-12-31",
       "author": "yasaharu",
       "category": "dev",

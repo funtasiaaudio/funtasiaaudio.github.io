@@ -3,12 +3,13 @@
   "academy/shared/core.css": "e48c8a49aea060d6d123834d00c915b866fbdda73764ddbf33cfa0fa8c052fbd",
   "academy/shared/core.mjs": "ca21d83c90435f1098f32edcd675b621e7e03e0f01e828f8eaedee8755f7d94d",
   "academy/policies/index.html": "895396bd19219a48b67c137897884a77f4aef216f544abf381253c79252770de",
-  "academy/index.html": "1d2f9570737eaa9d436b9051849be727c7fcb6d44e58246be9eabef774399383",
+  "academy/index.html": "ce0fbb0fa85643e696348f9f48993dc071fddc1430cd82533ef95ba20f0d6b6e",
   "academy/lessons/002-2-hueliang-melodic-method/assets/hoshikuzu.mp3": "270af810dcaa792b160d9ab12fac9d6f752327998d1ef04a4ffc72953c738110",
   "academy/lessons/002-2-hueliang-melodic-method/assets/master-ja.md": "05a0b6ce77d6660568924bddd75364fd0a59e35c790646fd950e6188c471d6d4",
   "academy/lessons/002-2-hueliang-melodic-method/assets/melody-bass.mid": "5650a53deb2d592ab01f9862f7716f431810b4fe80de8728bc1e5562403f8857",
   "academy/lessons/002-2-hueliang-melodic-method/assets/original-notes.js": "31ad51194ab64c6a606ec162cb71b2979e83482fca2f91cdb7c94e34c385ea00",
   "academy/lessons/002-2-hueliang-melodic-method/course.js": "0d4eeb0d22ce6ba171b9d070ebf78f2e6054ce7df8c82718c15cbd4fe49037f7",
-  "academy/lessons/002-2-hueliang-melodic-method/index.html": "5b26a778bfc0942d4b8bb26a4ba59089ea0bd0b513f75f8fd94dd86799864831",
-  "academy/lessons/002-2-hueliang-melodic-method/style.css": "71cde58d98ece6856278c50738cce6d458b58a9e8365ed94d0177a1b3325bf51"
+  "academy/lessons/002-2-hueliang-melodic-method/index.html": "79eb790840d4eb55e38d0214b8b8adca1631a7c27ab963f76a53ac3701cf5169",
+  "academy/lessons/002-2-hueliang-melodic-method/style.css": "a43589ecda4fa5b5db33d4053fa6cced6356199ac94266acd98360d4db1bb8dc",
+  "academy/lessons/002-2-hueliang-melodic-method/Hueliang_Melodic_Method.webp": "b848fd39077d750f68914071c8e51f23ace38b6baf60b70e1aef09461b967460"
 }

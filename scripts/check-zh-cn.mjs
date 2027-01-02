@@ -163,10 +163,10 @@ assert.ok(studioZh.includes('https://funtasiaaudio.github.io/studio/official/zh-
 assert.ok(/href="\.\.\/studio\.css\?v=\d+"/.test(studioZh), 'Studio stylesheet relative path incorrect');
 assert.ok(studioZh.includes('src="../assets/theme-forest.webp"'), 'Studio gallery relative path incorrect');
 assert.ok(studioZh.includes('href="../../favicon.png"'), 'Studio icon relative path incorrect');
-assert.ok(studioZh.includes('href="https://github.com/funtasiaaudio/FUNtasia-Studio/releases/download/v1.9.130beta/FUNtasia.Studio.1.9.130.zip"'), 'Studio ZIP download missing');
-assert.ok(studioZh.includes('Beta 1.9.130'), 'Studio version missing');
-assert.ok(studioZh.includes('href="https://github.com/funtasiaaudio/FUNtasia-Studio/releases/tag/v1.9.130beta"'), 'Studio v1.9.130 release page link missing');
-assert.ok(studioZh.includes('id="beta130-highlights"'), 'Studio v1.9.130 highlights missing');
+assert.ok(studioZh.includes('href="https://github.com/funtasiaaudio/FUNtasia-Studio/releases/download/v2.0.0beta/FUNtasia.Studio.v2.0.0beta.zip"'), 'Studio ZIP download missing');
+assert.ok(studioZh.includes('Beta 2.0.0'), 'Studio version missing');
+assert.ok(studioZh.includes('href="https://github.com/funtasiaaudio/FUNtasia-Studio/releases/tag/v2.0.0beta"'), 'Studio v2.0.0 release page link missing');
+assert.ok(studioZh.includes('id="beta200-highlights"'), 'Studio v2.0.0 highlights missing');
 assert.ok(/手册|说明书/.test(studioZh), 'Studio manual language disclosure missing');
 assert.ok(studioZh.includes('可能出现崩溃或数据丢失'), 'Studio beta safety disclosure missing');
 assert.deepEqual(studioLink(studioZh), studioLink(studioEn), 'Studio release links changed');

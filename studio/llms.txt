@@ -6,6 +6,8 @@ FUNtasia Studio includes an arrangement workspace, mixing and device workflows, 
 
 Expansion packs include WAV samples and editable MIDI material. Each pack has its own contents and license terms. Licensing for source recordings, generated or original sounds, MIDI files, artwork, and brand assets may differ; consult each pack's linked license and release details rather than treating all assets as interchangeable.
 
+Current release: [FUNtasia Studio v2.0.0 Beta (January 2, 2027)](https://github.com/funtasiaaudio/FUNtasia-Studio/releases/tag/v2.0.0beta). New features include musical MIDI CC curves, Celtic Technique, a bar-based Key Signature track, and group region editing. [Windows x64 ZIP](https://github.com/funtasiaaudio/FUNtasia-Studio/releases/download/v2.0.0beta/FUNtasia.Studio.v2.0.0beta.zip).
+
 ## FUNtasia Studio Official Pages
 
 - [Studio overview (English)](https://funtasiaaudio.github.io/studio/official/): Current public beta, features, screenshots, availability, limitations, and download instructions.

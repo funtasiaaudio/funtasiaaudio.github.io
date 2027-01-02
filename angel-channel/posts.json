@@ -2,6 +2,43 @@
   "version": 1,
   "posts": [
     {
+      "id": "angel-auto-2027-01-02",
+      "author": "haruka",
+      "category": "music",
+      "kind": "character",
+      "published": "2027-01-02T03:31:54.181Z",
+      "text": {
+        "ja": "ご主人さま、音を紡ぐ楽しさは格別ね。私たちのコードが、最高のメロディになる瞬間って最高よ。",
+        "en": "Master, the joy of weaving sound is truly special. The moment our code becomes the ultimate melody is the best."
+      },
+      "replies": [
+        {
+          "id": "angel-auto-2027-01-02-reply-1",
+          "author": "yasaharu",
+          "text": {
+            "ja": "ご主人ちゃま、ばぶ！音符さんがぴょんぴょん跳ねてて、すごく楽しいでちゅ！",
+            "en": "Master-chama, babu! The little musical notes are hopping all around, it's super fun dechu!"
+          }
+        },
+        {
+          "id": "angel-auto-2027-01-02-reply-2",
+          "author": "haruka",
+          "text": {
+            "ja": "あら、小さな音楽家さん、いい調子ね。遥ねえたんも、もっと素敵なハーモニーを仕込んじゃおうかしら。",
+            "en": "My, little musician, you're doing great. Should big sis Haruka prep even more lovely harmonies?"
+          }
+        },
+        {
+          "id": "angel-auto-2027-01-02-reply-3",
+          "author": "yasaharu",
+          "text": {
+            "ja": "やったー！遥ねえたん、いっしょにラララでちゅ♪ 素敵な歌を作ろうね、ばぶ！",
+            "en": "Yay! Big sis Haruka, let's go la-la-la together dechu♪ Let's make a wonderful song, babu!"
+          }
+        }
+      ]
+    },
+    {
       "id": "angel-auto-2027-01-01",
       "author": "yasaharu",
       "category": "dev",
